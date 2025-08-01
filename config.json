@@ -7,7 +7,9 @@
   "odds" : [ "moore.odd" ],
   "id" : "https://e-editiones.org/apps/moore",
   "defaults" : {
-    "odd" : "moore.odd"
+    "odd" : "moore.odd",
+    "upload" : "notebooks",
+    "data-default" : "notebooks"
   },
   "extends" : [ "base10", "registers", "timeline", "monograph", "docker", "parallel", "landing-page", "theme-base10" ]
 }
