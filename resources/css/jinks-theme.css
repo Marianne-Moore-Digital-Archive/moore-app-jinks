@@ -1,0 +1,62 @@
+ 
+@import url("palette-neutral.css");
+
+
+@import url("../fonts/font.css");
+@import url("base-theme.css");
+@import url("pico-ext.css");
+@import url("controls.css");
+@import url("jinks-variables.css");
+
+nav[aria-label="breadcrumb"] svg, .menubar .icon svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.menubar button,
+.menubar pb-search::part(input) {
+    background-color: var(--jinks-menubar-button-color);
+    color: var(--jinks-menubar-color);
+    border: 1px solid transparent;
+}
+
+.menubar pb-search::part(input)::placeholder {
+    color: #E1E1E1;
+}
+
+.left > pb-search, .right > pb-search {
+    display: block;
+    margin-top: .5rem;
+    margin-bottom: 1rem;
+    height: fit-content;
+}
+
+.card {
+    padding: 1.5rem;
+    margin-bottom: .5rem;
+    border-radius: 1rem;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.08);
+    background-color: var(--jinks-colors-50);
+}
+
+.menubar .dropdown {
+    margin-bottom: 0;
+}
+
+.menubar .dropdown summary, .menubar .dropdown summary::after {
+    color: var(--jinks-menubar-color);
+}
+
+.alert {
+    display: flex;
+    padding: 10px 12px;
+    margin: 1rem 0;
+    align-items: center;
+    gap: 12px;
+    align-self: stretch;
+    border-radius: 8px;
+    background: var(--jinks-form-background-color);
+
+    /* Light/Elevation/card-rest */
+    box-shadow: 0px 0px 0px 1px rgba(0, 0, 0, 0.08), 0px 1px 2px -1px rgba(0, 0, 0, 0.08), 0px 2px 4px 0px rgba(0, 0, 0, 0.04);
+}

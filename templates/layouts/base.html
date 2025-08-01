@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html>
+    <head>
+        [% if $context?defaults?base %]
+        <base href="[[ $context-path ]]/[[ $context?defaults?base ]]"/>
+        [% endif %]
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1, user-scalable=yes"/>
+        <link rel="shortcut icon" type="image/x-icon" href="[[ $context-path ]]/resources/images/favicon.ico"/>
+        <link rel="shortcut icon" type="image/png" href="[[ $context-path ]]/resources/images/favicon-16.png" sizes="16x16"/>
+        <link rel="shortcut icon" type="image/png" href="[[ $context-path ]]/resources/images/favicon-24.png" sizes="24x24"/>
+        <link rel="shortcut icon" type="image/png" href="[[ $context-path ]]/resources/images/favicon-32.png" sizes="32x32"/>
+        <link rel="shortcut icon" type="image/png" href="[[ $context-path ]]/resources/images/favicon-64.png" sizes="64x64"/>
+
+        [% for $path in $styles?* %]
+            [% if matches($path, "(?:^https?://|^/).*$") %]
+            <link rel="stylesheet" href="[[ $path ]]"/>
+            [% else %]
+            <link rel="stylesheet" href="[[ $context-path ]]/[[ $path ]]"/>
+            [% endif %]
+        [% endfor %]
+
+        <style>
+            :root {
+                --jinks-layout-left-width: [[$context?theme?layout?left-width]];
+                --jinks-layout-right-width: [[$context?theme?layout?right-width]];
+            }
+        </style>
+        [% block styles %][% endblock %]
+
+        <title>[[ $label ]]</title>
+
+        [% if $script?webcomponents = 'dev' %]
+        <script type="module" src="[[$script?cdn]]/src/pb-components-bundle.js"/>
+        [% for $component in $script?extra-components?* %]
+        <script type="module" src="[[$script?cdn]]/src/[[ $component ]].js"/>
+        [% endfor %]
+        [% elif $script?webcomponents = 'local' %]
+        <script type="module" src="[[ $context-path ]]/resources/lib/pb-components-bundle.js"/>
+        [% for $component in $script?extra-components?* %]
+        <script type="module" src="[[ $context-path ]]/resources/lib/[[ $component ]].js"/>
+        [% endfor %]
+        [% elif $script?webcomponents = '' %]
+        [% else %]
+        <script type="module" src="[[$script?cdn]]@[[$script?webcomponents]]/dist/pb-components-bundle.js"/>
+        [% for $component in $script?extra-components?* %]
+        <script type="module" src="[[$script?cdn]]@[[$script?webcomponents]]/dist/[[ $component ]].js"/>
+        [% endfor %]
+        [% endif %]
+
+        [% if $script?fore %]
+            [% if $script?webcomponents = "local" %]
+            <script type="module" src="[[ $context-path ]]/resources/lib/fore.js"/>
+            [% else %]
+            <script type="module" src="https://cdn.jsdelivr.net/npm/@jinntec/fore@[[ $script?fore ]]/dist/fore.js"/>
+            [% endif %]
+        [% endif %]
+        [% block scripts %][% endblock %]
+    </head>
+    <body>
+        <pb-page endpoint="[[ $context-path ]]" app-root="[[ $context-path ]]" api-version="1.0.0" supported-languages="[[ string-join(map:keys($languages), ', ') ]]" language="[[ if ($request?parameters?lang) then $request?parameters?lang else $defaults?language ]]" locales="resources/i18n/{{ns}}/{{lng}}.json" locale-fallback-ns="app [[ if (map:contains($context, 'i18n')) then string-join($context?i18n?*, ' ') else () ]]" unresolved="unresolved" url-template="[[ $context?urls?template ]]" url-ignore="[[ $context?urls?ignore ]]" class="[[ $context?theme?layout?class ]]" require-language="require-language" theme="resources/css/components.css">
+            <header class="page-header">
+                <div>
+                    [% if $features?menubar %]
+                    [% include "templates/menu.html" %]
+                    [% endif %]
+                    
+                    [% block header %][% endblock %]
+                </div>
+            </header>
+            [% block hero %][% endblock %]
+            [% block sidebar %][% endblock %]
+            [% block content %][% endblock %]
+        </pb-page>
+        <div class="splash"/>
+        <pb-dialog id="downloadDialog">
+            <h2 slot="title">
+                <pb-i18n key="dialogs.generatingFile">Generating file ...</pb-i18n>
+            </h2>
+            <p><pb-i18n key="dialogs.downloadMessage"/></p>
+            <button slot="footer" autofocus="autofocus">
+                <pb-i18n key="dialogs.close">Close</pb-i18n>
+            </button>
+        </pb-dialog>
+        <script src="[[ $context-path ]]/resources/scripts/layout.js"/>
+        [% if $menu?dark-mode %]
+        <script src="[[ $context-path ]]/resources/scripts/dark.js"/>
+        [% endif %]
+        [% for $src in $context?script?custom?* %]
+        <script src="[[ if (matches($src, '^https?://')) then $src else $context-path || '/' || $src ]]"/>
+        [% endfor %]
+    </body>
+</html>

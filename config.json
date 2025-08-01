@@ -1,0 +1,13 @@
+{
+  "overwrite" : "default",
+  "pkg" : {
+    "abbrev" : "moore"
+  },
+  "label" : "Marianne Moore Notebooks",
+  "odds" : [ "moore.odd" ],
+  "id" : "https://e-editiones.org/apps/moore",
+  "defaults" : {
+    "odd" : "moore.odd"
+  },
+  "extends" : [ "base10", "timeline", "monograph", "docker", "landing-page", "theme-base10" ]
+}
