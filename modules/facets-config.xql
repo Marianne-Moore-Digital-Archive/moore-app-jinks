@@ -21,24 +21,50 @@ declare function facets-config:get-name($id as xs:string, $type as xs:string) as
  :)
 declare variable $facets-config:facets := [
     map {
-        "dimension": "genre",
-        "heading": "facets.genre",
-        "max": 5,
-        "hierarchical": true()
+        "dimension": "place",
+        "heading": "serafin.facets.place",
+        "max": 3,
+        "hierarchical": false(),
+        "source": "api/search/facets/place",
+        "output": function($label) {
+            collection($config:register-root)/id($label)/tei:placeName[@type = "main"]/string()
+        }
+    },
+    map {
+        "dimension": "person",
+        "heading": "serafin.facets.author",
+        "max": 3,
+        "hierarchical": false(),
+        "source": "api/search/facets/person",
+        "output": function($label) {
+            collection($config:register-root)/id($label)/tei:persName[@type = "main"]/string()
+        }
+    },
+    map {
+        "dimension": "year",
+        "heading": "serafin.facets.date",
+        "max": 3,
+        "hierarchical": false(),
+        "source": "api/search/facets/year"
     },
     map {
         "dimension": "language",
         "heading": "facets.language",
         "max": 5,
         "hierarchical": false(),
-        "output": function($label) {
-            switch($label)
-                case "de" return "German"
-                case "es" return "Spanish"
-                case "la" return "Latin"
-                case "fr" return "French"
-                case "en" return "English"
+        "output": function($label, $language) {
+            if (matches($language, "^pl-?")) then
+                switch($label)
+                case "it" return "włoski"
+                case "cz" return "czeski"
+                case "la" return "łaciński"
                 default return $label
+            else
+                switch($label)
+                    case "it" return "Italian"
+                    case "cz" return "Czech"
+                    case "la" return "Latin"
+                    default return $label
         }
     }
 ];

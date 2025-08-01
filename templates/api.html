@@ -10,6 +10,10 @@
         <div id="swagger"/>
         <div id="custom"/>
         
+        <div id="rview"/>
+         
+        <div id="ridx"/>
+         
         <div id="timeline"/>
         
         <script>
@@ -33,6 +37,24 @@
                 });
 
                 
+                SwaggerUIBundle({
+                    url: "modules/registers-api.json",
+                    dom_id: '#rview',
+                    displayOperationId: true,
+                    displayRequestDuration: true,
+                    showExtensions: true,
+                    withCredentials: true
+                });
+                 
+                SwaggerUIBundle({
+                    url: "modules/",
+                    dom_id: '#ridx',
+                    displayOperationId: true,
+                    displayRequestDuration: true,
+                    showExtensions: true,
+                    withCredentials: true
+                });
+                 
                 SwaggerUIBundle({
                     url: "modules/timeline-api.json",
                     dom_id: '#timeline',

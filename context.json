@@ -6,12 +6,11 @@
     "description" : "Fix ODDs",
     "name" : "fix-odds"
   } ],
-  "profiles" : [ "base10", "timeline", "monograph", "docker", "landing-page", "theme-base10" ],
+  "profiles" : [ "base10", "registers", "timeline", "monograph", "docker", "parallel", "landing-page", "theme-base10" ],
   "label" : "Marianne Moore Notebooks",
   "version" : "1.0.0",
   "id" : "https://e-editiones.org/apps/moore",
-  "_update" : true,
-  "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/jinks-theme.css" ],
+  "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/parallel-theme.css", "resources/css/jinks-theme.css" ],
   "_noDeploy" : false,
   "template-suffix" : "\\.tpl",
   "ignore" : [ "repo.xml", "resources/css/components.css" ],
@@ -23,6 +22,12 @@
     "items" : [ {
       "url" : "",
       "id" : "Start"
+    }, {
+      "url" : "people",
+      "id" : "people"
+    }, {
+      "url" : "places",
+      "id" : "places"
     }, {
       "url" : "browse.html",
       "id" : "explore"
@@ -95,6 +100,10 @@
   },
   "features" : {
     "menubar" : true,
+    "register" : {
+      "placement" : "right",
+      "enabled" : true
+    },
     "upload" : true,
     "timeline" : {
       "document-view" : false,
@@ -162,15 +171,17 @@
   },
   "_overwrite" : "default",
   "defaults" : {
+    "sort" : "date",
     "data" : "data",
     "search" : "div",
     "landing" : "index.html",
     "odd-root" : "resources/odd",
-    "data-default" : "monograph",
+    "upload" : "letters",
+    "data-default" : "letters",
     "direction" : "ltr",
     "view" : "div",
     "media" : [ "web", "print", "fo", "latex", "epub" ],
-    "template" : "monograph.html",
+    "template" : "parallel.html",
     "odd" : "moore.odd",
     "pagination" : {
       "fill" : 5,
@@ -178,7 +189,7 @@
     }
   },
   "templating" : {
-    "use" : [ "templates/timeline-blocks.html" ],
+    "use" : [ "templates/register-blocks.html", "templates/timeline-blocks.html" ],
     "modules" : {
       "http://teipublisher.com/ns/templates/browse" : {
         "at" : "modules/templates/browse.xqm",
@@ -198,29 +209,55 @@
   },
   "order" : 902,
   "$schema" : "../../schema/jinks.json",
-  "i18n" : [ "landing-page" ],
+  "collection-config" : {
+    "letters" : {
+      "template" : "parallel.html"
+    }
+  },
+  "_update" : true,
+  "i18n" : [ "registers", "parallel", "landing-page" ],
   "api" : [ {
+    "spec" : "registers-api.json",
+    "prefix" : "rview",
+    "id" : "http://teipublisher.com/api/registers/view",
+    "path" : "registers-api.xql"
+  }, {
+    "prefix" : "ridx",
+    "id" : "http://tei-publisher.com/jinks/registers/index",
+    "path" : "registers-static-index.xql"
+  }, {
     "spec" : "timeline-api.json",
     "prefix" : "timeline",
     "id" : "http://teipublisher.com/api/timeline",
     "path" : "timeline-api.xql"
   } ],
-  "depends" : [ "base10" ],
+  "depends" : [ "base10", "parallel" ],
   "static" : {
     "fields" : {
-      "index" : [ "content", "commentary" ],
-      "store" : [ "content", "commentary", "title", "link" ]
+      "index" : [ "content", "translation", "commentary" ],
+      "store" : [ "content", "translation", "commentary", "title", "link", "places" ]
     },
     "redirect" : {
       "" : "1/index.html"
     },
-    "styles" : [ "resources/css/static.css", "transform/dta.css" ],
+    "styles" : [ "resources/css/static.css", "transform/serafin.css", "transform/dta.css" ],
+    "facets" : [ "places" ],
     "collections" : {
       "" : {
-        "index" : "parts",
+        "index" : "single",
+        "path-prefix" : "letters",
         "paginate" : {
-          "toc" : true,
+          "toc" : false,
           "parts" : [ {
+            "user.mode" : "metadata",
+            "id" : "metadata",
+            "view" : "single",
+            "odd" : "serafin.odd"
+          }, {
+            "user.mode" : "register",
+            "id" : "register",
+            "odd" : "serafin.odd"
+          }, {
             "view" : "div",
             "odd" : "dta.odd"
           }, {
@@ -229,8 +266,21 @@
             "id" : "breadcrumb",
             "view" : "single",
             "odd" : "dta.odd"
+          }, {
+            "xpath" : "//text[@type = 'source']",
+            "odd" : "serafin.odd"
+          }, {
+            "xpath" : "//text[@type = 'translation']",
+            "id" : "translation",
+            "odd" : "serafin.odd"
+          }, {
+            "user.mode" : "breadcrumb",
+            "xpath" : "//titleStmt",
+            "id" : "breadcrumb",
+            "view" : "single",
+            "odd" : "serafin.odd"
           } ],
-          "template" : "static/templates/monograph.html"
+          "template" : "static/templates/parallel.html"
         },
         "template" : "static/templates/index.html"
       }

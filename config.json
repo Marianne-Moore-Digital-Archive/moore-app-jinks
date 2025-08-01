@@ -9,5 +9,5 @@
   "defaults" : {
     "odd" : "moore.odd"
   },
-  "extends" : [ "base10", "timeline", "monograph", "docker", "landing-page", "theme-base10" ]
+  "extends" : [ "base10", "registers", "timeline", "monograph", "docker", "parallel", "landing-page", "theme-base10" ]
 }

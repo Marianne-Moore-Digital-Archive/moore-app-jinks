@@ -10,7 +10,7 @@ declare variable $config:webcomponents-cdn := "https://cdn.jsdelivr.net/npm/@tei
 declare variable $config:fore := "";
 
 declare variable $config:default-view := "div";
-declare variable $config:default-template := "monograph.html";
+declare variable $config:default-template := "parallel.html";
 declare variable $config:default-media := ("web", "print", "fo", "latex", "epub");
 declare variable $config:search-default := "";
 
@@ -22,7 +22,7 @@ declare variable $config:search-default := "";
 
 
     
-    declare variable $config:data-default := $config:data-root || "/monograph";
+    declare variable $config:data-default := $config:data-root || "/letters";
     
 
 
@@ -68,7 +68,12 @@ declare variable $config:default-language as xs:string := "";
  :)
 declare function config:collection-config($collection as xs:string?, $docUri as xs:string?) {
     
-    (: No special overrides apply. Return the default in all cases:)
-        ()
+    switch ($collection)
+        
+        case "letters" return
+            map{"template":"parallel.html"}
+        
+        default return
+            ()
     
 };
