@@ -1,4 +1,25 @@
 {
+  "menu" : {
+    "language" : false,
+    "delete" : true,
+    "dark-mode" : true,
+    "items" : [ {
+      "url" : "browse.html",
+      "id" : "Notebooks"
+    }, {
+      "url" : "people",
+      "id" : "people"
+    }, {
+      "url" : "aboutMMDA",
+      "id" : "About the Archive"
+    }, {
+      "url" : "donate.html",
+      "id" : "Donate"
+    } ],
+    "login" : true,
+    "download" : false,
+    "search" : true
+  },
   "overwrite" : "default",
   "pkg" : {
     "abbrev" : "moore"
@@ -7,9 +28,10 @@
   "odds" : [ "moore.odd" ],
   "id" : "https://e-editiones.org/apps/moore",
   "defaults" : {
-    "odd" : "moore.odd",
     "upload" : "notebooks",
-    "data-default" : "notebooks"
+    "data-default" : "notebooks",
+    "view" : "page",
+    "odd" : "moore.odd"
   },
-  "extends" : [ "base10", "registers", "timeline", "monograph", "docker", "parallel", "landing-page", "theme-base10" ]
+  "extends" : [ "base10", "registers", "timeline", "monograph", "docker", "landing-page", "theme-base10" ]
 }

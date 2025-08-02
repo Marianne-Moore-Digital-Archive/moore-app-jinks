@@ -6,17 +6,18 @@
     "description" : "Fix ODDs",
     "name" : "fix-odds"
   } ],
-  "profiles" : [ "base10", "registers", "timeline", "monograph", "docker", "parallel", "landing-page", "theme-base10" ],
+  "profiles" : [ "base10", "registers", "timeline", "monograph", "docker", "landing-page", "theme-base10" ],
   "label" : "Marianne Moore Notebooks",
   "version" : "1.0.0",
   "id" : "https://e-editiones.org/apps/moore",
-  "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/parallel-theme.css", "resources/css/jinks-theme.css" ],
+  "_update" : true,
+  "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/jinks-theme.css" ],
   "_noDeploy" : false,
   "template-suffix" : "\\.tpl",
   "ignore" : [ "repo.xml", "resources/css/components.css" ],
   "target" : "/db/apps/moore",
   "menu" : {
-    "language" : true,
+    "language" : false,
     "delete" : true,
     "dark-mode" : true,
     "items" : [ {
@@ -31,9 +32,18 @@
     }, {
       "url" : "browse.html",
       "id" : "explore"
+    }, {
+      "url" : "browse.html",
+      "id" : "Notebooks"
+    }, {
+      "url" : "aboutMMDA",
+      "id" : "About the Archive"
+    }, {
+      "url" : "donate.html",
+      "id" : "Donate"
     } ],
     "login" : true,
-    "download" : true,
+    "download" : false,
     "search" : true
   },
   "theme" : {
@@ -179,9 +189,9 @@
     "upload" : "notebooks",
     "data-default" : "notebooks",
     "direction" : "ltr",
-    "view" : "div",
+    "view" : "page",
     "media" : [ "web", "print", "fo", "latex", "epub" ],
-    "template" : "parallel.html",
+    "template" : "moore.html",
     "odd" : "moore.odd",
     "pagination" : {
       "fill" : 5,
@@ -209,13 +219,7 @@
   },
   "order" : 902,
   "$schema" : "../../schema/jinks.json",
-  "collection-config" : {
-    "letters" : {
-      "template" : "parallel.html"
-    }
-  },
-  "_update" : true,
-  "i18n" : [ "registers", "parallel", "landing-page" ],
+  "i18n" : [ "registers", "landing-page" ],
   "api" : [ {
     "spec" : "registers-api.json",
     "prefix" : "rview",
@@ -244,10 +248,10 @@
     "facets" : [ "places" ],
     "collections" : {
       "" : {
-        "index" : "single",
+        "index" : "parts",
         "path-prefix" : "letters",
         "paginate" : {
-          "toc" : false,
+          "toc" : true,
           "parts" : [ {
             "user.mode" : "metadata",
             "id" : "metadata",
@@ -266,21 +270,8 @@
             "id" : "breadcrumb",
             "view" : "single",
             "odd" : "dta.odd"
-          }, {
-            "xpath" : "//text[@type = 'source']",
-            "odd" : "serafin.odd"
-          }, {
-            "xpath" : "//text[@type = 'translation']",
-            "id" : "translation",
-            "odd" : "serafin.odd"
-          }, {
-            "user.mode" : "breadcrumb",
-            "xpath" : "//titleStmt",
-            "id" : "breadcrumb",
-            "view" : "single",
-            "odd" : "serafin.odd"
           } ],
-          "template" : "static/templates/parallel.html"
+          "template" : "static/templates/moore.html"
         },
         "template" : "static/templates/index.html"
       }
