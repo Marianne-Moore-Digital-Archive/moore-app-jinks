@@ -10,36 +10,87 @@
   "label" : "Marianne Moore Notebooks",
   "version" : "1.0.0",
   "id" : "https://e-editiones.org/apps/moore",
-  "_update" : true,
+  "_update" : false,
   "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/jinks-theme.css" ],
   "_noDeploy" : false,
   "template-suffix" : "\\.tpl",
   "ignore" : [ "repo.xml", "resources/css/components.css" ],
-  "target" : "/db/apps/moore",
+  "target" : "/db/apps/jinks/temp/moore",
   "menu" : {
     "language" : false,
     "delete" : true,
     "dark-mode" : true,
     "items" : [ {
-      "url" : "",
-      "id" : "Start"
-    }, {
-      "url" : "people",
-      "id" : "people"
-    }, {
-      "url" : "places",
-      "id" : "places"
-    }, {
-      "url" : "browse.html",
-      "id" : "explore"
-    }, {
-      "url" : "browse.html",
+      "subitems" : [ {
+        "url" : "browse.html",
+        "id" : "Notebook Viewer"
+      }, {
+        "url" : "about/indexNotebooks.xml",
+        "id" : "Index of Notebooks"
+      }, {
+        "url" : "about/aboutNotebooks.xml",
+        "id" : "About the Notebooks"
+      } ],
       "id" : "Notebooks"
     }, {
-      "url" : "aboutMMDA",
+      "subitems" : [ {
+        "url" : "about/bibliography.xml",
+        "id" : "Bibliography"
+      }, {
+        "url" : "about/library.xml",
+        "id" : "Moore Library Index"
+      }, {
+        "url" : "about/hardToFind.xml",
+        "id" : "Hard to find Essays"
+      }, {
+        "url" : "about/sources.xml",
+        "id" : "Moore’s Sources"
+      }, {
+        "url" : "about/usefulSites.xml",
+        "id" : "Useful Sites"
+      } ],
+      "id" : "Scholarship"
+    }, {
+      "subitems" : [ {
+        "url" : "about/aboutMM.xml",
+        "id" : "About the Poet"
+      }, {
+        "url" : "about/aboutPoems.xml",
+        "id" : "About the Poems"
+      }, {
+        "url" : "about/context.xml",
+        "id" : "Context and History"
+      }, {
+        "url" : "about/teaching.xml",
+        "id" : "Syllabuses and Lesson Plans"
+      }, {
+        "url" : "about/studentResearch.xml",
+        "id" : "For Students by Students"
+      }, {
+        "url" : "about/poemsAboutMM.xml",
+        "id" : "Poems To or About Moore"
+      } ],
+      "id" : "Education"
+    }, {
+      "subitems" : [ {
+        "url" : "about/aboutMMDA.xml",
+        "id" : "About the Archive"
+      }, {
+        "url" : "people",
+        "id" : "people"
+      }, {
+        "url" : "about/documentation.xml",
+        "id" : "Project Documentation"
+      }, {
+        "url" : "about/articles.xml",
+        "id" : "Articles About the Archive"
+      }, {
+        "url" : "about/permissions.xml",
+        "id" : "Rights and Permissions"
+      } ],
       "id" : "About the Archive"
     }, {
-      "url" : "donate.html",
+      "url" : "donate.xml",
       "id" : "Donate"
     } ],
     "login" : true,
@@ -79,9 +130,6 @@
     "header" : {
       "background-image" : null
     },
-    "texture" : {
-      "background-image" : "../images/jinks-images/paper.jpeg"
-    },
     "fonts" : {
       "footnote" : {
         "size" : "0.9rem"
@@ -106,6 +154,12 @@
         "size" : "1.125rem",
         "weight" : "400"
       }
+    },
+    "texture" : {
+      "background-image" : "../images/jinks-images/paper.jpeg"
+    },
+    "colors" : {
+      "palette" : "neutral"
     }
   },
   "features" : {
@@ -191,7 +245,7 @@
     "direction" : "ltr",
     "view" : "page",
     "media" : [ "web", "print", "fo", "latex", "epub" ],
-    "template" : "moore.html",
+    "template" : "monograph.html",
     "odd" : "moore.odd",
     "pagination" : {
       "fill" : 5,
@@ -271,7 +325,7 @@
             "view" : "single",
             "odd" : "dta.odd"
           } ],
-          "template" : "static/templates/moore.html"
+          "template" : "static/templates/monograph.html"
         },
         "template" : "static/templates/index.html"
       }

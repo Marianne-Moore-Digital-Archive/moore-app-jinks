@@ -10,7 +10,7 @@ declare variable $config:webcomponents-cdn := "https://cdn.jsdelivr.net/npm/@tei
 declare variable $config:fore := "";
 
 declare variable $config:default-view := "page";
-declare variable $config:default-template := "moore.html";
+declare variable $config:default-template := "monograph.html";
 declare variable $config:default-media := ("web", "print", "fo", "latex", "epub");
 declare variable $config:search-default := "";
 

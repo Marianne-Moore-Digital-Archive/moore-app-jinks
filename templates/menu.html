@@ -5,7 +5,20 @@
         [% for $item in $menu?items?* %]
         [% if $item?url or $item?url = ''%]
         <li class="hidden-mobile">
-            <a href="[[ $context-path ]]/[[ $item?url ]]"><pb-i18n key="menu.[[ $item?id ]]">[[ $item?id ]]</pb-i18n></a>
+            <a href="[[ $context-path ]]/[[ $item?url ]]"><pb-i18n key="menu.[[ $item?id ]]">[[ $item?id ]]</pb-i18n></a>  
+        </li>        
+        [% elif exists($item?subitems) %]
+        <li>
+            <details class="dropdown">
+                <summary><pb-i18n key="menu.[[ $item?id ]]">[[ $item?id ]]</pb-i18n></summary>
+                <ul dir="rtl">
+                    [% for $subitem in $item?subitems?* %]
+                    <li>
+                        <a href="[[ $context-path ]]/[[ $subitem?url ]]"><pb-i18n key="menu.[[ $subitem?id ]]">[[ $subitem?id ]]</pb-i18n></a>
+                    </li>
+                    [% endfor %]
+                </ul>
+            </details>
         </li>
         [% endif %]
         [% endfor %]
@@ -120,7 +133,7 @@
         [% endif %]
         [% if $menu?dark-mode %]
         <li>
-            <button id="colorMode" class="theme-toggle" title="Toggle theme">
+            <div id="colorMode" class="theme-toggle" title="Toggle theme">
                 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="1em" height="1em" fill="currentColor" stroke-linecap="round" class="theme-toggle__classic" viewBox="0 0 32 32">
                     <clipPath id="theme-toggle__classic__cutout">
                         <path d="M0-5h30a1 1 0 0 0 9 13v24H0Z"/>
@@ -139,7 +152,7 @@
                         </g>
                     </g>
                 </svg>
-            </button>
+            </div>
         </li>
         [% endif %]
         [% if $menu?login and not($context?isStatic) %]

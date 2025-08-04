@@ -4,16 +4,76 @@
     "delete" : true,
     "dark-mode" : true,
     "items" : [ {
-      "url" : "browse.html",
+      "subitems" : [ {
+        "url" : "browse.html",
+        "id" : "Notebook Viewer"
+      }, {
+        "url" : "about/indexNotebooks.xml",
+        "id" : "Index of Notebooks"
+      }, {
+        "url" : "about/aboutNotebooks.xml",
+        "id" : "About the Notebooks"
+      } ],
       "id" : "Notebooks"
     }, {
-      "url" : "people",
-      "id" : "people"
+      "subitems" : [ {
+        "url" : "about/bibliography.xml",
+        "id" : "Bibliography"
+      }, {
+        "url" : "about/library.xml",
+        "id" : "Moore Library Index"
+      }, {
+        "url" : "about/hardToFind.xml",
+        "id" : "Hard to find Essays"
+      }, {
+        "url" : "about/sources.xml",
+        "id" : "Moore’s Sources"
+      }, {
+        "url" : "about/usefulSites.xml",
+        "id" : "Useful Sites"
+      } ],
+      "id" : "Scholarship"
     }, {
-      "url" : "aboutMMDA",
+      "subitems" : [ {
+        "url" : "about/aboutMM.xml",
+        "id" : "About the Poet"
+      }, {
+        "url" : "about/aboutPoems.xml",
+        "id" : "About the Poems"
+      }, {
+        "url" : "about/context.xml",
+        "id" : "Context and History"
+      }, {
+        "url" : "about/teaching.xml",
+        "id" : "Syllabuses and Lesson Plans"
+      }, {
+        "url" : "about/studentResearch.xml",
+        "id" : "For Students by Students"
+      }, {
+        "url" : "about/poemsAboutMM.xml",
+        "id" : "Poems To or About Moore"
+      } ],
+      "id" : "Education"
+    }, {
+      "subitems" : [ {
+        "url" : "about/aboutMMDA.xml",
+        "id" : "About the Archive"
+      }, {
+        "url" : "people",
+        "id" : "people"
+      }, {
+        "url" : "about/documentation.xml",
+        "id" : "Project Documentation"
+      }, {
+        "url" : "about/articles.xml",
+        "id" : "Articles About the Archive"
+      }, {
+        "url" : "about/permissions.xml",
+        "id" : "Rights and Permissions"
+      } ],
       "id" : "About the Archive"
     }, {
-      "url" : "donate.html",
+      "url" : "donate.xml",
       "id" : "Donate"
     } ],
     "login" : true,

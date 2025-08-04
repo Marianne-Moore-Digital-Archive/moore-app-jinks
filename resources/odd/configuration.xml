@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <!--
     Defines extension modules to be loaded for a given output mode, optionally limited to a
     specific odd file. Order is important: the first module function matching a given behaviour
@@ -27,8 +28,5 @@
     <!-- Required for MS Word docx to TEI transformations -->
     <output mode="tei" odd="docx">
         <module uri="http://www.tei-c.org/tei-simple/xquery/functions/docx" prefix="ext-docx"/>
-    </output>
-     <output>
-        <module uri="https://teipublisher.com/apps/marianne-moore/custom" prefix="ext-html" at="xmldb:exist:///db/apps/moore/modules/ext-html.xql"/>
     </output>
 </modules>
