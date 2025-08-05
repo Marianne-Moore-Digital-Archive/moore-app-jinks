@@ -10,17 +10,29 @@
   "label" : "Marianne Moore Notebooks",
   "version" : "1.0.0",
   "id" : "https://e-editiones.org/apps/moore",
-  "_update" : false,
+  "_update" : true,
   "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/jinks-theme.css" ],
   "_noDeploy" : false,
   "template-suffix" : "\\.tpl",
   "ignore" : [ "repo.xml", "resources/css/components.css" ],
-  "target" : "/db/apps/jinks/temp/moore",
+  "target" : "/db/apps/moore",
   "menu" : {
     "language" : false,
     "delete" : true,
     "dark-mode" : true,
     "items" : [ {
+      "url" : "",
+      "id" : "Start"
+    }, {
+      "url" : "people",
+      "id" : "people"
+    }, {
+      "url" : "places",
+      "id" : "places"
+    }, {
+      "url" : "browse.html",
+      "id" : "explore"
+    }, {
       "subitems" : [ {
         "url" : "browse.html",
         "id" : "Notebook Viewer"
@@ -245,7 +257,7 @@
     "direction" : "ltr",
     "view" : "page",
     "media" : [ "web", "print", "fo", "latex", "epub" ],
-    "template" : "monograph.html",
+    "template" : "moore.html",
     "odd" : "moore.odd",
     "pagination" : {
       "fill" : 5,
