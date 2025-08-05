@@ -166,7 +166,7 @@
     "menubar" : true,
     "register" : {
       "placement" : "right",
-      "enabled" : true
+      "enabled" : false
     },
     "upload" : true,
     "timeline" : {
