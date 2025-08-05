@@ -1,5 +1,6 @@
 {
   "menu" : {
+    "replace": true, 	
     "language" : false,
     "delete" : true,
     "dark-mode" : true,
@@ -59,8 +60,8 @@
         "url" : "about/aboutMMDA.xml",
         "id" : "About the Archive"
       }, {
-        "url" : "people",
-        "id" : "people"
+        "url" : "about/people.xml",
+        "id" : "People"
       }, {
         "url" : "about/documentation.xml",
         "id" : "Project Documentation"

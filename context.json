@@ -21,18 +21,6 @@
     "delete" : true,
     "dark-mode" : true,
     "items" : [ {
-      "url" : "",
-      "id" : "Start"
-    }, {
-      "url" : "people",
-      "id" : "people"
-    }, {
-      "url" : "places",
-      "id" : "places"
-    }, {
-      "url" : "browse.html",
-      "id" : "explore"
-    }, {
       "subitems" : [ {
         "url" : "browse.html",
         "id" : "Notebook Viewer"
@@ -88,8 +76,8 @@
         "url" : "about/aboutMMDA.xml",
         "id" : "About the Archive"
       }, {
-        "url" : "people",
-        "id" : "people"
+        "url" : "about/people.xml",
+        "id" : "People"
       }, {
         "url" : "about/documentation.xml",
         "id" : "Project Documentation"

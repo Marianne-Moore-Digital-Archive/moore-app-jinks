@@ -21,3 +21,6 @@ declare function api:lookup($name as xs:string, $arity as xs:integer) {
         ()
     }
 };
+
+declare function api:sections($request as map(*)) {
+    'test'};
