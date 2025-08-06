@@ -10,6 +10,10 @@ module namespace api="http://teipublisher.com/api/custom";
 
 (: Add your own module imports here :)
 import module namespace rutil="http://e-editiones.org/roaster/util";
+import module namespace config="http://www.tei-c.org/tei-simple/config" at "config.xqm";
+
+declare namespace tei="http://www.tei-c.org/ns/1.0";
+
 
 (:~
  : Keep this. This function does the actual lookup in the imported modules.
@@ -23,4 +27,13 @@ declare function api:lookup($name as xs:string, $arity as xs:integer) {
 };
 
 declare function api:sections($request as map(*)) {
-    'test'};
+    <ul>{
+        let $doc := config:get-document($request?parameters?id)
+        let $category := $doc//tei:catDesc
+        let $collection := collection($config:data-root || '/about')//tei:teiHeader[ft:query(., 'category:' || $category)]
+        for $section in $collection
+        order by $section//tei:catDesc/@n
+        return 
+            <li><a href="{util:document-name($section)}" style="text-decoration:none;color:inherit">{$section//tei:title[1]/string()}</a></li>
+    }</ul>
+};

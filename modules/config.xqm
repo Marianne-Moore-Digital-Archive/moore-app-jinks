@@ -450,7 +450,7 @@ declare function config:collection-config($collection as xs:string?, $docUri as 
         case "about" return
 			 map {
                 "odd": "about.odd",
-                "view": "single",
+                "view": "div",
                 "depth": $config:pagination-depth,
                 "fill": $config:pagination-fill,
                 "template": "about.html"

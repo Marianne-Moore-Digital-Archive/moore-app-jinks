@@ -1,4 +1,4 @@
-<?xml-model href="teipublisher_odds.xsd"?>
+<?teipublisher output="web"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:pb="http://teipublisher.com/1.0" xml:lang="en">
     <teiHeader>
         <fileDesc>
@@ -41,6 +41,19 @@
         <body>
             <schemaSpec start="TEI teiCorpus" ident="about" source="teipublisher.odd">
            
+            <elementSpec ident="figure" mode="change">
+                    <model predicate="head or @rendition='simple:display'" behaviour="block"/>
+                    <model behaviour="block"/>
+                </elementSpec>
+                <elementSpec ident="graphic" mode="change">
+                    <model behaviour="graphic">
+            <param name="url" value="@url"/>
+            <param name="width" value="@width"/>
+            <param name="height" value="@height"/>
+            <param name="scale" value="@scale || '%'"/>
+            <param name="title" value="head((desc, parent::figure/figDesc))"/>
+        </model>
+                </elementSpec>
             </schemaSpec>
         </body>
     </text>
