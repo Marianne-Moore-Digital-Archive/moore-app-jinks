@@ -29,7 +29,7 @@
          </classDecl>
       </encodingDesc>
    </teiHeader>
-   <text>
+  <text>
       <body>
          <div>
             <head>Example of paragraph body text.</head>
@@ -100,20 +100,17 @@
                and a left-justified image that should appear
                to either side of the main text.</head>
             <p>Here is a paragraph that should be followed
-               by an image center-justified below it at 120% scale.</p>
+               by an image center-justified below it at maximum width.</p>
             <figure>
                <figDesc>Front cover of Notebook
-                  07.02.03</figDesc>
-               <graphic scale="120"
-                  url="http://mmda-notebooks.us.reclaim.cloud/exist/apps/moore/resources/images/notebooks/nb07_02_03_0001_recto.jpg"
-               />
+                     07.02.03</figDesc>
+               <graphic width="100%" url="http://mmda-notebooks.us.reclaim.cloud/exist/apps/moore/resources/images/notebooks/nb07_02_03_0001_recto.jpg"/>
             </figure>
-            <p><figure rend="right">
+            <p>
+                    <figure rend="right">
                   <figDesc>Front cover of Notebook
                      07.02.03</figDesc>
-                  <graphic scale="30"
-                     url="http://mmda-notebooks.us.reclaim.cloud/exist/apps/moore/resources/images/notebooks/nb07_02_03_0001_recto.jpg"
-                  />
+                  <graphic width="30%" url="http://mmda-notebooks.us.reclaim.cloud/exist/apps/moore/resources/images/notebooks/nb07_02_03_0001_recto.jpg"/>
                </figure>Here is a paragraph with an image
                that should be placed to the right of the
                paragraph.. Here is a paragraph with an image
@@ -137,12 +134,11 @@
                paragraph. Here is a paragraph with an image
                that should be placed to the right of the
                paragraph.</p>
-            <p><figure rend="left">
+            <p>
+                    <figure rend="left">
                   <figDesc>Front cover of Notebook
                      07.02.03</figDesc>
-                  <graphic scale="30"
-                     url="http://mmda-notebooks.us.reclaim.cloud/exist/apps/moore/resources/images/notebooks/nb07_02_03_0001_recto.jpg"
-                  />
+                  <graphic width="30%" url="http://mmda-notebooks.us.reclaim.cloud/exist/apps/moore/resources/images/notebooks/nb07_02_03_0001_recto.jpg"/>
                </figure>Here is a paragraph with an image
                that should be placed to the left of the
                paragraph. Here is a paragraph with an image
@@ -177,7 +173,8 @@
                   value "bullet" value present.</head>
                <head>People</head>
                <item>Director <list>
-                     <item><p>Cristanne Miller (2015 - ),
+                     <item>
+                                <p>Cristanne Miller (2015 - ),
                            SUNY Distinguished Professor and
                            Edward H. Butler Professor of
                            Literature, University at
@@ -209,10 +206,13 @@
                            2024). Miller also serves on the
                            Editorial Board of ModNets
                            (http://www.modnets.org/
-                        ).</p></item>
-                  </list></item>
+                        ).</p>
+                            </item>
+                  </list>
+                    </item>
                <item>Associate Directors <list>
-                     <item><p> Elizabeth Gregory (Current
+                     <item>
+                                <p> Elizabeth Gregory (Current
                            Project Manager, 2015 - ), is the
                            Taylor Professor of Gender &amp;
                            Sexuality Studies, a Professor of
@@ -242,8 +242,10 @@
                               <title>21st-Century Marianne
                               Moore: Essays from a Critical
                               Renaissance</title> (Palgrave,
-                           2017).</p></item>
-                     <item><p>Luke Carson (2020 -; Datebook
+                           2017).</p>
+                            </item>
+                     <item>
+                                <p>Luke Carson (2020 -; Datebook
                            Series Editor, 2021 - ),
                            Associate Professor of English,
                            University of Victoria, BC</p>
@@ -270,8 +272,10 @@
                               1932–1936</title> and
                               <title>Adversity and Grace:
                               Marianne Moore
-                              1936–1941</title>. </p></item>
-                     <item><p>Technical Director, Nikolaus
+                              1936–1941</title>. </p>
+                            </item>
+                     <item>
+                                <p>Technical Director, Nikolaus
                            Wasmoen (2015 - ), Project
                            Director and Manager for DH
                            Faculty Projects, University at
@@ -291,8 +295,10 @@
                            Education Director of the
                            Association for Documentary
                            Editing (ADE),
-                        2017–2019.</p></item>
-                  </list></item>
+                        2017–2019.</p>
+                            </item>
+                  </list>
+                    </item>
             </list>
          </div>
          <div>
@@ -310,11 +316,9 @@
                   <cell role="data">Extent</cell>
                </row>
                <row role="data">
-                  <cell role="label"><ref
-                        target="/mmda_nb07_01_04_viewerURL"
-                        >Viewer</ref>|<ref
-                        target="/mmda_nb07_01_04_introURL"
-                        >Introduction</ref></cell>
+                  <cell role="label">
+                            <ref target="/mmda_nb07_01_04_viewerURL">Viewer</ref>|<ref target="/mmda_nb07_01_04_introURL">Introduction</ref>
+                        </cell>
                   <cell role="data">1922</cell>
                   <cell role="data">1930</cell>
                   <cell role="data">Moore 07.04.04</cell>
@@ -325,11 +329,9 @@
                      cm.</cell>
                </row>
                <row role="data">
-                  <cell role="label"><ref
-                        target="/mmda_nb07_01_04_viewerURL"
-                        >Viewer</ref>|<ref
-                        target="/mmda_nb07_01_04_introURL"
-                        >Introduction</ref></cell>
+                  <cell role="label">
+                            <ref target="/mmda_nb07_01_04_viewerURL">Viewer</ref>|<ref target="/mmda_nb07_01_04_introURL">Introduction</ref>
+                        </cell>
                   <cell role="data">1923</cell>
                   <cell role="data">1923</cell>
                   <cell role="data">Moore 07.01.04</cell>
@@ -339,11 +341,9 @@
                      leaves) ; 14 cm. (in case).</cell>
                </row>
                <row role="data">
-                  <cell role="label"><ref
-                        target="/mmda_nb07_01_04_viewerURL"
-                        >Viewer</ref>|<ref
-                        target="/mmda_nb07_01_04_introURL"
-                        >Introduction</ref></cell>
+                  <cell role="label">
+                            <ref target="/mmda_nb07_01_04_viewerURL">Viewer</ref>|<ref target="/mmda_nb07_01_04_introURL">Introduction</ref>
+                        </cell>
                   <cell role="data">1929</cell>
                   <cell role="data">1940</cell>
                   <cell role="data">Moore 07.03.11</cell>
@@ -353,11 +353,9 @@
                      leaves) + 3 enclosures ; 14 cm.</cell>
                </row>
                <row role="data">
-                  <cell role="label"><ref
-                        target="/mmda_nb07_01_04_viewerURL"
-                        >Viewer</ref>|<ref
-                        target="/mmda_nb07_01_04_introURL"
-                        >Introduction</ref></cell>
+                  <cell role="label">
+                            <ref target="/mmda_nb07_01_04_viewerURL">Viewer</ref>|<ref target="/mmda_nb07_01_04_introURL">Introduction</ref>
+                        </cell>
                   <cell role="data">1933 (ca.)</cell>
                   <cell role="data">1940</cell>
                   <cell role="data">Moore 07.04.07</cell>
