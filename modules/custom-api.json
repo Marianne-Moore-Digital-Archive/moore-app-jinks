@@ -98,6 +98,43 @@
 					}
 				}
 			}
+		},
+		"/api/table/{id}": {
+            "get": {
+                "summary": "Data for table",
+                "description": "Data for table",
+				"tags": ["view"],
+                "operationId": "custom:table",
+                "parameters": [
+					{
+						"name": "id",
+						"in": "path",
+						"required": true,
+						"schema": {
+							"type": "string"
+						}
+					},
+					{
+						"name": "order",
+						"in": "query",
+						"schema": {
+							"type": "string"
+						}
+					}
+				],
+				"responses": {
+                    "200": {
+                        "description": "List of all people as JSON array",
+                        "content": {
+                            "application/json": {
+                                "schema":{
+                                    "type": "array"
+                                }
+                            }
+                        }
+                    }
+				}
+			}			
 		}
     },
     "security": [

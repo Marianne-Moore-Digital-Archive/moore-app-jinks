@@ -34,3 +34,16 @@ declare function pmf:page-number($pb as element()) {
     return 
         'p. ' || $page || $side
     };
+
+declare function pmf:create-table($table as element()) {
+    let $id := $table/@xml:id
+    return
+(:         css-path="{$config:context-path}/resources/css/gridjs":)
+        <pb-table-grid source="api/table/{$id}" resizable="resizable">
+            {for $column in $table/tei:row[@role eq 'label']/tei:cell
+            let $label := $column/string()
+            return 
+                <pb-table-column label="{$label}" property="{replace($label, '\s+', '_')}" sort="sort"></pb-table-column>
+            }
+        </pb-table-grid>
+    };

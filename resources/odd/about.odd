@@ -70,9 +70,25 @@
         </model>
                 </elementSpec>
             <elementSpec ident="figDesc" mode="add">
-        <model behaviour="inline">
+                    <model behaviour="inline">
             <outputRendition xml:space="preserve">
             font-size:smaller;
+            </outputRendition>
+        </model>
+                </elementSpec>
+                <elementSpec ident="cell" mode="change">
+                    <model predicate="$parameters?mode eq 'table-data'" behaviour="inline"/>
+                    <model behaviour="cell">
+            <desc>Insert table cell. </desc>
+        </model>
+                </elementSpec>
+                <elementSpec ident="table" mode="change">
+        <model predicate="@xml:id" behaviour="pass-through">
+            <param name="content" value="ext-html:create-table(.)"/>
+        </model>
+        <model behaviour="table">
+            <outputRendition xml:space="preserve">
+            font-size: smaller; background-color: #F0F0F0;
             </outputRendition>
         </model>
     </elementSpec>
