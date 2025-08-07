@@ -302,7 +302,7 @@
          <div>
             <head>Partial example of a sortable/filterable
                table.</head>
-            <table rows="4" cols="6">
+            <table rows="4" cols="6" xml:id="table1">
                <head>Available Notebook Editions</head>
                <row role="label">
                   <cell role="data">Access</cell>
