@@ -216,7 +216,7 @@
   "type" : "theme",
   "address-by-id" : false,
   "skip" : [ "^doc/.*$", "setup.xql", "config.json" ],
-  "odds" : [ "teipublisher.odd", "dta.odd", "moore.odd" ],
+  "odds" : [ "teipublisher.odd", "dta.odd", "moore.odd", "about.odd" ],
   "docker" : {
     "eXist" : "6.2.0",
     "features" : {

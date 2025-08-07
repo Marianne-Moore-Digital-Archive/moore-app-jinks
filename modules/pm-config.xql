@@ -3,6 +3,7 @@ xquery version "3.1";
 
 module namespace pm-config="http://www.tei-c.org/tei-simple/pm-config";
 
+import module namespace pm-about-web="http://www.tei-c.org/pm/models/about/web/module" at "../transform/about-web-module.xql";
 import module namespace pm-moore-web="http://www.tei-c.org/pm/models/moore/web/module" at "../transform/moore-web-module.xql";
 import module namespace pm-moore-print="http://www.tei-c.org/pm/models/moore/print/module" at "../transform/moore-print-module.xql";
 import module namespace pm-moore-latex="http://www.tei-c.org/pm/models/moore/latex/module" at "../transform/moore-latex-module.xql";
@@ -21,7 +22,8 @@ import module namespace pm-dta-fo="http://www.tei-c.org/pm/models/dta/fo/module"
 
 declare variable $pm-config:web-transform := function($xml as node()*, $parameters as map(*)?, $odd as xs:string?) {
     switch ($odd)
-    case "moore.odd" return pm-moore-web:transform($xml, $parameters)
+    case "about.odd" return pm-about-web:transform($xml, $parameters)
+case "moore.odd" return pm-moore-web:transform($xml, $parameters)
 case "teipublisher.odd" return pm-teipublisher-web:transform($xml, $parameters)
 case "dta.odd" return pm-dta-web:transform($xml, $parameters)
     default return pm-moore-web:transform($xml, $parameters)

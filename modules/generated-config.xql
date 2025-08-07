@@ -33,7 +33,7 @@ declare variable $config:odd-internal :=
 
 declare variable $config:odd-available :=
 
-( "teipublisher.odd", "dta.odd", "moore.odd" )
+( "teipublisher.odd", "dta.odd", "moore.odd", "about.odd" )
 ;
 
 

@@ -86,7 +86,7 @@
     "abbrev" : "moore"
   },
   "label" : "Marianne Moore Notebooks",
-  "odds" : [ "moore.odd" ],
+  "odds" : [ "moore.odd", "about.odd" ],
   "id" : "https://e-editiones.org/apps/moore",
   "defaults" : {
     "upload" : "notebooks",
