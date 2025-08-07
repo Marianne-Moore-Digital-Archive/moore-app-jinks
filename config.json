@@ -101,5 +101,8 @@
       "placement" : "right",
       "enabled" : false
     }
+  },
+  "script" : {
+    "webcomponents" : "local"
   }
 }

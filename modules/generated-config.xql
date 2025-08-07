@@ -5,7 +5,7 @@ xquery version "3.1";
  :)
 module namespace config="https://e-editiones.org/tei-publisher/generator/config";
 
-declare variable $config:webcomponents := "2.26.0-next-3.10";
+declare variable $config:webcomponents := "local";
 declare variable $config:webcomponents-cdn := "https://cdn.jsdelivr.net/npm/@teipublisher/pb-components";
 declare variable $config:fore := "";
 
