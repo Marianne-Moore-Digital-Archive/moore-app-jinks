@@ -42,18 +42,40 @@
             <schemaSpec start="TEI teiCorpus" ident="about" source="teipublisher.odd">
            
             <elementSpec ident="figure" mode="change">
-                    <model predicate="head or @rendition='simple:display'" behaviour="block"/>
-                    <model behaviour="block"/>
+                    <model predicate="@rend eq 'right'" behaviour="pass-through">
+            <param name="style" value="let $width := if (graphic/@width) then 'width:' || graphic/@width || '; ' else () let $height := if (graphic/@height) then 'height:' || graphic/@width || '; ' else () return 'float:right; margin: 0 0 1em 1em; ' || $width || $height"/>
+            <pb:template xmlns="" xml:space="preserve"><span class="tei-figure right" style="[[style]]">[[content]]</span></pb:template>
+        </model>
+                    <model predicate="@rend eq 'left'" behaviour="pass-through">
+            <param name="style" value="let $width := if (graphic/@width) then 'width:' || graphic/@width || '; ' else () let $height := if (graphic/@height) then 'height:' || graphic/@width || '; ' else () return 'font-size: smaller;float:left; margin: 0 1em 1em 0; ' || $width || $height"/>
+            <pb:template xmlns="" xml:space="preserve"><span class="tei-figure left" style="[[style]]">[[content]]</span></pb:template>
+        </model>
+                    <model behaviour="block">
+            <outputRendition xml:space="preserve">
+            text-align:center; margin: 1em 0;
+            </outputRendition>
+        </model>
                 </elementSpec>
                 <elementSpec ident="graphic" mode="change">
+                    <model predicate="parent::figure/@rend = ('right', 'left')" behaviour="graphic">
+            <param name="url" value="@url"/>
+            <param name="title" value="head((desc, parent::figure/figDesc))"/>
+        </model>
                     <model behaviour="graphic">
             <param name="url" value="@url"/>
             <param name="width" value="@width"/>
             <param name="height" value="@height"/>
-            <param name="scale" value="@scale || '%'"/>
+            <param name="scale" value="@scale"/>
             <param name="title" value="head((desc, parent::figure/figDesc))"/>
         </model>
                 </elementSpec>
+            <elementSpec ident="figDesc" mode="add">
+        <model behaviour="inline">
+            <outputRendition xml:space="preserve">
+            font-size:smaller;
+            </outputRendition>
+        </model>
+    </elementSpec>
             </schemaSpec>
         </body>
     </text>
