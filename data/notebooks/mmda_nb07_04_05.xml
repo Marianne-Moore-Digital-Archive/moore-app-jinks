@@ -44,7 +44,6 @@
                     <licence>[License info]</licence>
                 </availability>
                 <idno>07.04.05</idno>
-                <date>August 7, 1960 – 1969</date>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -84,6 +83,11 @@
                 </msDesc>
             </sourceDesc>
         </fileDesc>
+        <profileDesc>
+            <creation>
+                <origDate from="1960-08-07" to="1969">August 7, 1960 – 1969</origDate>
+            </creation>
+        </profileDesc>
         <!-- ModNets RDF 
             
             <encodingDesc>

@@ -55,6 +55,11 @@
                 </msDesc>
             </sourceDesc>
         </fileDesc>
+        <profileDesc>
+            <creation>
+                <origDate from="1940-08-07" to="1949">August 7, 1940 – 1949</origDate>
+            </creation>
+        </profileDesc>
     </teiHeader>
     <!--
     <teiHeader>
