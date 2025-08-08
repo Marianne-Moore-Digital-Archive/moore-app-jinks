@@ -67,6 +67,10 @@
         <copy todir="${app.build.dir}/resources/images/leaflet">
             <fileset dir="node_modules/leaflet/dist/images"/>
         </copy>
+
+        <copy todir="${app.build.dir}/resources/css">
+            <fileset dir="resources/css/gridjs"/>
+        </copy>
     </target>
     
     <target name="xar" depends="clean,npm.install,git.revision,prepare">        

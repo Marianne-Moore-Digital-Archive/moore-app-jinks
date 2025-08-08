@@ -38,8 +38,7 @@ declare function pmf:page-number($pb as element()) {
 declare function pmf:create-table($table as element()) {
     let $id := $table/@xml:id
     return
-(:         css-path="{$config:context-path}/resources/css/gridjs":)
-        <pb-table-grid source="api/table/{$id}" resizable="resizable">
+        <pb-table-grid source="api/table/{$id}" resizable="resizable" css-path="{$config:context-path}/resources/css/gridjs">
             {for $column in $table/tei:row[@role eq 'label']/tei:cell
             let $label := $column/string()
             return 
