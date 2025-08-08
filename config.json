@@ -101,6 +101,12 @@
     "register" : {
       "placement" : "right",
       "enabled" : false
+    },
+    "toolbar" : {
+      "zoom" : true,
+      "navigation" : true,
+      "parent" : false,
+      "enabled" : true
     }
   },
   "script" : {

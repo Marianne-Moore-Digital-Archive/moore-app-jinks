@@ -39,12 +39,8 @@
     <text>
         <body>
             <schemaSpec start="TEI teiCorpus" ident="moore" source="teipublisher.odd"> <elementSpec ident="pb" mode="change">
-                    <model predicate="$parameters?mode='toc'" behaviour="inline">
+                    <model predicate="$parameters?mode= ('toc', 'title')" behaviour="inline">
             <param name="content" value="ext-html:page-number(.)"/>
-        </model>
-                    <model predicate="$parameters?mode='title'" behaviour="heading">
-            <param name="content" value="ext-html:breadcrumbs(.)"/>
-            <param name="level" value="5"/>
         </model>
                     <model predicate="@facs" behaviour="webcomponent">
             <desc>Use the url from the facs attribute to link with image</desc>
@@ -151,7 +147,7 @@
                 </elementSpec>
                 <elementSpec ident="div" mode="change">
                     <model predicate="$parameters?mode='title'" behaviour="pass-through">
-            <param name="content" value="pb"/>
+            <param name="content" value="descendant::pb"/>
         </model>
                     <model predicate="lg[@type = ('vertical', 'sideways')]" behaviour="block">
             <outputRendition xml:space="preserve">
@@ -214,6 +210,9 @@
         </model>
                 </elementSpec>
                 <elementSpec ident="titleStmt" mode="change">
+                    <model predicate="$parameters?mode eq 'breadcrumb'" behaviour="inline">
+            <param name="content" value="head(title)/string()"/>
+        </model>
                     <model output="latex" behaviour="meta">
             <param name="content" value="."/>
         </model>

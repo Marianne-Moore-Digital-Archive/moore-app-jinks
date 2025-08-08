@@ -176,7 +176,7 @@
     "toolbar" : {
       "zoom" : true,
       "navigation" : true,
-      "parent" : true,
+      "parent" : false,
       "enabled" : true
     },
     "hero" : false,
