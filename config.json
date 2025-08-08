@@ -89,6 +89,7 @@
   "odds" : [ "moore.odd", "about.odd" ],
   "id" : "https://e-editiones.org/apps/moore",
   "defaults" : {
+    "language": "en",
     "upload" : "notebooks",
     "data-default" : "notebooks",
     "view" : "page",

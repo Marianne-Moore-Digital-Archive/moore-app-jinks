@@ -61,7 +61,7 @@ declare variable $config:pagination-fill := 5;
 
 declare variable $config:address-by-id as xs:boolean :=  false() ;
 
-declare variable $config:default-language as xs:string := "";
+declare variable $config:default-language as xs:string := "en";
 
 (:~
  : Use the JSON configuration to determine which configuration applies for which collection

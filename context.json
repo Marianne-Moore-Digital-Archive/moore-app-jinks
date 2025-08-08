@@ -235,6 +235,7 @@
   },
   "_overwrite" : "default",
   "defaults" : {
+    "language": "en",
     "sort" : "date",
     "data" : "data",
     "search" : "div",
