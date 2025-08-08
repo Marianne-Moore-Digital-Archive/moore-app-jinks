@@ -21,50 +21,28 @@ declare function facets-config:get-name($id as xs:string, $type as xs:string) as
  :)
 declare variable $facets-config:facets := [
     map {
-        "dimension": "place",
-        "heading": "serafin.facets.place",
+        "dimension": "startDate",
+        "heading": "Start date",
+        "max": 3,
+        "hierarchical": true()
+    },
+    map {
+        "dimension": "endDate",
+        "heading": "End date",
+        "max": 3,
+        "hierarchical": true()
+    },
+    map {
+        "dimension": "genre",
+        "heading": "Genres",
         "max": 3,
         "hierarchical": false(),
-        "source": "api/search/facets/place",
         "output": function($label) {
-            collection($config:register-root)/id($label)/tei:placeName[@type = "main"]/string()
-        }
-    },
-    map {
-        "dimension": "person",
-        "heading": "serafin.facets.author",
-        "max": 3,
-        "hierarchical": false(),
-        "source": "api/search/facets/person",
-        "output": function($label) {
-            collection($config:register-root)/id($label)/tei:persName[@type = "main"]/string()
-        }
-    },
-    map {
-        "dimension": "year",
-        "heading": "serafin.facets.date",
-        "max": 3,
-        "hierarchical": false(),
-        "source": "api/search/facets/year"
-    },
-    map {
-        "dimension": "language",
-        "heading": "facets.language",
-        "max": 5,
-        "hierarchical": false(),
-        "output": function($label, $language) {
-            if (matches($language, "^pl-?")) then
-                switch($label)
-                case "it" return "włoski"
-                case "cz" return "czeski"
-                case "la" return "łaciński"
-                default return $label
-            else
-                switch($label)
-                    case "it" return "Italian"
-                    case "cz" return "Czech"
-                    case "la" return "Latin"
-                    default return $label
-        }
+            switch($label)
+                case 'read' return 'Reading'
+                case 'verse' return 'Verse'
+                case 'conv' return 'Conversation'
+                default return upper-case(substring($label, 1, 1)) || substring($label, 2)
+            }
     }
 ];

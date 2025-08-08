@@ -48,18 +48,10 @@ declare function idx:get-metadata($root as element(), $field as xs:string) {
                     $header/@xml:lang,
                     root($root)/*/@xml:lang
                 ))
-            case "date" return head((
-                $header//tei:correspDesc/tei:correspAction/tei:date/@when,
-                $header//tei:sourceDesc/(tei:bibl|tei:biblFull)/tei:publicationStmt/tei:date,
-                $header//tei:sourceDesc/(tei:bibl|tei:biblFull)/tei:date/@when,
-                $header//tei:fileDesc/tei:editionStmt/tei:edition/tei:date,
-                $header//tei:publicationStmt/tei:date
-            ))
-            case "genre" return (
-                idx:get-genre($header),
-                root($root)//dbk:info/dbk:keywordset[@vocab="#genre"]/dbk:keyword,
-                root($root)//article-meta/kwd-group[@kwd-group-type="genre"]/kwd
-            )
+            case "date" return $header//tei:origDate/@from
+            case "startDate" return $header//tei:origDate/@from
+            case "endDate" return $header//tei:origDate/@to
+            case "genre" return $root//tei:l/tokenize(@rend, '\s+')
             case "category" return
                 $header//tei:catDesc
             case "feature" return (
