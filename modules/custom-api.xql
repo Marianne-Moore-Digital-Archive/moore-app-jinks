@@ -12,6 +12,10 @@ module namespace api="http://teipublisher.com/api/custom";
 import module namespace rutil="http://e-editiones.org/roaster/util";
 import module namespace config="http://www.tei-c.org/tei-simple/config" at "config.xqm";
 import module namespace pm-config="http://www.tei-c.org/tei-simple/pm-config" at "pm-config.xql";
+import module namespace pages="http://www.tei-c.org/tei-simple/pages" at "lib/pages.xql";
+import module namespace cutil="http://teipublisher.com/api/cache" at "lib/api/caching.xql";
+import module namespace router="http://e-editiones.org/roaster";
+import module namespace errors = "http://e-editiones.org/roaster/errors";
 
 
 declare namespace tei="http://www.tei-c.org/ns/1.0";
@@ -65,3 +69,37 @@ declare function api:table($request as map(*)) {
                 }
             }
     };
+
+declare function api:toc-pages($request as map(*)) {
+    let $collapse := $request?parameters?collapse
+    let $doc := xmldb:decode-uri($request?parameters?id)
+    let $documents := config:get-document($doc)
+    return
+        if($documents)
+        then (
+            cutil:check-last-modified($request, $documents, function($request as map(*), $documents as node()*) {
+                let $xml := pages:load-xml($documents, $request?parameters?view, (), $doc)
+                return
+                if (exists($xml)) then
+                    api:list-of-pages(root($xml?data), $xml, $request?parameters?target, $collapse)
+                else
+                    error($errors:NOT_FOUND, "Document " || $doc || " not found")
+                })
+        ) else (
+            router:response(404, "text/text", $doc)        
+        )
+    };
+
+declare function api:list-of-pages($node, $model as map(*), $target as xs:string?,
+    $collapse as xs:boolean?) {
+        <ul>
+        {
+            let $pbs := $node/descendant::tei:pb
+            for $pb in $pbs
+            let $nodeId :=  util:node-id($pb)
+            let $html := $pm-config:web-transform($pb, map { "mode": "toc", "root": $pb }, $model?config?odd)
+            return 
+                <li><pb-link node-id="{$nodeId}" emit="{$target}" subscribe="{$target}">{$html}</pb-link></li>
+        }
+        </ul>
+};

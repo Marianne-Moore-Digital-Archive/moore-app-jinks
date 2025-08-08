@@ -1,27 +1,21 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <template>
     ---json
     {
         "templating": {
-            "extends": "templates/layouts/content.html"
+            "extends": "templates/layouts/content-notebooks.html"
         },
         "urls": {
-            "ignore": "selectors"
+            "ignore": ["selectors", "view", "odd"]
         }
     }
     ---
-    [% template toolbar %]
-    <li>
-        <pb-toggle-feature name="p_norm" selector=".lb,.running" emit="transcription" subscribe="transcription">
-            <pb-i18n key="document.normalized">Normalized View</pb-i18n>
-        </pb-toggle-feature>
-    </li>
-    [% endtemplate %]
     [% template breadcrumb %]
     <li>
         <nav aria-label="breadcrumb">
             <ul>
-                <li><a href="[[ $context-path ]]/browse.html?collection=[[ browse:parent-link($context) ]]">Documents</a></li>
+                <li>
+                    <a href="[[ $context-path ]]/browse.html?collection=[[ browse:parent-link($context) ]]">Documents</a>
+                </li>
                 <li>[[ $doc?transform-with($doc?content//tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[@type='main'], map { "mode": "breadcrumb" }, "dta.odd") ]]</li>
             </ul>
         </nav>
