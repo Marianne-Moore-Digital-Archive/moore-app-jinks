@@ -168,6 +168,7 @@
       "placement" : "right",
       "enabled" : false
     },
+    "facsimile": true,
     "upload" : true,
     "timeline" : {
       "document-view" : false,

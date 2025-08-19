@@ -107,7 +107,8 @@
       "navigation" : true,
       "parent" : false,
       "enabled" : true
-    }
+    },
+    "facsimile": true
   },
   "script" : {
     "webcomponents" : "local"
