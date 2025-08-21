@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <template>
     ---json
     {
@@ -38,7 +39,11 @@
         <!-- Content block -->
         [% block content %][% endblock %]
     </main>
-    [% block below-content %][% endblock %]
+    <div>
+        [% block below-content %]
+    [[ $doc?transform($doc?content//*:teiHeader, map { "mode": "metadata-doc", "view": "single" }) ]]
+    [% endblock %]
+    </div>
     <nav class="top-right">
         <ul>
             <li>

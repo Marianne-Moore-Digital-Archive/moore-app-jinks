@@ -6,7 +6,7 @@
     "description" : "Fix ODDs",
     "name" : "fix-odds"
   } ],
-  "profiles" : [ "base10", "registers", "timeline", "monograph", "docker", "landing-page", "theme-base10" ],
+  "profiles" : [ "base10", "demo-data", "registers", "timeline", "monograph", "docker", "landing-page", "theme-base10" ],
   "label" : "Marianne Moore Notebooks",
   "version" : "1.0.0",
   "id" : "https://e-editiones.org/apps/moore",
@@ -14,13 +14,26 @@
   "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/jinks-theme.css" ],
   "_noDeploy" : false,
   "template-suffix" : "\\.tpl",
-  "ignore" : [ "repo.xml", "resources/css/components.css" ],
+  "ignore" : [ "repo.xml", "resources/odd/teilite.rng", "resources/css/components.css" ],
   "target" : "/db/apps/moore",
   "menu" : {
     "language" : false,
     "delete" : true,
+    "replace" : true,
     "dark-mode" : true,
     "items" : [ {
+      "url" : null,
+      "id" : "Start"
+    }, {
+      "url" : null,
+      "id" : "people"
+    }, {
+      "url" : null,
+      "id" : "places"
+    }, {
+      "url" : null,
+      "id" : "explore"
+    }, {
       "subitems" : [ {
         "url" : "browse.html",
         "id" : "Notebook Viewer"
@@ -100,7 +113,7 @@
   "theme" : {
     "logo" : {
       "width" : "140px",
-      "height" : "60px",
+      "height" : "48px",
       "dark" : "../images/tei-publisher-logo-contrast-color.svg",
       "splash" : {
         "size" : "360px auto",
@@ -117,9 +130,10 @@
       "background-repeat" : "no-repeat"
     },
     "layout" : {
-      "right-width" : "min(30vw, 356px)",
-      "class" : "fixed-layout",
-      "left-width" : "min(30vw, 356px)"
+      "after-width" : "min(30vw, 356px)",
+      "max-width" : "108rem",
+      "before-width" : "min(30vw, 356px)",
+      "class" : "fixed-layout"
     },
     "menubar" : {
       "color" : "#ffffff",
@@ -141,7 +155,7 @@
         "weight" : "400"
       },
       "heading" : {
-        "family" : "'Noto Serif', sans-serif",
+        "family" : "'Inter', 'Noto', sans-serif",
         "size" : "1.2rem",
         "weight" : "400"
       },
@@ -149,7 +163,7 @@
         "size" : "0.9rem"
       },
       "content" : {
-        "family" : "'Noto Serif', Georgia, 'Times New Roman', serif",
+        "family" : "'Inter', Georgia, 'Times New Roman', serif",
         "line-height" : "150%",
         "size" : "1.125rem",
         "weight" : "400"
@@ -168,12 +182,12 @@
       "placement" : "right",
       "enabled" : false
     },
-    "facsimile": true,
     "upload" : true,
     "timeline" : {
       "document-view" : false,
       "enabled" : true
     },
+    "facsimile" : true,
     "toolbar" : {
       "zoom" : true,
       "navigation" : true,
@@ -217,7 +231,7 @@
   "type" : "theme",
   "address-by-id" : false,
   "skip" : [ "^doc/.*$", "setup.xql", "config.json" ],
-  "odds" : [ "teipublisher.odd", "dta.odd", "moore.odd", "about.odd" ],
+  "odds" : [ "teipublisher.odd", "serafin.odd", "dta.odd", "moore.odd", "about.odd" ],
   "docker" : {
     "eXist" : "6.2.0",
     "features" : {
@@ -236,8 +250,8 @@
   },
   "_overwrite" : "default",
   "defaults" : {
-    "language": "en",
     "sort" : "date",
+    "language" : "en",
     "data" : "data",
     "search" : "div",
     "landing" : "index.html",
@@ -300,7 +314,7 @@
     "redirect" : {
       "" : "1/index.html"
     },
-    "styles" : [ "resources/css/static.css", "transform/serafin.css", "transform/dta.css" ],
+    "styles" : [ "resources/css/static.css", "transform/teipublisher.css", "transform/dta.css" ],
     "facets" : [ "places" ],
     "collections" : {
       "" : {

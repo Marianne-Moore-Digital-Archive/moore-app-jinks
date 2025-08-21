@@ -1,20 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<main class="place-details">
+<template>
     ---json
     {
         "templating": {
-            "extends": "static/templates/layouts/base.html"
+            "extends": "static/templates/layouts/content.html"
         },
         "features": {
             "toolbar": {
-                "zoom": false
+                "zoom": false,
+                "navigation": false
             },
             "toc": {
                 "enabled": false
             }
         },
         "styles": [
-            "transform/serafin.css"
+            "transform/teipublisher.css",
+            "resources/css/registers-theme.css"
         ]
     }
     ---
@@ -28,11 +30,14 @@
         </nav>
     </li>
     [% endtemplate %]
+    [% template after %]
     <pb-leaflet-map id="map" subscribe="map" emit="map" zoom="5" cluster="" latitude="[[ $place?latitude ]]" longitude="[[ $place?longitude ]]">
         <pb-map-layer show="" base="" label="Mapbox OSM" url="https://api.mapbox.com/styles/v1/mapbox/streets-v11/tiles/{z}/{x}/{y}?access_token={accessToken}" max-zoom="19" access-token="pk.eyJ1Ijoid29sZmdhbmdtbSIsImEiOiJjam1kMjVpMnUwNm9wM3JwMzdsNGhhcnZ0In0.v65crewF-dkNsPF3o1Q4uw" attribution="© Mapbox © OpenStreetMap"/>
     </pb-leaflet-map>
+    [% endtemplate %]
+
     <section class="place">
         <pb-geolocation latitude="[[ $place?latitude ]]" longitude="[[ $place?longitude]]" label="[[ $place?label ]]" emit="map" auto="auto" wait-for="#map"/>
         [[ $parts?default?content ]]
     </section>
-</main>
+</template>

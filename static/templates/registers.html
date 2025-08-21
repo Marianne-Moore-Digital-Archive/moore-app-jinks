@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<main>
+<template>
     ---json
     {
         "templating": {
-            "extends": "static/templates/layouts/base.html"
+            "extends": "static/templates/layouts/content.html"
         },
-        "layout": "sticky-layout",
         "script": {
             "extra-components": [
                 "pb-leaflet-map"
@@ -14,10 +13,14 @@
         "features": {
             "toc": {
                 "enabled": false
+            },
+            "toolbar": {
+                "navigation": false
             }
         },
         "styles": [
-            "resources/css/registers-theme.css"
+            "resources/css/registers-theme.css",
+            "resources/css/correspondence-theme.css"
         ]
     }
     ---
@@ -31,11 +34,21 @@
         </nav>
     </li>
     [% endtemplate %]
-    [% template above-content %]
-    <header class="correspondence content">
+
+    [% template toolbar %]
+    <li>
         [[ $parts?metadata?content ]]
-    </header>
+    </li>
     [% endtemplate %]
+
+    [% template after %]
+    [[ $parts?register?content ]]
+
+    <pb-leaflet-map id="map" zoom="11" fit-markers="fit-markers" subscribe="map">
+        <pb-map-layer show="" base="" label="OpenTopo Map" url="https://{s}.tile.openstreetmap.de/tiles/osmde/{z}/{x}/{y}.png" max-zoom="19" attribution="© &lt;a href=&#34;https://www.openstreetmap.org/copyright&#34;&gt;OpenStreetMap&lt;/a&gt; contributors"/>
+    </pb-leaflet-map>
+    [% endtemplate %]
+
     <div class="content">
     [[ $parts?default?content ]]
     [[ $parts?default?footnotes ]]
@@ -44,13 +57,4 @@
         [[ $parts?translation?content ]]
         [[ $parts?translation?footnotes ]]
     </div>
-    [% template sidebar %]
-    <aside class="right">
-        [[ $parts?register?content ]]
-
-        <pb-leaflet-map id="map" zoom="11" fit-markers="fit-markers">
-            <pb-map-layer show="" base="" label="OpenTopo Map" url="https://{s}.tile.openstreetmap.de/tiles/osmde/{z}/{x}/{y}.png" max-zoom="19" attribution="© &lt;a href=&#34;https://www.openstreetmap.org/copyright&#34;&gt;OpenStreetMap&lt;/a&gt; contributors"/>
-        </pb-leaflet-map>
-    </aside>
-    [% endtemplate %]
-</main>
+</template>

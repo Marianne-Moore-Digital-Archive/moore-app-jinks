@@ -10,7 +10,7 @@
     --jinks-logo-light: url("../images/tei-publisher-logo-contrast-color.svg");
     --jinks-logo-dark: url("../images/tei-publisher-logo-contrast-color.svg");
     --jinks-logo-image-width: 140px;
-    --jinks-logo-image-height: 60px;
+    --jinks-logo-image-height: 48px;
     --jinks-logo-margin-right: 1rem;
 
     /* Image backgrounds */
@@ -37,7 +37,7 @@
     
 
     --jinks-menubar-background-color: var(--jinks-colors-500);
-    --jinks-menubar-color: var(--jinks-colors-inverse);
+    --jinks-menubar-color: var(--jinks-colors-light);
     --jinks-menubar-font-size: 14px;
     --jinks-menubar-button-color: rgba(165, 165, 165, 0.4);
     --jinks-toolbar-background-color: var(--jinks-colors-accent);
@@ -60,11 +60,11 @@
     --jinks-base-line-height: 140%;
     --jinks-base-font-weight: 400;
 
-    --jinks-content-font-family: 'Noto Serif', Georgia, 'Times New Roman', serif;
+    --jinks-content-font-family: 'Inter', Georgia, 'Times New Roman', serif;
     --jinks-content-font-size: 1.125rem;
     --jinks-content-line-height: 150%;
 
-    --jinks-heading-font-family: 'Noto Serif', sans-serif;
+    --jinks-heading-font-family: 'Inter', 'Noto', sans-serif;
     --jinks-heading-font-weight: 600 !important;
     --jinks-heading-line-height: 1.2;
 
@@ -74,6 +74,7 @@
     --jinks-footnote-font-size: 0.9rem;
 
     --jinks-content-max-width: 70rem;
+    --jinks-page-max-width: 108rem;
 
     /* colors */
     --jinks-text-color: var(--jinks-colors-dark);
@@ -89,7 +90,7 @@
 
     /* Background colors */
     --jinks-background-color: var(--jinks-colors-200);
-    --jinks-background-color-light: var(--jinks-background-color);
+    --jinks-background-color-light: var(--jinks-colors-200);
     --jinks-background-color-dark: var(--jinks-colors-700);
 
     /* Header, menubar, toolbar, drawer, footer, splash */
@@ -138,8 +139,8 @@
     /* table of contents */
     --jinks-toc-indent: 1rem;
 
-    --jinks-layout-default-left-width: 356px;
-    --jinks-layout-default-right-width: 356px;
+    --jinks-layout-default-before-width: 356px;
+    --jinks-layout-default-after-width: 356px;
 
     /* variables passed to tei-publisher-components */
     --pb-base-font-family: var(--jinks-base-font-family);

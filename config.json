@@ -23,7 +23,7 @@
     "delete" : true,
     "replace" : true,
     "dark-mode" : true,
-    "items" : [{
+    "items" : [ {
       "url" : null,
       "id" : "Start"
     }, {
@@ -35,7 +35,7 @@
     }, {
       "url" : null,
       "id" : "explore"
-    },{
+    }, {
       "subitems" : [ {
         "url" : "browse.html",
         "id" : "Notebook Viewer"

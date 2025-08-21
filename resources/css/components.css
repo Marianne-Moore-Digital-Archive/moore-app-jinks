@@ -1,3 +1,22 @@
+:root {
+    --jinks-colors-700: #2D2B26;
+    --jinks-colors-600: #555041;
+    --jinks-colors-500: #6f6b5d;
+    --jinks-colors-400: #CFCDC5;
+    --jinks-colors-300: #DCDAD4;
+    --jinks-colors-200: #F6F6F3;
+    --jinks-colors-100: #FCFCF8;
+    --jinks-colors-50: #FEFEF9;
+
+    --jinks-colors-light: #FCFCF8;
+    --jinks-colors-grey: #5A5A5A;
+    --jinks-colors-dark: #4C5F41;
+    --jinks-colors-medium: #DBDBD0;
+    --jinks-colors-accent: #CFCDC5;
+    --jinks-colors-black-300: #737373;
+}
+
+
 ﻿/*!
  * Pico CSS ✨ v2.1.1 (https://picocss.com)
  * Copyright 2019-2025 - Licensed under MIT
@@ -15,7 +34,7 @@
     --jinks-logo-light: url("../images/tei-publisher-logo-contrast-color.svg");
     --jinks-logo-dark: url("../images/tei-publisher-logo-contrast-color.svg");
     --jinks-logo-image-width: 140px;
-    --jinks-logo-image-height: 60px;
+    --jinks-logo-image-height: 48px;
     --jinks-logo-margin-right: 1rem;
 
     /* Image backgrounds */
@@ -42,7 +61,7 @@
     
 
     --jinks-menubar-background-color: var(--jinks-colors-500);
-    --jinks-menubar-color: var(--jinks-colors-inverse);
+    --jinks-menubar-color: var(--jinks-colors-light);
     --jinks-menubar-font-size: 14px;
     --jinks-menubar-button-color: rgba(165, 165, 165, 0.4);
     --jinks-toolbar-background-color: var(--jinks-colors-accent);
@@ -65,11 +84,11 @@
     --jinks-base-line-height: 140%;
     --jinks-base-font-weight: 400;
 
-    --jinks-content-font-family: 'Noto Serif', Georgia, 'Times New Roman', serif;
+    --jinks-content-font-family: 'Inter', Georgia, 'Times New Roman', serif;
     --jinks-content-font-size: 1.125rem;
     --jinks-content-line-height: 150%;
 
-    --jinks-heading-font-family: 'Noto Serif', sans-serif;
+    --jinks-heading-font-family: 'Inter', 'Noto', sans-serif;
     --jinks-heading-font-weight: 600 !important;
     --jinks-heading-line-height: 1.2;
 
@@ -79,6 +98,7 @@
     --jinks-footnote-font-size: 0.9rem;
 
     --jinks-content-max-width: 70rem;
+    --jinks-page-max-width: 108rem;
 
     /* colors */
     --jinks-text-color: var(--jinks-colors-dark);
@@ -94,7 +114,7 @@
 
     /* Background colors */
     --jinks-background-color: var(--jinks-colors-200);
-    --jinks-background-color-light: var(--jinks-background-color);
+    --jinks-background-color-light: var(--jinks-colors-200);
     --jinks-background-color-dark: var(--jinks-colors-700);
 
     /* Header, menubar, toolbar, drawer, footer, splash */
@@ -143,8 +163,8 @@
     /* table of contents */
     --jinks-toc-indent: 1rem;
 
-    --jinks-layout-default-left-width: 356px;
-    --jinks-layout-default-right-width: 356px;
+    --jinks-layout-default-before-width: 356px;
+    --jinks-layout-default-after-width: 356px;
 
     /* variables passed to tei-publisher-components */
     --pb-base-font-family: var(--jinks-base-font-family);
@@ -207,6 +227,10 @@
     background-color: var(--jinks-colors-accent);
 }
 
+label, input {
+    font-size: var(--jinks-form-control-font-size);
+}
+
 input[type="checkbox"] {
     width: 20px;
     height: 20px;
@@ -214,6 +238,7 @@ input[type="checkbox"] {
     background-color: var(--jinks-colors-200);
     border: 1px solid var(--jinks-form-border-color);
     border-radius: 3.429px;
+    margin: 0;
 }
 
 input[type="checkbox"]:checked {
@@ -243,7 +268,7 @@ input[type="search"] {
     align-items: center;
     border-radius: var(--jinks-form-border-radius);
     border: 1px solid var(--jinks-form-border-color);
-    background-color: var(--jinks-colors-light);
+    background-color: var(--jinks-color-lighter);
     font-size: var(--jinks-form-control-font-size);
     padding: 0px 12px 0px 1.875rem;
     background-image: var(--jinks-search-input-icon);
@@ -263,6 +288,19 @@ label:has(input:not([type="checkbox"])) {
 }
 
 label:has(input:not([type="checkbox"])) > input {
+    margin: 0;
+}
+
+label:has(input[type="checkbox"]) {
+    display: grid;
+    grid-template-columns: min-content 1fr;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    padding: .5rem;
+}
+
+label:has(input[type="checkbox"]) > input {
     margin: 0;
 }
 
@@ -317,7 +355,9 @@ select:not([multiple], [size]) {
     color: var(--jinks-select-color);
 }
 
-button {
+button,
+.btn:not(pb-link),
+pb-link.btn a {
     display: inline-flex;
     padding: 12px 24px;
     gap: 0.25rem;
@@ -329,9 +369,10 @@ button {
     background-color: var(--jinks-form-background-color);
     font-size: var(--jinks-form-control-font-size);
     cursor: pointer;
+    text-decoration: none;
 }
 
-button:hover, .dropdown-button summary:hover {
+button:hover, .dropdown-button summary:hover, btn:hover {
     background-color: var(--jinks-form-hover-color);
 }
 
@@ -341,7 +382,12 @@ button.secondary {
 }
 
 /* Button with label or icon */
-button:has(svg + span), button:has(span + svg) {
+button:has(svg + span),
+button:has(span + svg),
+.btn:not(pb-link):has(svg + span),
+.btn:not(pb-link):has(span + svg),
+pb-link.btn a:has(svg + span),
+pb-link.btn a:has(span + svg){
     height: 36px;
     padding: 6px 12px;
     /* Card_shadow */
@@ -349,7 +395,9 @@ button:has(svg + span), button:has(span + svg) {
 }
 
 /* Button with icon only */
-button:has(svg):not(:has(span)) {
+button:has(svg):not(:has(span)),
+.btn:not(pb-link):has(svg):not(:has(span)),
+.pb-link.btn a:not(:has(span)){
     border-radius: var(--jinks-form-border-radius);
     height: 36px;
     width: 36px;
@@ -360,11 +408,13 @@ button:has(svg):not(:has(span)) {
 
 /* Group of buttons, e.g. navigate left/right */
 [role="group"] {
+    list-style-type: none;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 0.25rem;
     padding: 10px;
+    margin: 0;
     border: none;
     border-radius: var(--jinks-form-border-radius);
     height: 36px;
@@ -375,17 +425,33 @@ button:has(svg):not(:has(span)) {
     box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.10);
 }
 
+[role="group"] a {
+    color: inherit;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
 [role="group"] button {
     box-shadow: none;
     width: 1.5rem;
     height: 1.5rem;
 }
 
-[role="group"].light {
-    background-color: var(--jinks-color-white);
+[role="group"] li {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
 }
 
-[role="group"] pb-zoom, [role="group"] pb-navigation {
+.light,
+pb-link .btn.light a {
+    background-color: var(--jinks-colors-light);
+}
+
+[role="group"] pb-zoom,
+[role="group"] pb-navigation,
+[role="group"] pb-link {
     width: 1.5rem;
     height: 1.5rem;
     display: inline-flex;
@@ -393,7 +459,7 @@ button:has(svg):not(:has(span)) {
     justify-content: center;
 }
 
-button.icon svg, .dropdown-button summary svg, [role="group"] svg, button svg {
+button.icon svg, .dropdown-button summary svg, [role="group"] svg, button svg, .btn svg {
     width: 1rem;
     height: 1rem;
 }
@@ -673,4 +739,23 @@ h3 {
 :host(pb-authority-lookup) .register {
     background-color: var(--jinks-colors-600);
     color: var(--jinks-colors-light);
+}
+
+:host(pb-toggle-feature) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    padding: .5rem;
+    margin: 0;
+    border: none;
+    border-radius: var(--jinks-form-border-radius);
+    height: 36px;
+    color: var(--jinks-text-color);
+    background-color: var(--jinks-form-background-color);
+
+    /* Card_shadow */
+    box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.10);
+
+    font-size: var(--jinks-form-control-font-size);
 }

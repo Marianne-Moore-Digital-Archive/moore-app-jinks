@@ -33,3 +33,10 @@ declare variable $config:app-root :=
  : The root of the collection hierarchy containing registers data.
  :)
 declare variable $config:register-root := $config:data-root || "/registers";
+
+(:~
+ : Addressing method used in the app: by id or not
+ :)
+
+    declare variable $config:address-by-id := false();
+
