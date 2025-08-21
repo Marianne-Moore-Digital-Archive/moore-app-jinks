@@ -1,10 +1,41 @@
 {
+  "overwrite" : "default",
+  "pkg" : {
+    "abbrev" : "moore"
+  },
+  "label" : "Marianne Moore Notebooks",
+  "odds" : [ "moore.odd", "about.odd" ],
+  "id" : "https://e-editiones.org/apps/moore",
+  "defaults" : {
+    "language" : "en",
+    "upload" : "notebooks",
+    "data-default" : "notebooks",
+    "view" : "page",
+    "odd" : "moore.odd",
+    "template" : "moore.html"
+  },
+  "script" : {
+    "webcomponents" : "local"
+  },
+  "extends" : [ "base10", "registers", "timeline", "monograph", "docker", "landing-page", "theme-base10" ],
   "menu" : {
-    "replace": true, 	
     "language" : false,
     "delete" : true,
+    "replace" : true,
     "dark-mode" : true,
-    "items" : [ {
+    "items" : [{
+      "url" : null,
+      "id" : "Start"
+    }, {
+      "url" : null,
+      "id" : "people"
+    }, {
+      "url" : null,
+      "id" : "places"
+    }, {
+      "url" : null,
+      "id" : "explore"
+    },{
       "subitems" : [ {
         "url" : "browse.html",
         "id" : "Notebook Viewer"
@@ -81,36 +112,17 @@
     "download" : false,
     "search" : true
   },
-  "overwrite" : "default",
-  "pkg" : {
-    "abbrev" : "moore"
-  },
-  "label" : "Marianne Moore Notebooks",
-  "odds" : [ "moore.odd", "about.odd" ],
-  "id" : "https://e-editiones.org/apps/moore",
-  "defaults" : {
-    "language": "en",
-    "upload" : "notebooks",
-    "data-default" : "notebooks",
-    "view" : "page",
-    "odd" : "moore.odd",
-    "template" : "moore.html"
-  },
-  "extends" : [ "base10", "registers", "timeline", "monograph", "docker", "landing-page", "theme-base10" ],
   "features" : {
     "register" : {
       "placement" : "right",
       "enabled" : false
     },
+    "facsimile" : true,
     "toolbar" : {
       "zoom" : true,
       "navigation" : true,
       "parent" : false,
       "enabled" : true
-    },
-    "facsimile": true
-  },
-  "script" : {
-    "webcomponents" : "local"
+    }
   }
 }
