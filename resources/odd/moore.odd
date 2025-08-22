@@ -163,7 +163,7 @@
                 </elementSpec>
             <elementSpec ident="title" mode="change">
                     <model predicate="@type" behaviour="omit"/>
-                    <model predicate="$parameters?header='short'" behaviour="heading">
+                    <model predicate="$parameters?display='browse'" behaviour="heading">
             <param name="level" value="5"/>
         </model>
                     <modelSequence predicate="parent::titleStmt/parent::fileDesc">
@@ -217,7 +217,7 @@
             <param name="content" value="."/>
         </model>
                     <model output="fo" behaviour="heading"/>
-                    <modelSequence output="web" predicate="$parameters?header='short'">
+                    <modelSequence output="web" predicate="$parameters?display='browse'">
             <model behaviour="link">
                 <param name="content" value="title[1]"/>
                 <param name="uri" value="$parameters?doc"/>
@@ -253,7 +253,7 @@
         </model>
                     <model output="latex" behaviour="metadata"/>
                     <model output="fo" behaviour="omit"/>
-                    <model output="web" predicate="$parameters?header='short' or $parameters?mode='breadcrumb'" behaviour="block"/>
+                    <model output="web" predicate="$parameters?display='browse' or $parameters?mode='breadcrumb'" behaviour="block"/>
                     <model output="web" behaviour="metadata"/>
                 </elementSpec>
                 <elementSpec ident="editor" mode="add">
