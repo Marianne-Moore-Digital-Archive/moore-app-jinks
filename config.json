@@ -17,7 +17,7 @@
   "script" : {
     "webcomponents" : "local"
   },
-  "extends" : [ "base10", "registers", "timeline", "monograph", "docker", "landing-page", "theme-base10" ],
+  "extends" : [ "base10", "iiif", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10" ],
   "menu" : {
     "language" : false,
     "delete" : true,
@@ -117,7 +117,11 @@
       "placement" : "right",
       "enabled" : false
     },
-    "facsimile" : true,
+    "iiif" : {
+      "viewer" : "pb-facsimile",
+      "base_uri" : "",
+      "enabled" : false
+    },
     "toolbar" : {
       "zoom" : true,
       "navigation" : true,

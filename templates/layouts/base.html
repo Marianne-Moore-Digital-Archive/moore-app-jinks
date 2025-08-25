@@ -67,10 +67,16 @@
 
                     [% block header %][% endblock %]
                 </div>
+                [% if $features?menubar %]
+                    [% include "templates/menu-mobile.html" %]
+                [% endif %]
             </header>
+
             [% block hero %][% endblock %]
-            <nav class="before-top">
-                <ul/>
+            <nav class="before-top hidden-mobile">
+                <ul>
+                    [% block before-top %][% endblock %]
+                </ul>
                 <ul>
                     <li>
                         <a class="aside-toggle" title="Hide" data-toggle=".before">
@@ -81,7 +87,7 @@
                     </li>
                 </ul>
             </nav>
-            <aside class="before">
+            <aside class="before hidden-mobile">
                 [% block before.top %][% endblock %]
                 [% block before %][% endblock %]
                 [% block before.bottom %][% endblock %]
@@ -96,7 +102,7 @@
 
             [% block content %][% endblock %]
 
-            <nav class="after-top">
+            <nav class="after-top hidden-mobile">
                 <ul>
                     <li>
                         <a class="aside-toggle" title="Hide" data-toggle=".after">
@@ -107,7 +113,7 @@
                     </li>
                 </ul>
             </nav>
-            <aside class="after">
+            <aside class="after hidden-mobile">
                 [% block after.top %][% endblock %]
                 [% block after %][% endblock %]
                 [% block after.bottom %][% endblock %]

@@ -10,18 +10,24 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
-    font-size: 28px;
-    line-height: 130%;
+    font-size: var(--jinks-h1-font-size);
+    font-weight: var(--jinks-h1-font-weight);
+    line-height: var(--jinks-h1-line-height);
 }
-
 h2 {
-    font-size: 20px;
-    line-height: 120%;
+    font-size: var(--jinks-h2-font-size);
+    font-weight: var(--jinks-h2-font-weight);
+    line-height: var(--jinks-h2-line-height);
 }
-
 h3 {
-    font-size: 18px;
-    line-height: 140%;
+    font-size: var(--jinks-h3-font-size);
+    font-weight: var(--jinks-h3-font-weight);
+    line-height: var(--jinks-h3-line-height);
+}
+h4 {
+    font-size: var(--jinks-h4-font-size);
+    font-weight: var(--jinks-h4-font-weight);
+    line-height: var(--jinks-h4-line-height);
 }
 
 :host {
@@ -43,6 +49,10 @@ h3 {
     font-family: var(--jinks-content-font-family);
     font-size: var(--jinks-content-font-size);
     line-height: var(--jinks-content-line-height);
+}
+
+:host(pb-view) details > summary {
+    margin-bottom: 1rem;
 }
 
 :host(pb-zoom) svg {
@@ -96,7 +106,7 @@ h3 {
 
 :host(pb-lang) a,
 :host(pb-lang) a:link {
-    color: var(--jinks-text-color);
+    color: var(--jinks-color-primary);
 }
 
 :host(pb-lang) ul {
@@ -132,7 +142,7 @@ h3 {
 :host(pb-edit-xml) > a,
 :host(pb-download) > a {
     text-decoration: none;
-    color: var(--jinks-text-color);
+    color: var(--jinks-color-primary);
     font-size: var(--jinks-menubar-font-size);
 }
 
@@ -169,7 +179,7 @@ h3 {
     border: none;
     border-radius: var(--jinks-form-border-radius);
     height: 36px;
-    color: var(--jinks-text-color);
+    color: var(--jinks-color-primary);
     background-color: var(--jinks-form-background-color);
 
     /* Card_shadow */

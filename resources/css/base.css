@@ -12,30 +12,12 @@
     --s4: calc(var(--s3) * var(--ratio));
     --s5: calc(var(--s4) * var(--ratio));
 
-    --pico-font-family-sans-serif: var(--jinks-base-font-family);
-    --pico-font-size: var(--jinks-base-font-size, var(--pico-font-size));
-    --pico-font-weight: var(--jinks-base-font-weight);
-    --pico-line-height: var(--jinks-line-height);
-
     --pb-color: var(--jinks-color-primary, var(--pico-color));
     --jinks-logo: var(--jinks-logo-light);
-    --primary-text-color: var(--pb-color);
     --pb-highlight-color: var(--pb-highlight-color-light);
     --jinks-background-color: var(--jinks-background-color-light);
     --jinks-splash-background: var(--jinks-splash-background-light);
     --jinks-color-inverse: var(--jinks-background-color-dark);
-}
-
-/* Settings for dark mode if manually chosen by user */
-[data-theme="dark"] {
-    --pb-color: var(--jinks-color-inverse, var(--pico-color));
-    --primary-text-color: var(--pb-color);
-    --pb-highlight-color: var(--pb-highlight-color-dark);
-    --jinks-logo: var(--jinks-logo-dark);
-    --jinks-splash-background: var(--jinks-splash-background-dark);
-    --jinks-header-background-color: var(--jinks-header-background-color-dark);
-    --jinks-background-color: var(--jinks-background-color-dark);
-    --jinks-color-inverse: var(--jinks-background-color-light);
 }
 
 html {
@@ -63,6 +45,27 @@ h1, h2, h3, h4, h5, h6 {
     font-family: var(--jinks-heading-font-family);
     font-weight: var(--jinks-heading-font-weight);
     line-height: var(--jinks-heading-line-height);
+}
+
+h1 {
+    font-size: var(--jinks-h1-font-size);
+    font-weight: var(--jinks-h1-font-weight);
+    line-height: var(--jinks-h1-line-height);
+}
+h2 {
+    font-size: var(--jinks-h2-font-size);
+    font-weight: var(--jinks-h2-font-weight);
+    line-height: var(--jinks-h2-line-height);
+}
+h3 {
+    font-size: var(--jinks-h3-font-size);
+    font-weight: var(--jinks-h3-font-weight);
+    line-height: var(--jinks-h3-line-height);
+}
+h4 {
+    font-size: var(--jinks-h4-font-size);
+    font-weight: var(--jinks-h4-font-weight);
+    line-height: var(--jinks-h4-line-height);
 }
 
 *:focus {
@@ -248,6 +251,7 @@ pb-progress {
 }
 
 pb-view, pb-view-annotate {
+    --jinks-heading-font-family: var(--jinks-content-font-family);
     font-family: var(--jinks-content-font-family);
     font-size: var(--jinks-content-font-size);
     line-height: var(--jinks-content-line-height);
@@ -257,6 +261,13 @@ pb-view, pb-view-annotate {
 
 pb-view::part(content) {
     padding-top: 1rem;
+    --pico-color: var(--jinks-color-primary);
+    --pico-h1-color: var(--jinks-h1-color);
+    --pico-h2-color: var(--jinks-h2-color);
+    --pico-h3-color: var(--jinks-h3-color);
+    --pico-h4-color: var(--jinks-h4-color);
+    --pico-h5-color: var(--jinks-h5-color);
+    --pico-h6-color: var(--jinks-h6-color);
 }
 
 @media (min-width: 769px) {
@@ -347,6 +358,8 @@ pb-popover {
 
 .facets table td {
     padding: 4px 0;
+    background-color: transparent;
+    border: none;
 }
 
 .facets table td:nth-child(1) {
@@ -407,16 +420,16 @@ aside nav[aria-label="breadcrumb"] ul li a {
     display: inline;
 }
 
+nav[aria-label="breadcrumb"] ul li {
+    max-width: 32ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
 nav[aria-label="breadcrumb"] svg, .menubar .icon svg {
     width: 1.25rem;
     height: 1.25rem;
-}
-
-.left > pb-search, .right > pb-search {
-    display: block;
-    margin-top: .5rem;
-    margin-bottom: 1rem;
-    height: fit-content;
 }
 
 .card {
@@ -439,6 +452,15 @@ nav[aria-label="breadcrumb"] svg, .menubar .icon svg {
 
     /* Light/Elevation/card-rest */
     box-shadow: 0px 0px 0px 1px rgba(0, 0, 0, 0.08), 0px 1px 2px -1px rgba(0, 0, 0, 0.08), 0px 2px 4px 0px rgba(0, 0, 0, 0.04);
+}
+
+nav.before-top > ul:first-child,
+nav.before-top > ul:first-child > li {
+    flex: 1;
+}
+
+nav.before-top pb-search {
+    width: 100%;
 }
 
 main {

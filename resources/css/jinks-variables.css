@@ -41,7 +41,7 @@
     --jinks-menubar-font-size: 14px;
     --jinks-menubar-button-color: rgba(165, 165, 165, 0.4);
     --jinks-toolbar-background-color: var(--jinks-colors-accent);
-    --jinks-toolbar-color: var(--jinks-text-color);
+    --jinks-toolbar-color: var(--jinks-color-primary);
 
     /* Splash */
 
@@ -60,33 +60,39 @@
     --jinks-base-line-height: 140%;
     --jinks-base-font-weight: 400;
 
-    --jinks-content-font-family: 'Inter', Georgia, 'Times New Roman', serif;
-    --jinks-content-font-size: 1.125rem;
+    --jinks-content-font-family: JunicodeVF, Georgia, 'Times New Roman', serif;
+    --jinks-content-font-size: 1.25rem;
     --jinks-content-line-height: 150%;
 
     --jinks-heading-font-family: 'Inter', 'Noto', sans-serif;
     --jinks-heading-font-weight: 600 !important;
     --jinks-heading-line-height: 1.2;
 
+    --jinks-h1-font-size: 1.625rem;
+    --jinks-h1-font-weight: 600;
+    --jinks-h1-line-height: 130%;
+
+    --jinks-h2-font-size: 1.25rem;
+    --jinks-h2-font-weight: 600;
+    --jinks-h2-line-height: 120%;
+
+    --jinks-h3-font-size: 1.125rem;
+    --jinks-h3-font-weight: 600;
+    --jinks-h3-line-height: 140%;
+
+    --jinks-h4-font-size: 1rem;
+    --jinks-h4-line-height: 140%;
+    --jinks-h4-font-weight: 500;
+
     --jinks-breadcrumbs-font-size: 0.9rem;
+
+    --jinks-toc-font-size: 1.125rem;
 
     --jinks-font-size-smaller: 0.875rem;
     --jinks-footnote-font-size: 0.9rem;
 
     --jinks-content-max-width: 70rem;
     --jinks-page-max-width: 108rem;
-
-    /* colors */
-    --jinks-text-color: var(--jinks-colors-dark);
-
-    /* text color for the light mode (usually dark) */
-    --jinks-text-color-light: var(--jinks-text-color);
-
-    /* medium color, supposedly working on both light and dark backgrounds */
-    --jinks-text-color-medium: var(--jinks-colors-medium);
-
-    /* text color for the dark mode (therefore quite light) */
-    --jinks-text-color-dark: var(--jinks-colors-medium);
 
     /* Background colors */
     --jinks-background-color: var(--jinks-colors-200);
@@ -109,14 +115,20 @@
 
     /* --pb-drawer-background-color: var(--jinks-color-inverse); */
 
-    --jinks-color-primary: var(--jinks-text-color);
+    /* text colors */
+    --jinks-color-primary: var(--jinks-colors-700);
     --jinks-color-lighter: var(--jinks-colors-medium);
     --jinks-color-focus: var(--jinks-colors-accent);
     --jinks-color-border: #EBEBEB;
     --jinks-color-white: #FFFFFF;
+    --jinks-footnote-color: var(--jinks-color-primary);
 
-    /* text colors */
-    --jinks-footnote-color: var(--jinks-text-color);
+    --jinks-h1-color: var(--jinks-colors-600);
+    --jinks-h2-color: var(--jinks-colors-600);
+    --jinks-h3-color: var(--jinks-colors-600);
+    --jinks-h4-color: var(--jinks-colors-600);
+    --jinks-h5-color: var(--jinks-colors-600);
+    --jinks-h6-color: var(--jinks-colors-600);
 
     /* form controls */
     --jinks-form-background-color: #EFEEE9;
@@ -126,7 +138,7 @@
     --jinks-form-hover-color: var(--jinks-colors-400);
     --jinks-form-focus-color1: #3B82F6;
     --jinks-form-focus-color2: rgba(59, 130, 246, 0.20);
-    --jinks-form-text-color: var(--jinks-text-color);
+    --jinks-form-text-color: var(--jinks-color-primary);
     --jinks-form-control-font-size: 0.875rem;
 
     /* dropdown component */

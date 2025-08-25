@@ -6,7 +6,7 @@
     "description" : "Fix ODDs",
     "name" : "fix-odds"
   } ],
-  "profiles" : [ "base10", "demo-data", "registers", "timeline", "monograph", "docker", "landing-page", "theme-base10" ],
+  "profiles" : [ "base10", "iiif", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10" ],
   "label" : "Marianne Moore Notebooks",
   "version" : "1.0.0",
   "id" : "https://e-editiones.org/apps/moore",
@@ -14,7 +14,7 @@
   "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/jinks-theme.css" ],
   "_noDeploy" : false,
   "template-suffix" : "\\.tpl",
-  "ignore" : [ "repo.xml", "resources/odd/teilite.rng", "resources/css/components.css" ],
+  "ignore" : [ "repo.xml", "resources/css/components.css" ],
   "target" : "/db/apps/moore",
   "menu" : {
     "language" : false,
@@ -145,6 +145,9 @@
       "background-image" : null
     },
     "fonts" : {
+      "toc" : {
+        "size" : "1.125rem"
+      },
       "footnote" : {
         "size" : "0.9rem"
       },
@@ -163,9 +166,9 @@
         "size" : "0.9rem"
       },
       "content" : {
-        "family" : "'Inter', Georgia, 'Times New Roman', serif",
+        "family" : "JunicodeVF, Georgia, 'Times New Roman', serif",
         "line-height" : "150%",
-        "size" : "1.125rem",
+        "size" : "1.25rem",
         "weight" : "400"
       }
     },
@@ -177,17 +180,50 @@
     }
   },
   "features" : {
+    "browse" : {
+      "sort" : {
+        "options" : [ {
+          "label" : "Category",
+          "value" : "category",
+          "key" : "browse.category"
+        }, {
+          "label" : "Title",
+          "value" : "title",
+          "key" : "browse.title"
+        }, {
+          "label" : "Author",
+          "value" : "author",
+          "key" : "browse.author"
+        } ],
+        "default" : "category"
+      },
+      "field" : {
+        "options" : [ {
+          "label" : "Content",
+          "value" : "text",
+          "key" : "search.content"
+        }, {
+          "label" : "Title",
+          "value" : "title",
+          "key" : "search.title"
+        } ],
+        "default" : "text"
+      }
+    },
     "menubar" : true,
     "register" : {
       "placement" : "right",
       "enabled" : false
     },
-    "upload" : true,
+    "upload" : {
+      "target" : null,
+      "accept" : ".xml, .tei, .odd, .docx, .md, .mei",
+      "enabled" : true
+    },
     "timeline" : {
       "document-view" : false,
       "enabled" : true
     },
-    "facsimile" : true,
     "toolbar" : {
       "zoom" : true,
       "navigation" : true,
@@ -197,7 +233,12 @@
     "hero" : false,
     "toc" : {
       "collapse" : false,
-      "enabled" : true
+      "enabled" : false
+    },
+    "iiif" : {
+      "viewer" : "pb-facsimile",
+      "base_uri" : "",
+      "enabled" : false
     }
   },
   "indexing" : {
@@ -212,6 +253,7 @@
       "enable" : true
     }
   },
+  "_lastModified" : "2025-08-25T10:13:14.316+02:00",
   "layout" : "fixed-layout",
   "overwrite" : "default",
   "pkg" : {
@@ -229,9 +271,8 @@
   "_dry" : false,
   "source" : "/db/apps/jinks/profiles/theme-base10",
   "type" : "theme",
-  "address-by-id" : false,
   "skip" : [ "^doc/.*$", "setup.xql", "config.json" ],
-  "odds" : [ "teipublisher.odd", "serafin.odd", "dta.odd", "moore.odd", "about.odd" ],
+  "odds" : [ "teipublisher.odd", "moore.odd", "about.odd" ],
   "docker" : {
     "eXist" : "6.2.0",
     "features" : {
@@ -255,6 +296,7 @@
     "data" : "data",
     "search" : "div",
     "landing" : "index.html",
+    "address-by-id" : false,
     "odd-root" : "resources/odd",
     "upload" : "notebooks",
     "data-default" : "notebooks",
@@ -269,7 +311,7 @@
     }
   },
   "templating" : {
-    "use" : [ "templates/register-blocks.html", "templates/timeline-blocks.html" ],
+    "use" : [ "templates/iiif-blocks.html", "templates/register-blocks.html", "templates/upload-blocks.html", "templates/timeline-blocks.html" ],
     "modules" : {
       "http://teipublisher.com/ns/templates/browse" : {
         "at" : "modules/templates/browse.xqm",
@@ -305,7 +347,7 @@
     "id" : "http://teipublisher.com/api/timeline",
     "path" : "timeline-api.xql"
   } ],
-  "depends" : [ "base10", "parallel" ],
+  "depends" : [ "base10" ],
   "static" : {
     "fields" : {
       "index" : [ "content", "translation", "commentary" ],
@@ -314,14 +356,14 @@
     "redirect" : {
       "" : "1/index.html"
     },
-    "styles" : [ "resources/css/static.css", "transform/teipublisher.css", "transform/dta.css" ],
+    "styles" : [ "resources/css/static.css", "transform/teipublisher.css" ],
     "facets" : [ "places" ],
     "collections" : {
       "" : {
-        "index" : "parts",
+        "index" : "single",
         "path-prefix" : "letters",
         "paginate" : {
-          "toc" : true,
+          "toc" : false,
           "parts" : [ {
             "user.mode" : "metadata",
             "id" : "metadata",
@@ -331,17 +373,8 @@
             "user.mode" : "register",
             "id" : "register",
             "odd" : "serafin.odd"
-          }, {
-            "view" : "div",
-            "odd" : "dta.odd"
-          }, {
-            "user.mode" : "breadcrumb",
-            "xpath" : "//teiHeader/fileDesc/titleStmt/title[@type='main']",
-            "id" : "breadcrumb",
-            "view" : "single",
-            "odd" : "dta.odd"
           } ],
-          "template" : "static/templates/monograph.html"
+          "template" : "static/templates/registers.html"
         },
         "template" : "static/templates/index.html"
       }

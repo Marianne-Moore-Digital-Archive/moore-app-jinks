@@ -13,6 +13,7 @@ declare variable $config:default-view := "page";
 declare variable $config:default-template := "moore.html";
 declare variable $config:default-media := ("web", "print", "fo", "latex", "epub");
 declare variable $config:search-default := "";
+declare variable $config:sort-default := "category";
 
 
     
@@ -33,7 +34,7 @@ declare variable $config:odd-internal :=
 
 declare variable $config:odd-available :=
 
-( "teipublisher.odd", "dta.odd", "moore.odd", "about.odd" )
+( "teipublisher.odd", "moore.odd", "about.odd" )
 ;
 
 

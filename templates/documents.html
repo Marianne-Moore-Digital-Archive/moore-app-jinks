@@ -3,7 +3,7 @@
     [# Receives a list of documents to display in $documents #]
     <ul class="documents">
         [% if empty($documents) %]
-        <li>No documents</li>
+        <li class="document card"><h5>No documents</h5></li>
         [% else %]
             [% for $doc in $documents %]
             [% let $options = browse:document-options($doc) %]
