@@ -26,6 +26,47 @@
     },
     "tags": [],
     "paths": {
+    	"/api/metadata/{id}": {
+			"get": {
+				"summary": "Retrieve formatted metadata of document",
+				"description": "Retrieve formatted metadata of document, transformed via ODD",
+				"tags": ["documents"],
+				"operationId": "custom:metadata",
+				"parameters": [
+					{
+						"name": "id",
+						"in": "path",
+						"required": true,
+						"schema": {
+							"type": "string",
+							"example": "test/kant_rvernunft_1781.TEI-P5.xml"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Returns formatted metadata of document",
+						"content": {
+							"text/html": {
+								"schema": {
+									"type": "string"
+								}
+							}
+						}
+					},
+					"404": {
+						"description": "Document not found",
+						"content": {
+							"application/json": {
+								"schema": {
+									"type": "object"
+								}
+							}
+						}
+					}
+				}
+			}
+		},
     	"/api/sections/{id}": {
 			"get": {
 				"summary": "Retrieve a formatted table of contents for the section the document belongs to",

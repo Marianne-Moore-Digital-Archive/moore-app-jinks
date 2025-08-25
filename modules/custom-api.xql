@@ -103,3 +103,12 @@ declare function api:list-of-pages($node, $model as map(*), $target as xs:string
         }
         </ul>
 };
+
+declare function api:metadata($request as map(*)) {
+        let $doc := xmldb:decode-uri($request?parameters?id) => config:get-document()
+        let $html := $pm-config:web-transform($doc//tei:teiHeader, map { "mode": "metadata-doc", "root": $doc//tei:teiHeader}, "moore.odd")
+        return
+            <div class="metadata" style="background-color: LightGray; padding: 0.5rem">
+                {$html}
+            </div>
+    };

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="teipublisher_odds.xsd"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:pb="http://teipublisher.com/1.0" xml:lang="en">
+<?xml-model href="teipublisher_odds.xsd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:pb="http://teipublisher.com/1.0" xml:lang="en">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -101,7 +101,7 @@
                     <model predicate="@target" behaviour="note">
             <param name="label" value="'g'"/>
         </model>
-                    <model behaviour="note">
+                    <model predicate="not($parameters?mode eq 'metadata-doc')" behaviour="note">
             <param name="place" value="@place"/>
             <param name="label" value="'n'"/>
         </model>
@@ -249,7 +249,7 @@
                 </elementSpec>
             <elementSpec ident="teiHeader" mode="change">
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="block">
-            <param name="content" value="(//fileDesc/titleStmt/editor, //fileDesc/publicationStmt/date, //msDesc)"/>
+            <param name="content" value="(//fileDesc/titleStmt/editor[1], //origDate, //msDesc)"/>
         </model>
                     <model output="latex" behaviour="metadata"/>
                     <model output="fo" behaviour="omit"/>
@@ -258,7 +258,7 @@
                 </elementSpec>
                 <elementSpec ident="editor" mode="add">
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
-            <param name="content" value="."/>
+            <param name="content" value="persName"/>
             <pb:template xmlns="" xml:space="preserve"><span><strong>Notebook Editor</strong>: [[content]]</span></pb:template>
         </model>
                 </elementSpec>
@@ -269,7 +269,6 @@
         </model>
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
             <param name="content" value="."/>
-            <pb:template xmlns="" xml:space="preserve"><span><strong>Dates</strong>: [[content]]</span></pb:template>
         </model>
                     <model output="web" predicate="@when" behaviour="alternate">
             <param name="default" value="."/>
@@ -278,9 +277,9 @@
                     <model behaviour="inline"/>
                 </elementSpec>
                 <elementSpec ident="msDesc" mode="add">
-                    <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="pass-through">
-            <param name="content" value="(msIdentifier/repository, msIdentifier/idno, p, ancestor::teiHeader//publicationStmt//date, ancestor::teiHeader//respStmt)"/>
-            <pb:template xmlns="" xml:space="preserve"><details><summary>Show more</summary> [[contents]] </details></pb:template>
+                    <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="block">
+            <param name="content" value="(msIdentifier/repository, msIdentifier/idno, p[1], tail(p), ancestor::teiHeader//publicationStmt//date, ancestor::teiHeader//respStmt)"/>
+            <pb:template xmlns="" xml:space="preserve"><details><summary>Show more</summary> [[content]] </details></pb:template>
         </model>
                 </elementSpec>
                 <elementSpec ident="repository" mode="add">
@@ -296,12 +295,25 @@
         </model>
                 </elementSpec>
                 <elementSpec ident="respStmt" mode="add">
-        <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
+                    <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
             <param name="role" value="resp"/>
             <param name="name" value="persName"/>
             <pb:template xmlns="" xml:space="preserve"><span><strong>[[role]]</strong>: [[name]]</span></pb:template>
         </model>
-    </elementSpec>
+                </elementSpec>
+            <elementSpec ident="origDate" mode="add">
+                    <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
+            <pb:template xmlns="" xml:space="preserve"><span><strong>Dates</strong>: [[content]]</span></pb:template>
+        </model>
+                </elementSpec>
+                <elementSpec ident="p" mode="change">
+                    <model predicate="parent::msDesc and not(preceding-sibling::p)" behaviour="paragraph">
+            <param name="content" value="."/>
+            <pb:template xmlns="" xml:space="preserve"><span><strong>Notebook Description</strong>: [[content]]</span> </pb:template>
+        </model>
+                    <model output="print" predicate="ancestor::note" behaviour="inline"/>
+                    <model behaviour="paragraph" useSourceRendition="true"/>
+                </elementSpec>
             </schemaSpec>
         </body>
     </text>
