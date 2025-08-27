@@ -35,13 +35,20 @@ ENV PATH ${PATH}:${ANT_HOME}/bin
 FROM builder as tei
 
 ARG EXIST_VERSION=6.2.0
-ARG PUBLISHER_LIB_VERSION=4.0.0
+ARG PUBLISHER_LIB_VERSION=4.0.1
 ARG ROUTER_VERSION=1.8.1
-ARG JWT_VERSION=
-ARG CRYPTO_VERSION=
+ARG CRYPTO_VERSION=6.0.1
+ARG JWT_VERSION=2.0.0
+ARG TEMPLATING_VERSION=master
 
 # add key
 RUN  mkdir -p ~/.ssh && ssh-keyscan -t rsa github.com >> ~/.ssh/known_hosts
+
+# Build jinks-templates
+RUN  git clone https://github.com/eeditiones/jinks-templates.git \
+    && cd jinks-templates \
+    && git checkout ${TEMPLATING_VERSION} \
+    && ant
 
 # Build tei-publisher-lib
 RUN if [ "${PUBLISHER_LIB_VERSION}" = "master" ]; then \
@@ -67,6 +74,7 @@ FROM duncdrum/existdb:${EXIST_VERSION}-debug-j8
 
 COPY --from=tei /tmp/moore/build/*.xar /exist/autodeploy/
 COPY --from=tei /tmp/*.xar /exist/autodeploy/
+COPY --from=tei /tmp/jinks-templates/build/*.xar /exist/autodeploy/_jinks-templates.xar
 
 WORKDIR /exist
 
