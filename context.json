@@ -224,6 +224,11 @@
       "document-view" : false,
       "enabled" : true
     },
+    "iiif" : {
+      "viewer" : "pb-facsimile",
+      "base_uri" : "",
+      "enabled" : false
+    },
     "toolbar" : {
       "zoom" : true,
       "navigation" : true,
@@ -233,11 +238,6 @@
     "hero" : false,
     "toc" : {
       "collapse" : false,
-      "enabled" : false
-    },
-    "iiif" : {
-      "viewer" : "pb-facsimile",
-      "base_uri" : "",
       "enabled" : false
     }
   },
@@ -253,8 +253,7 @@
       "enable" : true
     }
   },
-  "_lastModified" : "2025-08-25T10:13:14.316+02:00",
-  "layout" : "fixed-layout",
+  "_lastModified" : null,
   "overwrite" : "default",
   "pkg" : {
     "website" : "http://tei-publisher.com",

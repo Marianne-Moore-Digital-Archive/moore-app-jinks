@@ -10,7 +10,7 @@
     display: grid;
     height: 100vh;
     width: 100vw;
-    grid-template-rows: auto auto 1fr;
+    grid-template-rows: auto auto 1fr auto;
     /**
      * Manually set the widths of the columsn instead of using auto, so the columns themselves will
      *  regulate their width either by using variables (--column-before-width / column-after-width)
@@ -23,7 +23,8 @@
     grid-template-areas:
         "header header header"
         "before-top content-top after-top"
-        "before content after";
+        "before content after"
+        "footer footer footer";
     position: relative;
 
     /*
@@ -48,7 +49,7 @@
 .fixed-layout > .before:not(:empty),
 .fixed-layout > .after:not(:empty) {
     background-color: var(--jinks-colors-50);
-    padding: 0 var(--s-1) var(--s1) var(--s-1);
+    padding: var(--s-1) var(--s-1) var(--s1) var(--s-1);
     overflow: auto;
 }
 
@@ -76,10 +77,9 @@
 }
 
 .fixed-layout:has(> .before > :not(.resize-handler)) > .before-top,
-.fixed-layout:has(> .after > :not(:resize-handler)) > .after-top {
+.fixed-layout:has(> .after > :not(.resize-handler)) > .after-top {
     background-color: var(--jinks-colors-50);
-    padding: 0 var(--s-1) var(--s1) var(--s-1);
-    padding: 1rem;
+    padding: 0 var(--s-1) 0 var(--s-1);
 }
 
 /**
@@ -184,6 +184,10 @@
     overflow: auto;
 }
 
+.fixed-layout > footer {
+    grid-area: footer;
+}
+
 /*body:has(.fixed-layout) {
     overflow: hidden;
 }*/
@@ -212,4 +216,40 @@
 .after > .resize-handler {
     left: 0px;
     float: left;
+}
+
+@media (max-width: 768px) {
+    .fixed-layout > .before {
+        width: 100vw;
+        max-width: unset;
+    }
+
+    .fixed-layout main.hidden-mobile {
+        display: none;
+    }
+
+    /* Hide aside toggle if .before is empty */
+    .fixed-layout:not(:has(> .before > :not(.resize-handler))) > footer.mobile-footer .aside-toggle {
+        display: none;
+    }
+
+    footer.mobile-footer .aside-toggle:not(.open) svg {
+        rotate: 180deg;
+    }
+
+    .resize-handler {
+        display: none;
+    }
+}
+
+@media (max-width: 1023px) {
+    .hidden-mobile {
+        display: none;
+    }
+}
+@media (min-width: 1024px) {
+    .mobile,
+    footer.mobile-footer.mobile {
+        display: none;
+    }
 }
