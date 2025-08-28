@@ -39,15 +39,13 @@ ARG PUBLISHER_LIB_VERSION=4.0.1
 ARG ROUTER_VERSION=1.8.1
 ARG CRYPTO_VERSION=6.0.1
 ARG JWT_VERSION=2.0.0
-ARG TEMPLATING_VERSION=master
 
 # add key
 RUN  mkdir -p ~/.ssh && ssh-keyscan -t rsa github.com >> ~/.ssh/known_hosts
 
-# Build jinks-templates
-RUN  git clone https://github.com/eeditiones/jinks-templates.git \
+# Build jinks-template
+RUN git clone https://github.com/eeditiones/jinks-templates.git \
     && cd jinks-templates \
-    && git checkout ${TEMPLATING_VERSION} \
     && ant
 
 # Build tei-publisher-lib
