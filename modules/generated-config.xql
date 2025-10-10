@@ -37,6 +37,7 @@ declare variable $config:odd-available :=
 ( "teipublisher.odd", "moore.odd", "about.odd" )
 ;
 
+declare variable $config:odd-media := ("web", "print", "fo", "latex", "epub");
 
 (:
     Determine the application root collection from the current module load path.

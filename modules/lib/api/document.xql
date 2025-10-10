@@ -101,11 +101,11 @@ declare function dapi:print($request as map(*)) {
 declare %private function dapi:generate-html($request as map(*), $outputMode as xs:string) {
     let $doc := xmldb:decode($request?parameters?id)
     let $addStyles :=
-        for $href in $request?parameters?style
+        for $href in $request?parameters?style?*
         return
             <link rel="Stylesheet" href="{$href}"/>
     let $addScripts :=
-        for $src in $request?parameters?script
+        for $src in $request?parameters?script?*
         return
             <script src="{$src}"></script>
     return
@@ -207,15 +207,15 @@ declare %private function dapi:webcomponents($components as xs:string?) {
     if ($components) then (
         <style rel="stylesheet" type="text/css">
         a[rel=footnote] {{
-            font-size: var(--pb-footnote-font-size, var(--pb-content-font-size, 75%));
-            font-family: var(--pb-footnote-font-family, var(--pb-content-font-family));
+            font-size: var(--jinks-footnote-font-size, var(--jinks-content-font-size, 75%));
+            font-family: var(--jinks-footnote-font-family, var(--jinks-content-font-family));
             vertical-align: super;
             text-decoration: none;
-            padding: var(--pb-footnote-padding, 0 0 0 .25em);
+            padding: var(--jinks-footnote-padding);
         }}
         .footnote .fn-number {{
             float: left;
-            font-size: var(--pb-footnote-font-size, var(--pb-content-font-size, 75%));
+            font-size: var(--jinks-footnote-font-size, var(--jinks-content-font-size, 75%));
         }}
         </style>,
         <script defer="defer" src="https://cdn.jsdelivr.net/npm/web-components-loader/lib/index.min.js"></script>,
@@ -363,6 +363,19 @@ declare function dapi:pdf($request as map(*)) {
             )
         else
             ()
+};
+
+declare function dapi:markdown($request as map(*)) {
+    let $id := xmldb:decode($request?parameters?id)
+    let $doc := config:get-document($id)
+    return
+        if (exists($doc)) then
+            let $config := tpu:parse-pi(root($doc), ())
+            let $markdown := $pm-config:markdown-transform($doc, map { "root": $doc }, $config?odd)
+            return
+                router:response(200, "text/markdown; charset=utf-8", string-join($markdown, ""))
+        else
+            error($errors:NOT_FOUND, "Document " || $id || " not found")
 };
 
 declare function dapi:epub($request as map(*)) {

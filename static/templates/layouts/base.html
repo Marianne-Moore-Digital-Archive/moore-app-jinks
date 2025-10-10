@@ -93,9 +93,6 @@
         </pb-page>
         <div class="splash"/>
         <script src="[[ $context-path ]]/resources/scripts/layout.js"/>
-        [% if $menu?dark-mode %]
-        <script src="[[ $context-path ]]/resources/scripts/dark.js"/>
-        [% endif %]
         [% for $src in $context?script?custom?* %]
         <script src="[[ if (matches($src, '^https?://')) then $src else $context-path || '/' || $src ]]"/>
         [% endfor %]

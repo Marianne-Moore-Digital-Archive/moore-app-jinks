@@ -1,5 +1,5 @@
 {
-	"openapi": "3.0.0",
+	"openapi": "3.0.3",
 	"info": {
 		"version": "1.0.0",
 		"title": "Marianne Moore Notebooks",
@@ -1020,16 +1020,24 @@
 						"name": "style",
 						"description": "Additional CSS stylesheet URLs to be loaded",
 						"in": "query",
+                        "style": "form",
 						"schema": {
-							"type": "string"
+							"type": "array",
+							"items": {
+								"type": "string"
+							}
 						}
 					},
 					{
 						"description": "Additional script URLs to be loaded",
 						"name": "script",
 						"in": "query",
+                        "style": "form",
 						"schema": {
-							"type": "string"
+							"type": "array",
+							"items": {
+								"type": "string"
+							}
 						}
 					}
 				],
@@ -1057,6 +1065,64 @@
 				}
 			}
 		},
+        "/api/document/{id}/md": {
+            "get": {
+                "summary": "Retrieve document content as markdown",
+                "tags": [
+                    "documents"
+                ],
+                "operationId": "dapi:markdown",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string",
+                            "example": "test/F-rom.xml"
+                        }
+                    },
+                    {
+                        "name": "odd",
+                        "in": "query",
+                        "schema": {
+                            "type": "string",
+                            "example": "shakespeare.odd"
+                        }
+                    },
+                    {
+                        "name": "base",
+                        "description": "Base URI to use for resolving links and images",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Returns the entire document as markdown",
+                        "content": {
+                            "text/markdown": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "Document not found",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
 		"/api/document/{id}/pdf": {
 			"get": {
 				"summary": "Retrieve document content as PDF",

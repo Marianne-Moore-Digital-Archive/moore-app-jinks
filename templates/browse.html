@@ -4,7 +4,10 @@
     {
         "features": {
             "toolbar": {
-                "enabled": false
+                "enabled": false,
+                "progress": {
+                    "subscribe": "search"
+                }
             }
         },
         "templating": {
@@ -18,6 +21,14 @@
         }
     }
     ---
+    [% template styles %]
+    <style>
+        .fixed-layout main {
+            display: block;
+        }
+    </style>
+    [% endtemplate %]
+
     [% template hero %]
         [% if $context?features?hero %]
             <div class="hero">
@@ -45,9 +56,9 @@
                 [% let $current = page:parameter($context, 'sort', $context?features?browse?sort?default) %]
                 [% for $option in $context?features?browse?sort?options?* %]
                 [% if $current = $option?value %]
-                <option value="[[ $option?value ]]" selected="selected"><pb-i18n key="[[ $option?key ]]">[[ $option?label ]]</pb-i18n></option>
+                <option value="[[ $option?value ]]" selected="selected" data-i18n="[[ $option?key ]]"/>
                 [% else %]
-                <option value="[[ $option?value ]]"><pb-i18n key="[[ $option?key ]]">[[ $option?label ]]</pb-i18n></option>
+                <option value="[[ $option?value ]]" data-i18n="[[ $option?key ]]"/>
                 [% endif %]
                 [% endfor %]
                 [% endlet %]
@@ -59,9 +70,9 @@
                 [% let $current = page:parameter($context, 'field', $context?features?browse?field?default) %]
                 [% for $option in $context?features?browse?field?options?* %]
                 [% if $current = $option?value %]
-                <option value="[[ $option?value ]]" selected="selected"><pb-i18n key="[[ $option?key ]]">[[ $option?label ]]</pb-i18n></option>
+                <option value="[[ $option?value ]]" selected="selected" data-i18n="[[ $option?key ]]"/>
                 [% else %]
-                <option value="[[ $option?value ]]"><pb-i18n key="[[ $option?key ]]">[[ $option?label ]]</pb-i18n></option>
+                <option value="[[ $option?value ]]" data-i18n="[[ $option?key ]]"/>
                 [% endif %]
                 [% endfor %]
                 [% endlet %]
@@ -75,9 +86,13 @@
 
     [% template content-top %]
     <nav class="toolbar">
-        <nav aria-label="breadcrumb">
-            <ul/>
-        </nav>
+        <ul>
+            <li>
+                <nav aria-label="breadcrumb">
+                    <ul/>
+                </nav>
+            </li>
+        </ul>
         <ul>
             [% block before-document-list %][% endblock %]
             <li>

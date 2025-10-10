@@ -21,11 +21,17 @@ import module namespace action="http://teipublisher.com/api/actions" at "api/act
 import module namespace deploy="https://teipublisher.org/api/deploy" at "api/deploy.xql";
 
 
+
 import module namespace rview="http://teipublisher.com/api/registers/view" at "../registers-api.xql";
+
  
+
 import module namespace ridx="http://tei-publisher.com/jinks/registers/index" at "../registers-static-index.xql";
+
  
+
 import module namespace timeline="http://teipublisher.com/api/timeline" at "../timeline-api.xql";
+
 
 
 declare option output:indent "no";

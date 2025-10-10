@@ -58,14 +58,14 @@ declare function oapi:recompile($request as map(*)) {
         else
             ($config:odd-available, $config:odd-internal)
     let $result :=
-        for $source in $odd
+        for $source in if ($odd instance of array(*)) then $odd?* else $odd
         let $odd := doc($oddRoot || "/" || $source)
         let $pi := tpu:parse-pi($odd, (), $source)
         for $module in
             if ($pi?output) then
                 tokenize($pi?output)
             else
-                ("web", "print", "latex", "epub", "fo")
+                $config:odd-media
         return
             try {
                 for $output in pmu:process-odd(
@@ -236,7 +236,7 @@ return
 };
 
 declare %private function oapi:compile($odd) {
-    for $module in ("web", "print", "latex", "epub", "fo")
+    for $module in ("web", "print", "latex", "epub", "fo", "markdown")
     let $result :=
         pmu:process-odd(
             odd:get-compiled($config:odd-root, $odd || ".odd"),

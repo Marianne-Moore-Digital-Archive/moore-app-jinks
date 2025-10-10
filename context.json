@@ -126,7 +126,7 @@
       "background-color" : "rgba(0, 0, 0, 0.6)",
       "text-width" : "50rem",
       "background-size" : "cover",
-      "background-image" : "../images/jinks-images/type.jpeg",
+      "background-image" : "../images/typewriter.jpg",
       "background-repeat" : "no-repeat"
     },
     "layout" : {
@@ -141,6 +141,9 @@
       "font-size" : "14px",
       "background-color" : "var(--jinks-colors-500)"
     },
+    "breadcrumbs" : {
+      "max" : "40ch"
+    },
     "header" : {
       "background-image" : null
     },
@@ -149,7 +152,7 @@
         "size" : "1.125rem"
       },
       "footnote" : {
-        "size" : "0.9rem"
+        "size" : "0.9em"
       },
       "base" : {
         "family" : "'Inter', 'Noto', sans-serif",
@@ -216,7 +219,7 @@
       "enabled" : false
     },
     "upload" : {
-      "target" : null,
+      "target" : "",
       "accept" : ".xml, .tei, .odd, .docx, .md, .mei",
       "enabled" : true
     },
@@ -233,7 +236,15 @@
       "zoom" : true,
       "navigation" : true,
       "parent" : false,
-      "enabled" : true
+      "enabled" : true,
+      "progress" : {
+        "subscribe" : "transcription",
+        "enabled" : true
+      }
+    },
+    "toolbar-toggles" : {
+      "toggle-reading" : false,
+      "enabled" : false
     },
     "hero" : false,
     "toc" : {
@@ -259,6 +270,16 @@
     "website" : "http://tei-publisher.com",
     "abbrev" : "moore",
     "version" : "1.0.0",
+    "dependencies" : [ {
+      "semver" : "1",
+      "package" : "http://e-editiones.org/roaster"
+    }, {
+      "semver" : "6",
+      "package" : "http://existsolutions.com/apps/tei-publisher-lib"
+    }, {
+      "semver" : "1",
+      "package" : "http://tei-publisher.com/library/jinks-templates"
+    } ],
     "permissions" : "rw-r--r--",
     "user" : {
       "password" : "simple",
@@ -273,27 +294,28 @@
   "skip" : [ "^doc/.*$", "setup.xql", "config.json" ],
   "odds" : [ "teipublisher.odd", "moore.odd", "about.odd" ],
   "docker" : {
-    "eXist" : "6.2.0",
+    "eXist" : "6.4.0",
     "features" : {
       "nodejs" : false,
       "xst" : false,
       "ner" : false,
       "tex" : false
     },
-    "roaster" : "1.8.1",
+    "roaster" : "1.10.0",
     "ports" : {
       "https" : 8443,
       "http" : 8080
     },
-    "tei-publisher-lib" : "4.0.0",
+    "tei-publisher-lib" : "6.0.0",
     "ant" : "1.10.14"
   },
-  "_overwrite" : "default",
+  "_overwrite" : "quick",
   "defaults" : {
-    "sort" : "date",
+    "sort" : [ {
+      "field" : "date"
+    } ],
     "language" : "en",
     "data" : "data",
-    "search" : "div",
     "landing" : "index.html",
     "address-by-id" : false,
     "odd-root" : "resources/odd",
@@ -303,6 +325,8 @@
     "view" : "page",
     "media" : [ "web", "print", "fo", "latex", "epub" ],
     "template" : "moore.html",
+    "browse" : "browse.html",
+    "search" : "div",
     "odd" : "moore.odd",
     "pagination" : {
       "fill" : 5,

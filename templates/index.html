@@ -34,10 +34,10 @@
     [% template hero %]
     <header class="hero">
         <div class="center-l row">
-            <h1><pb-i18n key="hero.main"/></h1>
+            <h1><pb-i18n key="hero.main"/> <strong><pb-i18n key="hero.main2"/></strong></h1>
             <p>
                 <pb-i18n key="hero.sub"/><br/>
-                <a class="explore-link" href="browse.html"><pb-i18n key="hero.explore"/></a>
+                <a class="explore-link" href="[[ $context?defaults?browse ]]"><pb-i18n key="hero.explore"/></a>
             </p>
         </div>
     </header>

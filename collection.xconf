@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <collection xmlns="http://exist-db.org/collection-config/1.0">
     <index xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:dbk="http://docbook.org/ns/docbook">
         <fulltext default="none" attributes="false"/>
@@ -10,6 +11,7 @@
                 <field name="author" expression="nav:get-metadata(ancestor::tei:TEI, 'author')"/>
                 <field name="language" expression="nav:get-metadata(ancestor::tei:TEI, 'language')"/>
                 <field name="date" expression="nav:get-metadata(ancestor::tei:TEI, 'date')"/>
+                <field name="category" expression="nav:get-metadata(ancestor::tei:TEI, 'category')"/>
                 <field name="file" expression="util:document-name(.)"/>
                 <field name="text" expression="."/>
                 <facet dimension="genre" expression="nav:get-metadata(., 'genre')"/>
@@ -25,7 +27,7 @@
                 </text>
             <text qname="tei:teiHeader">
                 <field name="category" expression="nav:get-metadata(ancestor::tei:TEI, 'category')"/>
-            </text>
+                </text>
             
             <!-- required by registers -->
             <text qname="tei:place">

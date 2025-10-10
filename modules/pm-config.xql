@@ -22,7 +22,7 @@ case "moore.odd" return pm-moore-web:transform($xml, $parameters)
 case "teipublisher.odd" return pm-teipublisher-web:transform($xml, $parameters)
     default return pm-moore-web:transform($xml, $parameters)
             
-    
+
 };
             
 
@@ -33,7 +33,7 @@ declare variable $pm-config:print-transform := function($xml as node()*, $parame
 case "teipublisher.odd" return pm-teipublisher-print:transform($xml, $parameters)
     default return pm-moore-print:transform($xml, $parameters)
             
-    
+
 };
             
 
@@ -44,7 +44,7 @@ declare variable $pm-config:latex-transform := function($xml as node()*, $parame
 case "teipublisher.odd" return pm-teipublisher-latex:transform($xml, $parameters)
     default return pm-moore-latex:transform($xml, $parameters)
             
-    
+
 };
             
 
@@ -55,7 +55,7 @@ declare variable $pm-config:epub-transform := function($xml as node()*, $paramet
 case "teipublisher.odd" return pm-teipublisher-epub:transform($xml, $parameters)
     default return pm-moore-epub:transform($xml, $parameters)
             
-    
+
 };
             
 
@@ -66,14 +66,14 @@ declare variable $pm-config:fo-transform := function($xml as node()*, $parameter
 case "teipublisher.odd" return pm-teipublisher-fo:transform($xml, $parameters)
     default return pm-moore-fo:transform($xml, $parameters)
             
-    
+
 };
             
 
 
 declare variable $pm-config:tei-transform := function($xml as node()*, $parameters as map(*)?, $odd as xs:string?) {
     error(QName("http://www.tei-c.org/tei-simple/pm-config", "error"), "No default ODD found for output mode tei")
-    
+
 };
             
     
