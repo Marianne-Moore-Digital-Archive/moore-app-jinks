@@ -10,7 +10,7 @@ declare function timeline:timeline($request as map(*)) {
     let $entries := session:get-attribute($config:session-prefix || '.hits')
     let $datedEntries := filter($entries, function($entry) {
             try {
-                let $date := ft:field($entry, "date", "xs:date")
+                let $date := head(ft:field($entry, "date", "xs:date"))
                 return
                     exists($date) and year-from-date($date) != 1000
             } catch * {
@@ -20,7 +20,7 @@ declare function timeline:timeline($request as map(*)) {
     return
         map:merge(
             for $entry in $datedEntries
-            group by $date := ft:field($entry, "date", "xs:date")
+            group by $date := head(ft:field($entry, "date", "xs:date"))
             return
                 map:entry(format-date($date, "[Y0001]-[M01]-[D01]"), map {
                     "count": count($entry),
