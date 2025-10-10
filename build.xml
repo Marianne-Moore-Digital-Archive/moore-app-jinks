@@ -12,7 +12,7 @@
     <property name="npm" value="npm"/>
 
     <!-- no clean -->
-    <target name="all" depends="xar-local"/>
+    <target name="all" depends="xar"/>
 
     <target name="rebuild" depends="clean,all"/>
 

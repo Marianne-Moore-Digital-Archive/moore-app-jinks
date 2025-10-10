@@ -14,6 +14,8 @@
                 <field name="category" expression="nav:get-metadata(ancestor::tei:TEI, 'category')"/>
                 <field name="file" expression="util:document-name(.)"/>
                 <field name="text" expression="."/>
+                <field name="genre" expression="nav:get-metadata(., 'genre')"/>
+                <field name="date" expression="nav:get-metadata(ancestor::tei:TEI, 'startDate')"/>
                 <facet dimension="genre" expression="nav:get-metadata(., 'genre')"/>
                 <facet dimension="startDate" expression="nav:get-metadata(ancestor::tei:TEI, 'startDate') =&gt; tokenize('-')" hierarchical="yes"/>
                 <facet dimension="endDate" expression="nav:get-metadata(ancestor::tei:TEI, 'endDate') =&gt; tokenize('-')" hierarchical="yes"/>

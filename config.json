@@ -1,5 +1,4 @@
 {
-  "overwrite" : "default",
   "pkg" : {
     "abbrev" : "moore"
   },
@@ -14,10 +13,7 @@
     "odd" : "moore.odd",
     "template" : "moore.html"
   },
-  "script" : {
-    "webcomponents" : "local"
-  },
-  "extends" : [ "base10", "iiif", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10" ],
+  "extends" : [ "base10", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10" ],
   "menu" : {
     "language" : false,
     "delete" : true,
@@ -113,6 +109,28 @@
     "search" : true
   },
   "features" : {
+    "browse" : {
+      "sort" : {
+        "options" : [ {
+          "label" : "Date",
+          "value" : "date",
+          "key" : "browse.date"
+        }, {
+          "label" : "Title",
+          "value" : "title",
+          "key" : "browse.title"
+        } ],
+        "default" : "title"
+      },
+      "field" : {
+        "options" : [ {
+          "label" : "Content",
+          "value" : "text",
+          "key" : "search.content"
+        } ],
+        "default" : "text"
+      }
+    },
     "register" : {
       "placement" : "right",
       "enabled" : false

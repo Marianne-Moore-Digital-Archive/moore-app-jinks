@@ -10,5 +10,5 @@
     <target>moore</target>
     <prepare>pre-install.xql</prepare>
     <finish>post-install.xql</finish>
-    <permissions user="tei" group="tei" password="simple" mode="rw-rw-r--"/>
-</meta>
+    <permissions user="tei" group="tei" mode="rw-rw-r--"/>
+<deployed>2025-10-10T17:40:29.039+02:00</deployed></meta>
