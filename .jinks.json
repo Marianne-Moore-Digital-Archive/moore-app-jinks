@@ -189,6 +189,7 @@
   "resources/sass/pico-components.sass" : "f548f5e782e2c769387c095a46086139b54a3a8ed30e39121d99478ec9ac141a",
   "resources/images/team/magdalena.png" : "babb918a39c6376363be156349d94870089beb95940cde2f01843a85bf3aefec",
   "resources/scripts/registers.js" : "275aa5f43f0b556b79a97f89af3a65be5b2f2609f88408e701752c95cf7c244a",
+  "templates/iiif-blocks.html" : "66359f1697acc8d1c74339c729b1965ffcbab3c567abf46ce702b424791f3bfa",
   "static/templates/index.html" : "bdbdeb7db8de061878320053a05756cbd26684ab783da6b76efe8859922a0fb5",
   "controller.xql" : "5c7afeeb700e637ed37059018f68b96c02bbe176a2781d687f785a98e58e3d4c",
   "resources/fonts/JunicodeVF-Italic.woff2" : "be45326df4ad9668ec1eb9cc108f73ff9ebda54a2a6fdfda3e18125be7215e00",

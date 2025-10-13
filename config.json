@@ -13,7 +13,7 @@
     "odd" : "moore.odd",
     "template" : "moore.html"
   },
-  "extends" : [ "base10", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10" ],
+  "extends" : [ "base10", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10", "iiif" ],
   "menu" : {
     "language" : false,
     "delete" : true,

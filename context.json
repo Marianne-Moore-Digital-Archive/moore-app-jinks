@@ -6,17 +6,17 @@
     "description" : "Fix ODDs",
     "name" : "fix-odds"
   } ],
-  "profiles" : [ "base10", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10" ],
-  "_lastModified" : null,
+  "profiles" : [ "base10", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10", "iiif" ],
+  "_lastModified" : "2025-10-13T12:06:02.63+02:00",
   "label" : "Marianne Moore Notebooks",
   "version" : "1.0.0",
   "id" : "https://e-editiones.org/apps/moore",
-  "_update" : false,
+  "_update" : true,
   "styles" : [ "resources/css/pico-components.css", "https://cdn.jsdelivr.net/npm/theme-toggles@4.10.1/css/classic.min.css", "resources/css/jinks-theme.css" ],
   "_noDeploy" : false,
   "template-suffix" : "\\.tpl",
   "ignore" : [ "repo.xml", "resources/css/components.css" ],
-  "target" : "/db/apps/jinks/temp/moore",
+  "target" : "/db/apps/moore",
   "menu" : {
     "language" : false,
     "delete" : true,
@@ -337,7 +337,7 @@
     }
   },
   "templating" : {
-    "use" : [ "templates/register-blocks.html", "templates/upload-blocks.html", "templates/timeline-blocks.html" ],
+    "use" : [ "templates/register-blocks.html", "templates/upload-blocks.html", "templates/timeline-blocks.html", "templates/iiif-blocks.html" ],
     "modules" : {
       "http://teipublisher.com/ns/templates/browse" : {
         "at" : "modules/templates/browse.xqm",
