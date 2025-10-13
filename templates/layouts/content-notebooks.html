@@ -1,30 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <template>
     ---json
     {
         "templating": {
             "extends": "templates/layouts/base.html"
-        },
-        "features": {
-            "iiif": {
-                "viewer": "pb-facsimile",
-                "enabled": true,
-                "type": "image"
-            }
         }
     }
     ---
-    [% template breadcrumb %]
-    
-    [% endtemplate %]
-    
-    [% template content-top %]
-    <section>
-        <pb-load url="api/metadata/{doc}" expand="expand" src="document1" load-once="load-once" auto="auto">
-            <pb-i18n key="dialogs.loading">Loading</pb-i18n>
-        </pb-load>
-    </section>
-    [% endtemplate %]
     [% template before %]
     <h5>
         <pb-i18n key="document.contents">Contents</pb-i18n>

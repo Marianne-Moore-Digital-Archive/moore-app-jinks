@@ -108,7 +108,5 @@ declare function api:metadata($request as map(*)) {
         let $doc := xmldb:decode-uri($request?parameters?id) => config:get-document()
         let $html := $pm-config:web-transform($doc//tei:teiHeader, map { "mode": "metadata-doc", "root": $doc//tei:teiHeader}, "moore.odd")
         return
-            <div id="metadata">
-                {$html} <button><pb-edit-xml src="document1" title="view-tei">View TEI XML</pb-edit-xml></button>
-            </div>
+            $html
     };
