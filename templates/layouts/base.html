@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <html>
     <head>
         [% if $context?defaults?base %]
@@ -58,6 +57,17 @@
         [% block scripts %][% endblock %]
     </head>
     <body data-theme="light">
+        <pb-dialog id="downloadDialog">
+            <h2 slot="title">
+                <pb-i18n key="dialogs.generatingFile">Generating file ...</pb-i18n>
+            </h2>
+            <p>
+                <pb-i18n key="dialogs.downloadMessage"/>
+            </p>
+            <button slot="footer" autofocus="autofocus" rel="prev" aria-label="Close">
+                <pb-i18n key="dialogs.close">Close</pb-i18n>
+            </button>
+        </pb-dialog>
         <pb-page endpoint="[[ $context-path ]]" app-root="[[ $context-path ]]" api-version="1.0.0" supported-languages="[[ string-join(map:keys($languages), ', ') ]]" language="[[ if ($request?parameters?lang) then $request?parameters?lang else $defaults?language ]]" locales="resources/i18n/{{ns}}/{{lng}}.json" locale-fallback-ns="app [[ if (map:contains($context, 'i18n')) then string-join($context?i18n?*, ' ') else () ]]" unresolved="unresolved" url-template="[[ $context?urls?template ]]" url-ignore="[[ $context?urls?ignore ]]" class="[[ $context?theme?layout?class ]]" require-language="require-language" theme="resources/css/components.css">
             <header class="page-header">
                 <div>
@@ -77,6 +87,7 @@
                 <ul>
                     [% block before-top %][% endblock %]
                 </ul>
+                [% if $context?theme?layout?toggle-before %]
                 <ul>
                     <li>
                         <a class="aside-toggle" title="Hide" data-toggle=".before">
@@ -86,6 +97,7 @@
                         </a>
                     </li>
                 </ul>
+                [% endif %]
             </nav>
             <aside class="before hidden-mobile">
                 [% block before.top %][% endblock %]
@@ -94,13 +106,13 @@
             </aside>
 
             <header class="content-top hidden-mobile">
-                [% if $features?toolbar?progress?enabled %]
-                <pb-progress subscribe="[[ $features?toolbar?progress?subscribe ]]" indeterminate="indeterminate"/>
-                [% endif %]
                 [% if $features?toolbar?enabled %]
                 [% include "templates/toolbar.html" %]
                 [% endif %]
                 [% block content-top %][% endblock %]
+                [% if $features?toolbar?progress?enabled %]
+                <pb-progress subscribe="[[ $features?toolbar?progress?subscribe ]]" indeterminate="indeterminate"/>
+                [% endif %]
             </header>
 
             [% block content %][% endblock %]
@@ -124,15 +136,6 @@
             [% include 'templates/footer-mobile.html' %]
         </pb-page>
         <div class="splash"/>
-        <pb-dialog id="downloadDialog">
-            <h2 slot="title">
-                <pb-i18n key="dialogs.generatingFile">Generating file ...</pb-i18n>
-            </h2>
-            <p><pb-i18n key="dialogs.downloadMessage"/></p>
-            <button slot="footer" autofocus="autofocus" rel="prev" aria-label="Close">
-                <pb-i18n key="dialogs.close">Close</pb-i18n>
-            </button>
-        </pb-dialog>
         <script src="[[ $context-path ]]/resources/scripts/layout.js"/>
         [% for $src in $context?script?custom?* %]
         <script src="[[ if (matches($src, '^https?://')) then $src else $context-path || '/' || $src ]]"/>
