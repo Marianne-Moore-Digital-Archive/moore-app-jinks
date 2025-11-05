@@ -1,36 +1,63 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <section id="highlights" class="section-highlight">
-    <header class="center-l row">
-        <h2><pb-i18n key="highlights.title"/></h2>
-    </header>
+<!--    <header class="center-l row">-->
+<!--        <h2>-->
+<!--            <pb-i18n key="landing.highlights"/>-->
+<!--        </h2>-->
+<!--    </header>-->
     <div class="highlights center-l">
-        <article class="highlight-card area-1" style="background-image: var(--lg), url('resources/images/abstract-1.jpg');">
-            <span class="label label-dark"><pb-i18n key="corpus.label"/></span>
+        <article class="highlight-card area-1" style="background-image: var(--lg), url('resources/images/moore/jerboa.jpg');">
             <div class="desc">
-                <h3><a href="[[ $context?defaults?browse ]]"><pb-i18n key="corpus.title"/></a></h3>
+                <h2>
+                    <a href="browse.html">
+                        <pb-i18n key="landing.corpus"/>
+                    </a>
+                </h2>
                 <p>
-                    <pb-i18n key="corpus.description"/><br/>
-                    <a class="explore-link" href="[[ $context?defaults?browse ]]"><pb-i18n key="landing.explore"/></a>
+                    <pb-i18n key="landing.corpus-info"/>
+                    <br/>
                 </p> 
+                <a href="http://mmda-dev2.us.reclaim.cloud/exist/apps/moore/about/aboutNotebooks.xml">
+                    <h4>About the Notebooks</h4>
+                </a>
+                <a href="http://mmda-dev2.us.reclaim.cloud/exist/apps/moore/about/indexNotebooks.xml">
+                    <h4>Index of Notebooks</h4>
+                </a>
+                <a href="http://mmda-dev2.us.reclaim.cloud/exist/apps/moore/browse.html">
+                    <h4>Notebooks Viewer</h4>
+                </a>
             </div>
         </article>
-        <article class="highlight-card area-2" style="background-image: var(--lg), url('resources/images/abstract-2.jpg');">
-            <span class="label label-dark"><pb-i18n key="registers.label"/></span>
+        <article class="highlight-card area-2" style="background-image: var(--lg), url('resources/images/moore/anteater.jpg');">
             <div class="desc">
-                <h3><a href="places"><pb-i18n key="registers.title"/></a></h3>
+                <h2>
+                    <a href="places">
+                        <pb-i18n key="landing.register"/>
+                    </a>
+                </h2>
                 <p>
-                    <!-- <pb-i18n key="registers.description"></pb-i18n>  -->
-                    <a class="explore-link" href="places"><pb-i18n key="landing.explore"/></a>
+                    <pb-i18n key="landing.register-info"/>  
+                    <br/>
+                    <!--Link needs to be updated with the correct href for the Json element when the pages are built out. -->
+                    <a class="explore-link" href="places">
+<!--                        <pb-i18n key="hero.explore"/>-->
+                    </a>
                 </p>
             </div>
         </article>
-        <article class="highlight-card area-3" style="background-image: var(--lg), url('resources/images/mael_tsang.jpg');">
-            <span class="label label-dark"><pb-i18n key="howto.label"/></span>
+        <article class="highlight-card area-3" style="background-image: var(--lg), url('resources/images/moore/turtle.jpg');">
             <div class="desc">
-                <h3><a href="howto"><pb-i18n key="howto.title"/></a></h3>
+                <h2>
+                    <a href="howto">
+                        <pb-i18n key="landing.howto"/>
+                    </a>
+                </h2>
                 <p>
-                    <!-- <pb-i18n key="howto.description"></pb-i18n>  -->
-                    <a class="explore-link" href="howto"><pb-i18n key="landing.explore"/></a>
+                    <pb-i18n key="landing.howto-info"/>
+                    <br/>
+        <!--Link needs to be updated with the correct href for the Json element when the pages are built out. -->
+                    <a class="explore-link" href="howto">
+<!--                        <pb-i18n key="hero.explore"/>-->
+                    </a>
                 </p>
             </div>
         </article>
