@@ -257,18 +257,9 @@ header.row {
     /*justify-content: space-between;*/
     align-items: center;
     display: grid;
-    grid-template-columns: 30% 70%;
-    gap: 10px;
-    /*padding: var(--s0);*/
-}
-.column-left {
-    justify-content: center ;
-    align-items: center;
-}
-
-.column-right {
-    justify-content: center;
-    align-items: center;
+    grid-template-columns: auto 70%;
+    column-gap: 2em;
+    padding: 2em;
 }
 
 .about article {
@@ -287,15 +278,6 @@ header.row {
     gap: var(--s4);
 } 
 
-.moore-portrait img {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 400px;
-    /*aspect-ratio: 3/4;*/
-    margin-inline: var(--s2);
-    margin-block: var(--s1);
-}
 
 .partner-logos {
     display: flex;
