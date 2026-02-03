@@ -133,7 +133,7 @@
     "layout" : {
       "after-width" : "min(20vw, 256px)",
       "max-width" : "108rem",
-      "before-width" : "min(15vw, 178px)",
+      "before-width" : "min(10vw, 112px)",
       "class" : "fixed-layout"
     },
     "menubar" : {
@@ -230,7 +230,7 @@
     },
     "timeline" : {
       "document-view" : false,
-      "enabled" : true
+      "enabled" : false
     },
     "iiif" : {
       "viewer" : "pb-facsimile",

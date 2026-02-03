@@ -1,5 +1,4 @@
-<?xml-model href="teipublisher_odds.xsd"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:pb="http://teipublisher.com/1.0" xml:lang="en">
+<?xml-model href="teipublisher_odds.xsd"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:pb="http://teipublisher.com/1.0" xml:lang="en">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -261,6 +260,20 @@
             <param name="content" value="persName"/>
             <pb:template xmlns="" xml:space="preserve"><span><strong>Notebook Editor</strong>: [[content]]</span></pb:template>
         </model>
+                </elementSpec>
+                <elementSpec ident="date" mode="change">
+                    <model predicate="($parameters?mode eq 'metadata-doc') and (ancestor::sourceDesc)" behaviour="paragraph">
+            <param name="content" value="."/>
+            <pb:template xmlns="" xml:space="preserve"><span><strong>Date(s)</strong>: [[content]]</span></pb:template>
+        </model>
+                    <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
+            <param name="content" value="."/>
+        </model>
+                    <model output="web" predicate="@when" behaviour="alternate">
+            <param name="default" value="."/>
+            <param name="alternate" value="@when"/>
+        </model>
+                    <model behaviour="inline"/>
                 </elementSpec>
                 <elementSpec ident="date" mode="change">
                     <model predicate="($parameters?mode eq 'metadata-doc') and (ancestor::publicationStmt)" behaviour="paragraph">

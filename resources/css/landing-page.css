@@ -278,7 +278,6 @@ header.row {
     gap: var(--s4);
 } 
 
-
 .partner-logos {
     display: flex;
     /*justify-content: space-between;*/
@@ -296,12 +295,7 @@ header.row {
 }
 
 .partner-logo img {
-    aspect-ratio: auto;
-    width: auto;
-    /*justify-content: space-around;*/
-    /*align-items: center;*/
-    margin-inline: var(--s3);
-    margin-block: var(--s2);
+    margin-block: 1em;
 }
 
 .bottom {

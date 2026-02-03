@@ -403,6 +403,7 @@ declare variable $config:dts-collections := map {
                             map {
                                 "dts:dublincore": map {
                                     "dc:creator": string-join(nav:get-metadata($properties, $doc/*, "author"), "; "),
+                                    "dc:date": nav:get-metadata($properties, $doc/*, "origDate"),
                                     "dc:license": nav:get-metadata($properties, $doc/*, "license")
                                 }
                             }

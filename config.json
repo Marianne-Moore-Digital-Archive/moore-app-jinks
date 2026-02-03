@@ -150,7 +150,7 @@
   "theme" : {
     "layout" : {
       "after-width" : "min(20vw, 256px)",
-      "before-width" : "min(15vw, 178px)",
+      "before-width" : "min(10vw, 112px)",
     }
   }
 }

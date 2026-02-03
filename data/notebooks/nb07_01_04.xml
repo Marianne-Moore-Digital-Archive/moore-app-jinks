@@ -1,34 +1,38 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="tei_mmda.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="tei_mmda.isosch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="tei_mmda.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="tei_mmda.isosch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">f
    <teiHeader>
       <fileDesc>
          <titleStmt>
             <title>Notebook 07.01.04</title>
-            <title type="rosenbach">Notebook VII.01.04</title>
             <author>Marianne Moore</author>
+            <editor>
+               <persName>Cristanne Miller</persName>
+                  <persName> and Claire Nashar</persName>
+               <note>Notebook Editors</note>
+            </editor>
             <respStmt>
                <persName>Cristanne Miller</persName>
-               <resp>Notebook Editor</resp>
-            </respStmt>
-            <respStmt>
-               <persName>Claire Nashar</persName>
-               <resp>Notebook Editor</resp>
+               <resp>Proofreader</resp>
             </respStmt>
             <respStmt>
                <persName>Nikolaus Wasmoen</persName>
                <resp>Digital Editor</resp>
             </respStmt>
             <respStmt>
+               <persName>Juniper Johnson</persName>
+               <resp>Associate Digital Editor</resp>
+            </respStmt>
+            <respStmt>
                <persName>Claire Nashar</persName>
                <resp>Project and Program Assistant</resp>
             </respStmt>
             <respStmt>
-               <persName>Abhipsa Charkraborty</persName>
-               <resp>Assistant Technical Project Manager</resp>
+               <persName>Abhipsa Chakraborty</persName>
+               <resp>Assistant Technical Project
+                  Manager</resp>
             </respStmt>
             <respStmt>
                <persName>Girija Polamreddy</persName>
-               <resp>Project Assistant</resp>
+               <resp>Projcet Assistant</resp>
             </respStmt>
             <respStmt>
                <persName>Ye Wang</persName>
@@ -40,23 +44,65 @@
             </respStmt>
          </titleStmt>
          <publicationStmt>
-            <p>Digital Edition Published: October 3, 2022</p>
-            <p>For research purposes only. Do not republish or distribute images or transcriptions
-               from this edition without the permission of the Literary Estate of Marianne Moore.
-               All rights reserved by the Literary Estate of Marianne Moore. Please contact the MMDA
-               Director to inquire about the permissions required for specific materials on the
-               site, or for information about how to contact the Moore Estate.</p>
+            <publisher>Marianne Moore Digital
+               Archive</publisher>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <p>This work is licensed under a Creative
+                     Commons
+                     Attribution-NonCommercial-ShareAlike
+                     4.0 International License (BY-NC-SA
+                     4.0).</p>
+                  <p>The MMDA does not own the copyright to
+                     material presented on the MMDA. You do
+                     not need permission to use this
+                     material for in-class teaching
+                     purposes, school projects and
+                     assignments, blog posts, or brief
+                     non-commercial uses. Any other copying,
+                     distribution, or publication of
+                     previously unpublished Moore writing
+                     must receive permission from the
+                     Literary Estate of Marianne Moore,
+                     Literary Executor David M. Moore,
+                     dmoore@a1conflictresolver.com.</p>
+                  <p>Commercial use: For images and
+                     transcriptions of manuscripts, please
+                     contact Executor and Administrator of
+                     the Marianne Moore Literary Estate
+                     David M. Moore,
+                     dmoore@a1conflictresolver.com.</p>
+               </licence>
+            </availability>
+            <idno>07.01.04</idno>
+            <date>October 3, 2022</date>
          </publicationStmt>
          <sourceDesc>
-            <bibl>
-               <note>This notebook has no extant cover or binding but consists of loose pages. The
-                  dates run from approximately 1934 to 1940. The genre is poetry throughout, with
-                  the exception of several pages (image number 23/PW32-image number 25/PW34) of
-                  transcription from a source text on Captain John Smith. Several pages have a
-                  vertical line drawn straight down through all writing on the page, or varieties of
-                  straight or slanted lines, perhaps to indicate that Moore has gone back through
-                  this material. The notebook is written predominantly in pencil. </note>
-            </bibl>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>Philadelphia, PA</settlement>
+                  <institution>Rosenbach Museum and
+                     Library</institution>
+                  <repository>Marianne Moore Collection
+                     (https://rosenbach.org/collection/marianne-moore-collection/)</repository>
+                  <idno>VII.01.04</idno>
+               </msIdentifier>
+               <p><ref target="nb07_01_04_intro">Notebook
+                     Editor's Introduction</ref></p>
+               <p>Reading Notebook, 1923, brown leather
+                  binding. Blank grid paper (no
+                  pre-printing); opens in recto-verso
+                  format. First image with MM’s writing is
+                  the inside front cover: RML old number
+                  written by librarian in pencil: 1250-4; MM
+                  dates this page “Jan. 1 1923.” Striking
+                  aspect of this notebook is its detailed
+                  index.</p>
+               <p>Relevant to publications: “Marriage,” “An
+                  Octopus,” “Sea Unicorns and Land
+                  Unicorns,” “Bowls,” “Index” of
+                  Observations.</p>
+            </msDesc>
          </sourceDesc>
       </fileDesc>
       <profileDesc>
@@ -64,6 +110,22 @@
             <origDate from="1923-01-01" to="1923-12-31">1923</origDate>
          </creation>
       </profileDesc>
+      <encodingDesc>
+         <classDecl>
+            <taxonomy source="mmda">
+               <category source="mmda">
+                  <catDesc>notebooks</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+         <classDecl>
+            <taxonomy>
+               <category xml:id="genre">
+                  <catDesc>Reading</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
    </teiHeader>
    <text xml:space="preserve" xml:id="nb07_01_04.xml" rend="read">
       <body>
@@ -78,27 +140,27 @@
             <pb facs="nb07_01_04_0002_verso.jpg"/>
                <desc>[Inside front cover.]</desc>
                <lg>
-                  <l n="01">                 M. Moore</l>
-                  <l n="02">                  14 St. Luke's Place</l>
-                  <l n="03">                     N.Y.C.</l>
+                  <l n="01">            M. Moore</l>
+                  <l n="02">             14 St. Luke's Place</l>
+                  <l n="03">             N.Y.C.</l>
                   <l n="04"> </l>
                   <l n="05">1250/4<note>These identification numbers were entered by Rosenbach staff, before they moved to the roman numeral system (VII.01.04 for this notebook).</note></l>
-                  <l n="06">                     <hi rend="underline">Jan. 1 1923</hi></l>
-                  <l n="07">                 See Standard 142</l>
-                  <l n="08">   Book III</l>
-                  <l n="09">    1923</l>
+                  <l n="06">               <hi rend="underline">Jan. 1 1923</hi></l>
+                  <l n="07">            See Standard 142</l>
+                  <l n="08">    Book III</l>
+                  <l n="09">     1923</l>
                </lg>
             </div>
          <div type="image" xml:id="nb07_01_04_0003_text">
             <pb facs="nb07_01_04_0003_recto.jpg"/>
                <lg>
-                  <l n="01">                  Marianne Moore</l>
-                  <l n="02">                  14 St. Luke's Place.</l>
-                  <l n="03">                   N.Y.C.</l>
-                  <l n="04">                                   Book III</l>
+                  <l n="01">             Marianne Moore</l>
+                  <l n="02">             14 St. Luke's Place.</l>
+                  <l n="03">             N.Y.C.</l>
+                  <l n="04">                  <bibl corresp="nb07_01_04_0003_l04_bibl"/>Book III</l>
                   <l n="05"><hi rend="pencil">The Law of the Sea</hi></l>
-                  <l n="06"><hi rend="pencil">   George Canfield</hi><bibl/></l>
-                  <l n="07"><hi rend="pencil">Appleton   1921</hi><note>Canfield, George, George W. Dalzell, and Jasper Yeates Brinton. The Law of the Sea: A Manual of the Principles of Admiralty Law For Students, Mariners and Ship Operators. NY and London: D. Appleton &amp; Company, 1921.</note></l>
+                  <l n="06"><hi rend="pencil">  George Canfield</hi></l>
+                  <l n="07"><hi rend="pencil">Appleton   1921</hi><bibl corresp="#nb07_01_04_0003_l04_bibl"/><note>Canfield, George, George W. Dalzell, and Jasper Yeates Brinton. The Law of the Sea: A Manual of the Principles of Admiralty Law For Students, Mariners and Ship Operators. NY and London: D. Appleton &amp; Company, 1921.</note></l>
                </lg>
             </div>
          <div type="image" xml:id="nb07_01_04_0004_text">
@@ -111,9 +173,9 @@
             <pb facs="nb07_01_04_0005_recto.jpg"/>
                <lg>
                   <l n="01">                                                                Jan.</l>
-                  <l n="02">W L George <note target="georgeLionel">George, Lionel Walter [1882-1926]. British author known for his popular fiction and writings on feminism. Author of The Intelligence of Woman (1916).</note><bibl>    Art of Courtship.  Harper's 1923</bibl><note>George, Lionel Walter. "The Art of Courtship." <hi rend="italic">Harper's Bazar</hi> (January 1923): 212-218.</note></l>
+                  <l n="02">W L George<note target="georgeLionel">George, Lionel Walter [1882-1926]. British author known for his popular fiction and writings on feminism. Author of The Intelligence of Woman (1916).</note><bibl>    Art of Courtship.  Harper's 1923</bibl><note>George, Lionel Walter. "The Art of Courtship." <hi rend="italic">Harper's Bazar</hi> (January 1923): 212-218.</note></l>
                   <l n="03">            (Generalizations on courtship)</l>
-                  <l n="04"> <quote type="begin"/>They do not apply to super emotional people,</l>
+                  <l n="04"> <quote corresp="nb07_01_04_0005_l04_quote"/>They do not apply to super emotional people,</l>
                   <l n="05">to artists, . . or to the unduly intellectual</l>
                   <l n="06"> Such monsters must look after themselves</l>
                   <l n="07"> in the lists of love. . . . Success today</l>
@@ -140,7 +202,7 @@
                   <l n="28"> of the voice, an eloquence of the glance</l>
                   <l n="29"> a dramatic mixture of audacity and</l>
                   <l n="30"> confusion. It had best be let –</l>
-                  <l n="31"> alone.<quote type="end"/></l>
+                  <l n="31"> alone.<quote corresp="#nb07_01_04_0005_l04_quote"/></l>
                </lg>
             </div>
          <div type="image" xml:id="nb07_01_04_0006_text">
@@ -169,7 +231,7 @@
          <div type="image" xml:id="nb07_01_04_0007_text">
             <pb facs="nb07_01_04_0007_recto.jpg"/>
                <lg>
-                  <l n="01"> <note>"The Art of Courtship" (see earlier note).</note><quote type="begin"/>to get more into one's life, but they seldom allow one to get</l>
+                  <l n="01"> <note>"The Art of Courtship" (see earlier note).</note><quote corresp="nb07_01_04_0007_l01_quote"/>to get more into one's life, but they seldom allow one to get</l>
                   <l n="02"> as much out. If he varies his suggestions he ceases to be                      2</l>
                   <l n="03"> Dick who-takes-me to the theater . . . . . There is, it is true, an advanced</l>
                   <l n="04"> course for lovers, where habits are intentionally formed, so that</l>
@@ -186,46 +248,46 @@
                   <l n="15"> the 2<hi rend="superscript">nd</hi> being very English. They shd be varied. The</l>
                   <l n="16"> 2<hi rend="superscript">nd</hi> &amp; English suggestion is: don't overdo it. Gifts are</l>
                   <l n="17"> made rare mainly by their rarity. Confidences are</l>
-                  <l n="18"> essential but they shld be calculated. The lover <del>shld</del><quote type="end"/></l>
+                  <l n="18"> essential but they shld be calculated. The lover <del>shld</del><quote corresp="#nb07_01_04_0007_l01_quote"/></l>
                </lg>
             </div>
          <div type="image" xml:id="nb07_01_04_0008_text">
             <pb facs="nb07_01_04_0008_verso.jpg"/>
                <lg>
-                  <l n="01">    <quote type="begin"/> must have a past provided it is past . . . . A woman<note>"The Art of Courtship" (see earlier note).</note></l>
-                  <l n="02">     had better have only a present. A lover will do no harm</l>
-                  <l n="03">     by occasionally sacrificing his beloved to his work. In my</l>
-                  <l n="04">     notebook stands a case of a lover who went away to keep a</l>
-                  <l n="05">     business appointment. She said I hate you for going</l>
-                  <l n="06">     &amp; I shld have hated you if you had broken a bus.</l>
-                  <l n="07">     engagement on my account. You see this art of c needs some management</l>
+                  <l n="01">   <quote type="begin"/> must have a past provided it is past . . . . A woman<note>"The Art of Courtship" (see earlier note).</note></l>
+                  <l n="02">    had better have only a present. A lover will do no harm</l>
+                  <l n="03">    by occasionally sacrificing his beloved to his work. In my</l>
+                  <l n="04">    notebook stands a case of a lover who went away to keep a</l>
+                  <l n="05">    business appointment. She said I hate you for going</l>
+                  <l n="06">    &amp; I shld have hated you if you had broken a bus.</l>
+                  <l n="07">    engagement on my account. You see this art of c needs some management</l>
                   <l n="08">(All his</l>
-                  <l n="09">     observations are in accordance w <hi rend="shorthand_the">the</hi> laws of psychology but he</l>
-                  <l n="10">     rottenizes it all.)<quote type="end"/></l>
-                  <l n="11">            <bibl type="begin"/>Harper's. Bazar    Jan 1923            Tappé <note target="tappe">Tappé, Herman Patrick [1876-1954]. American clothes designer, social advisor, and interior decorator.</note></l>
-                  <l n="12">     The Encroaching gulf Stream.<bibl type="end"/><note>Tappé, Herman Patrick. "The Encroaching Gulf Stream." <hi rend="underline">Harper's Bazaar</hi> (January 1923).</note></l>
-                  <l n="13">         <quote type="begin"/>. . . But the stream itself, as it draws nearer,</l>
-                  <l n="14">     may we not discover exotic flotsam surprising</l>
-                  <l n="15">     jetsam? A bathing suit of silver for example, fr <hi rend="shorthand_the">the</hi></l>
-                  <l n="16">     shoulder of which a gleaming panel trails . . . . It</l>
-                  <l n="17">     would not surprise me to spy a close swimming slip</l>
-                  <l n="18">     of pale green ciré splashed w motifs of phosphorous</l>
-                  <l n="19">     wh glow fr under the dark water. But the siren . . . song<quote type="end"/></l>
+                  <l n="09">    observations are in accordance w <hi rend="shorthand_the">the</hi> laws of psychology but he</l>
+                  <l n="10">    rottenizes it all.)<quote type="end"/></l>
+                  <l n="11">        <bibl corresp="nb07_01_04_0008_l11_bibl"/>Harper's. Bazar    Jan 1923            Tappé<note target="tappe">Tappé, Herman Patrick [1876-1954]. American clothes designer, social advisor, and interior decorator.</note></l>
+                  <l n="12">    The Encroaching gulf Stream.<bibl corresp="#nb07_01_04_0008_l11_bibl"/><note>Tappé, Herman Patrick. "The Encroaching Gulf Stream." <hi rend="underline">Harper's Bazaar</hi> (January 1923).</note></l>
+                  <l n="13">      <quote type="begin"/>. . . But the stream itself, as it draws nearer,</l>
+                  <l n="14">    may we not discover exotic flotsam surprising</l>
+                  <l n="15">    jetsam? A bathing suit of silver for example, fr <hi rend="shorthand_the">the</hi></l>
+                  <l n="16">    shoulder of which a gleaming panel trails . . . . It</l>
+                  <l n="17">    would not surprise me to spy a close swimming slip</l>
+                  <l n="18">    of pale green ciré splashed w motifs of phosphorous</l>
+                  <l n="19">    wh glow fr under the dark water. But the siren . . . song<quote type="end"/></l>
                </lg>
             </div>
          <div type="image" xml:id="nb07_01_04_0009_text">
             <pb facs="nb07_01_04_0009_recto.jpg"/>
                <lg>
-                  <l n="01"> <quote type="begin"/>grows dangerously enchanting–a hasty adieu–<quote type="end"/><note>Tappé, Herman Patrick. "The Encroaching Gulf Stream" (see earlier note).</note></l>
+                  <l n="01"> <quote corresp="nb07_01_04_0009_l01_quote"/>grows dangerously enchanting–a hasty adieu–<quote corresp="#nb07_01_04_0009_l01_quote"/><note>Tappé, Herman Patrick. "The Encroaching Gulf Stream" (see earlier note).</note></l>
                   <l n="02">                                                                                        3</l>
-                  <l n="03"> <hi rend="pencil">Punch  Dec 13<bibl rend="end source"/>   <quote type="begin"/>Aunt  Did  I  hear you greet yr friend</hi></l>
+                  <l n="03"> <hi rend="pencil"><bibl corresp="nb07_01_04_0009_l03_bibl"/>Punch  Dec 13<bibl corresp="#nb07_01_04_0009_l03_bibl"/>   <quote type="begin"/>Aunt  Did  I  hear you greet yr friend</hi></l>
                   <l n="04">    <hi rend="pencil">w H<del>e</del>ullo old Rip? I don't think its very nice.</hi></l>
                   <l n="05">    <hi rend="pencil">Niece  No no not rip–rep–S<del>a</del>uch a mouthful to say</hi></l>
                   <l n="06"> <hi rend="pencil">reptile every time</hi><quote type="end"/></l>
                   <l n="07">                                     <bibl rend="begin"/>Forum   Jan.</l>
                   <!-- NW: text zones from line 08 to end need to be redone, the "1923" in line 8 should be part of line 8, missing blank line 18, etc. -->
                   <l n="08">                 <hi rend="underline">Interregnum</hi>              1923<bibl rend="end"/><note>Jennings, Leslie Nelson. "Interregnum." <hi rend="underline">Forum</hi> Volume 69 (January 1923): 1119.</note></l>
-                  <l n="09">         Leslie Nelson Jennings. <note target="jennings">Jennings, Leslie Nelson [1892-1972]. American poet and editor.</note></l>
+                  <l n="09">         Leslie Nelson Jennings.<note target="jennings">Jennings, Leslie Nelson [1892-1972]. American poet and editor.</note></l>
                   <l n="10" rend="verse"> <quote type="begin"/>Bring me an herb of healing, bring me fruit</l>
                   <l n="11" rend="verse">    Cool from the hills, a charger heaped w snow;</l>
                   <l n="12" rend="verse"> Sea water chill &amp; colorless and mute</l>
@@ -245,10 +307,10 @@
                   <l n="01" rend="verse"><quote type="begin"/>With vague, moist mouths grown hungry to devour<note>Jennings, Leslie Nelson. "Interregnum" (see earlier note).</note></l>
                   <l n="02" rend="verse">       The honey of the heart. Oh, let me break</l>
                   <l n="03" rend="verse"> Into all rooms of worship or despair</l>
-                  <l n="04" rend="verse">        And mercifully scatter ashes there!<quote type="end"/></l>
+                  <l n="04" rend="verse">       And mercifully scatter ashes there!<quote type="end"/></l>
                   <l n="05"/>
-                  <l n="06">            Indian Art in Boston     The Arts</l>
-                  <l n="07">           Ananda Coomaraswamy<note target="coomaraswamy">Coomaraswamy, Ananda Kentish [1877-1947]. Anglo-Ceylonese philosopher and pioneering historian of Indian art.</note>   Jan. 1923<note>Coomaraswamy, Ananda K. "Indian Art in Boston." <hi rend="underline">The Arts</hi>. Volume III.1 (January 1923): 36-46.</note><bibl rend="end"/></l>
+                  <l n="06">           Indian Art in Boston     The Arts</l>
+                  <l n="07">          Ananda Coomaraswamy<note target="coomaraswamy">Coomaraswamy, Ananda Kentish [1877-1947]. Anglo-Ceylonese philosopher and pioneering historian of Indian art.</note>   Jan. 1923<note>Coomaraswamy, Ananda K. "Indian Art in Boston." <hi rend="underline">The Arts</hi>. Volume III.1 (January 1923): 36-46.</note><bibl rend="end"/></l>
                   <l n="08"> <quote type="begin"/>The hour of 'Cowdust,' that is to say, Sundown, when the</l>
                   <l n="09"> herds are brought back to the village. The central</l>
                   <l n="10"> motif of the picture . . . . is Krishna, the Divine Herdsman: he</l>
@@ -268,13 +330,13 @@
             <pb facs="nb07_01_04_0011_recto.jpg"/>
                <lg>
                   <l n="01"><quote type="begin"/>(Western Himalayas) late 18th c. under Raja Samsara Cand<quote type="end"/><note>Coomaraswamy, Ananda K. "Indian Art in Boston" (see earlier note).<hi rend="underline"/></note></l>
-                  <l n="02">                                                                                                   4</l>
-                  <l n="03"> <bibl rend="begin"/>Georgian Poetry  5th series Ed. E. M. Poetry  Bkshop London   6s</l>
+                  <l n="02">                                                              4</l>
+                  <l n="03"> <bibl rend="begin"/>Georgian Poetry  5th series Ed. E. M. Poetry  Bkshop London 6s</l>
                   <l n="04">Rev. by Mrs. Williams-Ellis<bibl rend="end"/><note target="williamsellis">Williams-Ellis, Amabel [1894-1984]. British author, editor, translator, and commentator on politics, culture, and women's lives, best known for editing several volumes of fairy tales and legends; literary editor of the <hi rend="italic">Spectator</hi> 1922-1923.</note><note><title>Georgian Poetry 1920-1922</title>. Ed. Edward Marsh (Devonshire London: The Poetry Bookshop, 1922). Rev. by Amabel Williams-Ellis, <title>The Spectator</title> December 1922.</note></l>
                   <l n="05">       Peter Quennell–see Public School Verse about 2 yrs ago</l>
-                  <l n="06">  a poem about a sunflower begins             Masques &amp; Poems</l>
-                  <l n="07" rend="verse">           <quote type="begin"/>"See I have bent thee by thy saffron hair  Golden Cockerel<note>MM quotes Sir Peter Courtney Quennell's "A Man to a Sunflower," published in <hi rend="underline">Masques and Poems</hi> (Golden Cockerel Press, 1922).</note></l>
-                  <l n="08" rend="verse">           –Oh most strange masker–"<quote type="end"/></l>
+                  <l n="06">  a poem about a sunflower begins              Masques &amp; Poems</l>
+                  <l n="07" rend="verse">         <quote type="begin"/>"See I have bent thee by thy saffron hair   Golden Cockerel<note>MM quotes Sir Peter Courtney Quennell's "A Man to a Sunflower," published in <hi rend="underline">Masques and Poems</hi> (Golden Cockerel Press, 1922).</note></l>
+                  <l n="08" rend="verse">         – Oh most strange masker–"<quote type="end"/></l>
                   <l n="09"> </l>
                   <l n="10"> <bibl rend="begin"/>Estelle Ross.<note target="rossEstelle">Ross, Estelle <!-- NW: What is the format for unknown birth and death dates? Is this correct? See page 59 for a variant example. --> [?-?]. Author of juvenile works, folklore, biographies, and history.</note>  Century–Book of noble dogs.<note>Ross, Estelle. <hi rend="underline">The Book of Noble Dogs</hi>. (NY:
                             The Century Company, 1922). MM refers to this book on the first page of
@@ -296,8 +358,8 @@
                   <l n="03"> expressible only through the medium of caresses<quote type="end"/></l>
                   <l n="04"/>
                   <l n="05"> <bibl rend="begin"/>The Poor Man–Stella Benson–Macmillan Reviewed by</l>
-                  <l n="06"> Will Cuppy<note target="cuppy">Cuppy, William Jacob [1884-1949]. American humorist and journalist, known for his satire and writing on the animal kingdom. Reviewed regularly for the <hi rend="underline">Tribune</hi>.</note>   Tribune 17 Mar 1923<bibl rend="end"/>–  <note>Benson, Stella. <hi rend="underline">The Poor Man</hi>. (NY: The Macmillan Company, 1923). Rev. by Will Cuppy, <hi rend="underline">Tribune</hi> March 17 1923.</note>   <quote type="begin"/>Of course Emily</l>
-                  <l n="07"> is loudly in love w the newspaper man    Tom is so</l>
+                  <l n="06"> Will Cuppy<note target="cuppy">Cuppy, William Jacob [1884-1949]. American humorist and journalist, known for his satire and writing on the animal kingdom. Reviewed regularly for the <hi rend="underline">Tribune</hi>.</note>  Tribune 17 Mar 1923<bibl rend="end"/>–<note>Benson, Stella. <hi rend="underline">The Poor Man</hi>. (NY: The Macmillan Company, 1923). Rev. by Will Cuppy, <hi rend="underline">Tribune</hi> March 17 1923.</note> <quote type="begin"/>Of course Emily</l>
+                  <l n="07"> is loudly in love w the newspaper man   Tom is so</l>
                   <l n="08"> brilliant as well as handsome. To read his stuff</l>
                   <l n="09"> is to love him–To know him is something else</l>
                   <l n="10"> again. . . . Having lost at once her sang froid</l>
@@ -314,24 +376,24 @@
          <div type="image" xml:id="nb07_01_04_0013_text">
             <pb facs="nb07_01_04_0013_recto.jpg"/>
                <lg>
-                  <l n="01"> <quote type="begin"/>She hit him again &amp; again   EXIT Edward. Not long<note target="bensonStella">Benson, Stella. <title>The Poor Man</title>. Rev. by Will Cuppy (see earlier note).</note></l>
-                  <l n="02"> enough if you ask me.<quote type="end"/>                                                     5</l>
-                  <l n="03">                                           2<del><gap extent="2"/></del>nd trip</l>
-                  <l n="04">   Chinese paintings–Met. Museum Apr 7 1923<note>MM visited the Metropolitan Museum of Art Exhibition on Chinese Art in both March and April 1923.</note></l>
-                  <l n="05">   <quote type="begin"/>amid the water and clouds, the small pleasure</l>
-                  <l n="06">   craft is as noticeable as is a man of leisure in</l>
-                  <l n="07">   this world<quote type="end"/>–written in the fúku palace by emperor</l>
-                  <l n="08">   Hui Chung<note target="hui">Hui Tsung [1082-1135]. Chinese emperor and renowned painter, also sometimes referred to as Hu Tsung or Hui Chung, and who used his personal name Zhao Ji.</note></l>
+                  <l n="01"> <quote type="begin"/>She hit him again &amp; again  EXIT Edward. Not long<note target="bensonStella">Benson, Stella. <title>The Poor Man</title>. Rev. by Will Cuppy (see earlier note).</note></l>
+                  <l n="02"> enough if you ask me.<quote type="end"/>                            5</l>
+                  <l n="03">                           2<del><gap extent="2"/></del>nd trip</l>
+                  <l n="04">  Chinese paintings–Met. Museum Apr 7 1923<note>MM visited the Metropolitan Museum of Art Exhibition on Chinese Art in both March and April 1923.</note></l>
+                  <l n="05">  <quote type="begin"/>amid the water and clouds, the small pleasure</l>
+                  <l n="06">  craft is as noticeable as is a man of leisure in</l>
+                  <l n="07">  this world<quote type="end"/>–written in the fúku palace by emperor</l>
+                  <l n="08">  Hui Chung<note target="hui">Hui Tsung [1082-1135]. Chinese emperor and renowned painter, also sometimes referred to as Hu Tsung or Hui Chung, and who used his personal name Zhao Ji.</note></l>
                   <l n="09"/>
-                  <l n="10">                ladies &amp;</l>
-                  <l n="11">Procession of ^ dignitaries said to represent the milky</l>
-                  <l n="12">way.   Sung period 960-1280</l>
+                  <l n="10">              ladies &amp;</l>
+                  <l n="11"> Procession of ^ dignitaries said to represent the milky</l>
+                  <l n="12"> way.   Sung period 960-1280</l>
                   <l n="13">  ________________________________________</l>
                   <l n="14">                    o O o</l>
-                  <l n="15"> Verses by tu muh<note target="tu">Tu Muh [803-852], now typically anglicized as Du Mu. One of the greatest poets of the Tang dynasty. MM follows the Metropolitan Museum in attributing to Tu Muh a poem written on Wang Wei's painting.</note> a poet of the T'ang period on a</l>
-                  <l n="16"> landscape painted by Wang Wei written by <del>?</del>mi fei</l>
+                  <l n="15">  Verses by tu muh<note target="tu">Tu Muh [803-852], now typically anglicized as Du Mu. One of the greatest poets of the Tang dynasty. MM follows the Metropolitan Museum in attributing to Tu Muh a poem written on Wang Wei's painting.</note> a poet of the T'ang period on a</l>
+                  <l n="16">  landscape painted by Wang Wei written by <del>?</del>mi fei</l>
                   <l n="17">                                         1051-1107</l>
-                  <l n="18"> <quote type="begin"/>He took 10 days to paint a river and 5 days a rock.</l>
+                  <l n="18">  <quote type="begin"/>He took 10 days to paint a river and 5 days a rock.</l>
                   <l n="19"> A masterpiece cannot be produced in haste or by pressure.</l>
                   <l n="20"> It was after bestowing such pains as these that</l>
                   <l n="21">    Wang Tsai allowed his work to remain<quote type="end"/></l>
@@ -364,8 +426,8 @@
          <div type="image" xml:id="nb07_01_04_0015_text">
             <pb facs="nb07_01_04_0015_recto.jpg"/>
                <lg>
-                  <l n="01"> <quote type="begin"/><note>MM quotes from material read at the Metropolitan Museum of Art (see earlier note).</note>I would cut off a  portion of the river into which I could</l>
-                  <l n="02">                small                                                      6</l>
+                  <l n="01"> <quote type="begin"/><note>MM quotes from material read at the Metropolitan Museum of Art (see earlier note).</note>I would cut off a portion of the river into which I could</l>
+                  <l n="02">                small                                 6</l>
                   <l n="03"> empty half the waters of Hu Sung. <quote type="end"/></l>
                   <l n="04"/>
                   <l n="05"> Furies &amp; demons: Sung<note>Perhaps a reference to the great 11th-century (Sung) painter Li Lung-mien, who painted conflicts between wild animals and demons.</note>           Flowers &amp; insects</l>
@@ -381,7 +443,7 @@
                   <l n="15"> Spirited horses Yen Yen Fah</l>
                   <l n="16"> The poet Tu fu in the thatched cottage</l>
                   <l n="17"> Herdboys returning home   VIIth c</l>
-                  <l n="18"> dragon in the clouds –      Birds &amp; flowers–</l>
+                  <l n="18"> dragon in the clouds –    Birds &amp; flowers–</l>
                   <l n="19"> to apples–peonies<quote type="end"/></l>
                </lg>
             </div>
@@ -393,12 +455,12 @@
                   <l n="03" rend="verse">    In the fold                Did the little young lambs</l>
                   <l n="04" rend="verse">    On the wold                Then they hopped, most absurd,</l>
                   <l n="05" rend="verse"> There were little young lambs  From a-lee of their dams,</l>
-                  <l n="06" rend="verse"><del>A</del> An' the wind blew so cold      An' they jumped &amp; they skipped</l>
+                  <l n="06" rend="verse"> <del>A</del> An' the wind blew so cold     An' they jumped &amp; they skipped</l>
                   <l n="07" rend="verse"> They laid lees o' their dams,    With tip-toppetty skips,</l>
                   <l n="08" rend="verse">     An' a shepherd old man      As the little tune tripped</l>
-                  <l n="09" rend="verse"> He leaned over the cotes,      From the reed at the lips,</l>
-                  <l n="10" rend="verse"> An' a lilt he began          of the crinkled old man o' the wold,</l>
-                  <l n="11" rend="verse"> With a flutter of motes,    As he piped 'em a merry downderry,</l>
+                  <l n="09" rend="verse"> He leaned over the cotes,       From the reed at the lips,</l>
+                  <l n="10" rend="verse"> An' a lilt he began           of the crinkled old man o' the wold,</l>
+                  <l n="11" rend="verse"> With a flutter of motes,     As he piped 'em a merry downderry,</l>
                   <l n="12" rend="verse">                                     he did,</l>
                   <l n="13" rend="verse">The little young lambs all among;     Since he was so old.</l>
                   <l n="14" rend="verse">Oh, he piped 'em a derry downderry,</l>
@@ -415,20 +477,20 @@
             <pb facs="nb07_01_04_0017_recto.jpg"/>
                <lg>
                   <l n="01" rend="verse">      <quote type="begin"/>For he blew<note>Chalmers, Patrick R. "The Little Young Lambs" (see earlier note).</note></l>
-                  <l n="02" rend="verse">      That he knew                   <bibl>Spectator Dec 30 1922  7</bibl></l>
+                  <l n="02" rend="verse">      That he knew                   <bibl>Spectator Dec 30 1922</bibl>   7 </l>
                   <l n="03" rend="verse">  Why the seasons went round</l>
-                  <l n="04" rend="verse">       An' why green the wheat grew   <bibl type="begin"/>Terminology: Edgell Rickword<bibl type="end"/><note>Rickword, Edgell. "Terminology" was the first poem in Rickword's Invocation to Angels and The Happy New Year (London: Wishart, 1928).</note><note><!-- type="glossary" NW: This note icon displays on a second line, not sure why. -->Rickword.Edgell [1898-1982]. English poet, critic, journalist, who became a leading Communist intellectual during the 1930s.</note></l>
-                  <l n="05" rend="verse">      To his pipes' pretty sound</l>
-                  <l n="06" rend="verse">          An' why rain follows sun,    The curious elephants,</l>
-                  <l n="07" rend="verse">      An' how sun follows rain,                     like women grown</l>
-                  <l n="08" rend="verse">         An' how everything's done     Too gentle in a habit not their</l>
-                  <l n="09" rend="verse">      To be started again,                                       own,</l>
-                  <l n="10" rend="verse"> Till the stars like ripe acorns shall fall;     And all fierce lives</l>
-                  <l n="11" rend="verse">An' he piped 'em his derry down derry,             Subdued to what they seem,</l>
-                  <l n="12" rend="verse">          he did,                      Shed their coarse husks</l>
-                  <l n="13" rend="verse">       Along of it all.                         &amp; naked in Time's stream</l>
-                  <l n="14" rend="verse">                                      Stand up unsullied out of</l>
-                  <l n="15" rend="verse">                                                   the Sun's beam.<quote type="end"/></l>
+                  <l n="04" rend="verse">       An' why green the wheat grew  <bibl type="begin"/>Terminology: Edgell Rickword<bibl type="end"/><note>Rickword, Edgell. "Terminology" was the first poem in Rickword's Invocation to Angels and The Happy New Year (London: Wishart, 1928).</note><note><!-- type="glossary" NW: This note icon displays on a second line, not sure why. -->Rickword.Edgell [1898-1982]. English poet, critic, journalist, who became a leading Communist intellectual during the 1930s.</note></l>
+                  <l n="05" rend="verse">  To his pipes' pretty sound</l>
+                  <l n="06" rend="verse">       An' why rain follows sun,       The curious elephants,</l>
+                  <l n="07" rend="verse">  An' how sun follows rain,                    like women grown</l>
+                  <l n="08" rend="verse">       An' how everything's done      Too gentle in a habit not their</l>
+                  <l n="09" rend="verse">  To be started again,                                      own,</l>
+                  <l n="10" rend="verse"> Till the stars like ripe acorns shall fall;    And all fierce lives</l>
+                  <l n="11" rend="verse">An' he piped 'em his derry down derry,        Subdued to what they seem,</l>
+                  <l n="12" rend="verse">          he did,                     Shed their coarse husks</l>
+                  <l n="13" rend="verse">       Along of it all.                      &amp; naked in Time's stream</l>
+                  <l n="14" rend="verse">                                     Stand up unsullied out of</l>
+                  <l n="15" rend="verse">                                             the Sun's beam.<quote type="end"/></l>
                   <l n="16">                see Promenade Sentimentale<note>Perhaps a poem by Paul Verlaine. "Promenade sentimentale" appears in Verlaine's first book, <hi rend="italic">Poèmes saturniens</hi> (1866). Several paintings and a piece by Claude Debussy [1862-1918] also take this title.</note><note target="verlaine">Verlaine, Paul [1844-1896], French poet associated with the Symbolist and Decadent movements</note> Dec 30</l>
                </lg>
             </div>
@@ -437,20 +499,20 @@
             <pb facs="nb07_01_04_0018_verso.jpg"/>
                <lg>
                   <l n="01"> <bibl type="begin"/>Jan 20    1922    Spectator     Robert  Risk<bibl type="end"/></l>
-                  <l n="02"><quote type="begin"/>     She might just as well have written</l>
+                  <l n="02"><quote type="begin"/>     She might just as well have written</l> 
                   <l n="03" rend="verse">             The small flowers grew to be a hairy husk</l>
                   <l n="04" rend="verse">             That holds Eternity (in its tusk)</l>
                   <l n="05" rend="verse">                                for musk.<quote type="end"/></l>
                   <l n="06"> <bibl type="begin"/>Lit. Digest International Book Rev.     Feb 1923</l>
-                  <l n="07"> Certain literary sins of Theodore Dreiser.   R LeGallienne<bibl type="end"/><note>Le Gallienne, Richard. "Certain Literary Sins of Theodore Dreiser." <hi rend="italic">Literary Digest International Book Review</hi> 1 (February 1923): 10–11, 70–71.</note></l>
+                  <l n="07"> Certain literary sins of Theodore Dreiser.  R LeGallienne<bibl type="end"/><note>Le Gallienne, Richard. "Certain Literary Sins of Theodore Dreiser." <hi rend="italic">Literary Digest International Book Review</hi> 1 (February 1923): 10–11, 70–71.</note></l>
                   <l n="08"> <quote type="begin"/><del>(But for Mr. <hi rend="underline">Sumner</hi></del>) without his aid: (<hi rend="underline">Sumner's</hi>) Mr Cabell</l>
                   <l n="09"> would have continued in his sacred seclusion as</l>
                   <l n="10"> a purveyor of imitation caviare for the dilettanti</l>
                   <l n="11"> &amp; Mr <del>?</del>Lawrence's genuine neurosis would have</l>
                   <l n="12"> attracted only those readers similarly afflicted.<quote type="end"/></l>
                   <l n="13"/>
-                  <l n="14"> <bibl type="begin"/>Adventures in Bolivia     C H Prodgers<note>Prodgers, Cecil Herbert. <hi rend="italic">Adventures in Bolivia</hi>. London: John Lane the Bodley Head Ltd. 1922.</note>   intr. by</l>
-                  <l n="15"> R B Cunninghame Graham<note target="grahamRobert">Graham, Robert Bontine Cunninghame [1852-1936]. Scottish politician, journalist, writer, and adventurer; founder of the Scottish Labour Party and the National Party of Scotland.</note>     Lane  London  1922<bibl type="end"/></l>
+                  <l n="14"> <bibl type="begin"/>Adventures in Bolivia   C H Prodgers<note>Prodgers, Cecil Herbert. <hi rend="italic">Adventures in Bolivia</hi>. London: John Lane the Bodley Head Ltd. 1922.</note>   intr. by</l>
+                  <l n="15"> R B Cunninghame Graham<note target="grahamRobert">Graham, Robert Bontine Cunninghame [1852-1936]. Scottish politician, journalist, writer, and adventurer; founder of the Scottish Labour Party and the National Party of Scotland.</note>   Lane London 1922<bibl type="end"/></l>
                   <l n="16">c.g.</l>
                   <l n="17">  <quote type="begin"/>He saw . . . the Alpine flore slowly give way to palms &amp;</l>
                   <l n="18">  tree-ferns, begonias, white &amp; purple creepers orchids &amp;<quote type="end"/></l>
@@ -459,7 +521,7 @@
          <div type="image" xml:id="nb07_01_04_0019_text">
             <pb facs="nb07_01_04_0019_recto.jpg"/>
                <lg>
-                  <l n="01"> <quote type="begin"/><note>Prodgers, Cecil Herbert. <hi rend="italic">Adventures in Bolivia</hi> (see earlier note). MM repeats this title below.</note>parasites spring from the distorted roots, trunks of     8</l>
+                  <l n="01"> <quote type="begin"/><note>Prodgers, Cecil Herbert. <hi rend="italic">Adventures in Bolivia</hi> (see earlier note). MM repeats this title below.</note>parasites spring from the distorted roots, trunks of   8</l>
                   <l n="02"> Ceibas &amp; of Bo<del>r</del>ngos &amp; butterflies, light &amp; dark blue,</l>
                   <l n="03"> purple &amp; yellow, flying about in flocks. Parrots</l>
                   <l n="04"> darted high above his head, chattering &amp; shrieking,</l>
@@ -471,10 +533,10 @@
                   <l n="10"> sounds and odours that always make me feel</l>
                   <l n="11"> as if I was returning home during   such kind of</l>
                   <l n="12"> rides.</l>
-                  <l n="13">   Adventures in Bolivia</l>
-                  <l n="14">   55   and llamas to carry the barley</l>
+                  <l n="13">  Adventures in Bolivia</l>
+                  <l n="14">  55   and llamas to carry the barley</l>
                   <l n="15"> 70    Manuel . . . He had been very obliging &amp;</l>
-                  <l n="16"> civil, &amp; most abstemious and unobtrusive<quote type="end"/></l>
+                  <l n="16">   civil, &amp; most abstemious and unobtrusive<quote type="end"/></l>
                </lg>
             </div>
          <div type="image" xml:id="nb07_01_04_0020_text">
@@ -483,7 +545,7 @@
                   <l n="01">  <quote type="begin"/><note>Prodgers, Cecil Herbert. <hi rend="italic">Adventures in Bolivia</hi> (see earlier note).</note>&amp; I shall always look back w pleasure to the</l>
                   <l n="02">  weeks spent w him &amp; his llamas &amp; hives.</l>
                   <l n="03"/>
-                  <l n="04">91    Some beautiful birds sitting on a big wild cotton tree,</l>
+                  <l n="04">91   Some beautiful birds sitting on a big wild cotton tree,</l>
                   <l n="05">  . . . . They were about the size of doves, light green in body,</l>
                   <l n="06">  w purple wings, scarlet breasts, yellow heads &amp;</l>
                   <l n="07">  black beaks, but they were not of the parrot species.</l>
@@ -495,7 +557,7 @@
                   <l n="13">  mule, w <hi rend="shorthand_the">the</hi> Indian, his son &amp; 3 other Indians,</l>
                   <l n="14">  &amp; 6 mongrel dogs.</l>
                   <l n="15"/>
-                  <l n="16">106    Growing low down on some trees close to the pool</l>
+                  <l n="16">106   Growing low down on some trees close to the pool</l>
                   <l n="17">  were 2 lovely orchids of a brilliant scarlet colour</l>
                   <l n="18">  w yellow centre. One had 3 blossoms &amp; the<quote type="end"/></l>
                </lg>
@@ -517,7 +579,7 @@
                   <l n="12">  have seen some monkeys in different parts of the world</l>
                   <l n="13">  in my time, but I never came across such</l>
                   <l n="14">  climbers as these.</l>
-                  <l n="15">              <hi rend="pencil">tells of a curious animal that he bought</hi></l>
+                  <l n="15">           <hi rend="pencil">tells of a curious animal that he bought</hi></l>
                   <l n="16"> 193 . . (It was stuffed w <del>lo</del>long grass &amp; cost me 10/<note>This long parenthetical passage is concluded on the following page.</note></l>
                   <l n="17">  turning out eventually to be a bear w a tail<quote type="end"/></l>
                </lg>
@@ -1002,8 +1064,8 @@
                   <l n="17"/>
                   <l n="18">   In a short time I received a letter<quote type="end"/></l>
                </lg>
-            </div>
-         <!-- NW: vertical line v01 should be rezoned to include the entire line (we merge multiple lines on vertical "lines" using slash marks, the text zone should the include the 
+            </div>         
+<!-- NW: vertical line v01 should be rezoned to include the entire line (we merge multiple lines on vertical "lines" using slash marks, the text zone should the include the 
                 whole passage as indicated in the l@n=v01 element -->
          <div type="image" xml:id="nb07_01_04_0043_text">
             <pb facs="nb07_01_04_0043_recto.jpg"/>
@@ -1022,8 +1084,7 @@
                   <l n="08">  try out With New york Gints nex season.</l>
                   <l n="09">   all roun atelletic and Price Fiter and Hav</l>
                   <l n="10">   fite in ringe and defete Som<del>e</del> best none</l>
-                  <l n="11">   Puglists in New eng.   Sen   transfortason</l>didst
-                  
+                  <l n="11">   Puglists in New eng.   Sen   transfortason</l><!-- there was an orphaned word "didst" encoded here outside of this line, but I couldn't find it on the page, needs to be rechecked, NW 3-31-2025 -->                  
                   <l n="12">   and wil com imediately</l>
                   <l n="13">                    yors    "dead rabbit" w clippers</l>
                   <l n="14">        His hair had been cut</l>
@@ -2685,9 +2746,9 @@
          <div type="image" xml:id="nb07_01_04_0116_text">
             <pb facs="nb07_01_04_0116_verso.jpg"/>
                <lg>
-                  <l n="01" rend="verse">     <note><title>Nursery Rhymes With Drawings by Leslie Brooke</title> (see earlier note).</note><quote type="begin"/>He rode till he came to my Lady Mouse hall</l>
+                  <l n="01" rend="verse">  <note><title>Nursery Rhymes With Drawings by Leslie Brooke</title> (see earlier note).</note><quote type="begin"/>He rode till he came to my Lady Mouse hall</l>
                   <l n="02" rend="verse">        Kitty alone,  :</l>
-                  <l n="03" rend="verse">       "   "    "   "    "    "    "    "</l>
+                  <l n="03" rend="verse">     "   "    "   "    "     "    "    "</l>
                   <l n="04" rend="verse">    and there he did both knock &amp; call;</l>
                   <l n="05" rend="verse">       etc.</l>
                   <l n="06" rend="verse">   Quoth he "Miss Mouse, I'm come to thee,</l>
@@ -2709,7 +2770,7 @@
             <pb facs="nb07_01_04_0117_recto.jpg"/>
                <lg>
                   <l n="01" rend="verse"> <note><title>Nursery Rhymes With Drawings by Leslie Brooke</title> (see earlier note).</note><quote type="begin"/>The frog he came whistling through the brook     57</l>
-                  <l n="02" rend="verse">   .  . .     "</l>
+                  <l n="02" rend="verse">   . . . .     "</l>
                   <l n="03" rend="verse">   And there he met with a dainty duck</l>
                   <l n="04" rend="verse">       . . .</l>
                   <l n="05" rend="verse">  This duck she swallowed him up with a pluck,</l>
@@ -2719,7 +2780,7 @@
                   <l n="09" rend="verse">  The hart he loves the high wood</l>
                   <l n="10" rend="verse">      The hare she loves the hill</l>
                   <l n="11" rend="verse">   The knight he loves his bright sword,</l>
-                  <l n="12" rend="verse">       The lady–loves her will.<quote type="end"/></l>
+                  <l n="12" rend="verse">       The lady– loves her will.<quote type="end"/></l>
                   <l n="13"/>
                   <l n="14">   Best Poems of 1922     Thos. Moult  Harcourt</l>
                   <l n="15">  Thomas Hardy<note>Hardy, Thomas [1840-1928]. English novelist and poet. MM reviewed some of his fiction and referred to him frequently in her essays.</note>: An Ancient to Ancients<bibl type="end"/><note>Hardy, Thomas. "An Ancient to Ancients." <hi rend="italic">The Best Poems of 1922.</hi> Ed. Thomas Moult. New York: Harcourt, 1923.</note></l>
@@ -2811,8 +2872,8 @@
                   <l n="09" rend="verse">             G.</l>
                   <l n="10" rend="verse">   Much is there wai<del>s</del>t<del>t</del>s you we have missed.</l>
                   <l n="11" rend="verse">   Much lore we leave you worth the knowing</l>
-                  <l n="12" rend="verse">   Much, much has lain outside our ken.  <del>s</del></l>
-                  <l n="13" rend="verse">   Nay, rush not . . . . time serves; we are going</l>
+                  <l n="12" rend="verse">   Much, much has lain outside our ken.<del>s</del></l>
+                  <l n="13" rend="verse">   Nay, rush not .... time serves; we are going</l>
                   <l n="14" rend="verse">             Gentlemen.<quote type="end"/></l>
                </lg>
             </div>
@@ -2820,26 +2881,26 @@
             <pb facs="nb07_01_04_0122_verso.jpg"/>
                <lg>
                   <l n="01"><note>MM writes text across both pages in lines 10 and 14. Text across both pages reads: "Cescinsky chinese furniture 27" and "Chinese painting met. museum 5"</note>A.                                      Bridges Poetic diction–10</l>
-                  <l n="02"> Acres, Bob 41                           Brooke, Leslie    56</l>
+                  <l n="02"> Acres, Bob 41                            Brooke, Leslie    56</l>
                   <l n="03"> Adventures in Bolivia–8</l>
                   <l n="04"> Advertisements: Bunin: The gentleman–19</l>
                   <l n="05">               Lawrence, DH. Captain's doll–19</l>
                   <l n="06">               Lotus &amp; Delta Shoes–56   C. Cabell &amp; censorship –8</l>
-                  <l n="07">               Wit to measure 30           Cambodian ballet 12</l>
-                  <l n="08"> Amoretti, Spenser 41                       Carlsbad cave    45</l>
+                  <l n="07">               Wit to measure 30          Cambodian ballet 12</l>
+                  <l n="08"> Amoretti, Spenser 41                      Carlsbad cave    45</l>
                   <l n="09"> Animals at home, giraffe &amp; rhinos 12       Censorship  –8</l>
-                  <l n="10">   "      Story animals (Yale Review 55      Cescinsky chinese furniture</l>
+                  <l n="10">   "      Story animals (Yale Review 55     Cescinsky chinese furniture</l>
                   <l n="11"> Arts, industrial 55</l>
-                  <l n="12">                                           Chinese furniture  27</l>
+                  <l n="12">                                          Chinese furniture  27</l>
                   <l n="13">B.</l>
-                  <l n="14"> Bacon, 2 sorts of rovers 29                  Chinese paintings met. mus</l>
+                  <l n="14"> Bacon, 2 sorts of rovers 29                 Chinese paintings met. mus</l>
                   <l n="15"> Baseball fellow-fans–20</l>
-                  <l n="16"> Belinka &amp; frog 12                          Coomaraswamy  3</l>
+                  <l n="16"> Belinka &amp; frog 12                         Coomaraswamy  3</l>
                   <l n="17"> Benson, Stella–(poorman)  5</l>
-                  <l n="18"> Bernhardt: ma double vie–32                  Craig E.G. Scene  44</l>
-                  <l n="19"> Blue water–44                               Creative spirits Brandes –13</l>
-                  <l n="20"> Bolivia, adventures in–8                      Cupid–Loves L. Lost –17</l>
-                  <l n="21"> Bone, David (rev of Blue Water)–44           Current events: inventors  13</l>
+                  <l n="18"> Bernhardt: ma double vie–32                Craig E.G. Scene  44</l>
+                  <l n="19"> Blue water–44                             Creative spirits Brandes –13</l>
+                  <l n="20"> Bolivia, adventures in–8                     Cupid–Loves L. Lost –17</l>
+                  <l n="21"> Bone, David (rev of Blue Water)–44         Current events: inventors  13</l>
                   <l n="22"> Bra<del>i</del>ndes  creative spirits–13</l>
                </lg>
             </div>
@@ -2849,25 +2910,25 @@
                   13 in black pen. She shades the middle of the circle with blue pencil.</desc>
                <lg>
                   <l n="01"><note>MM writes text across both pages in lines 10 and 12. Text across both pages reads: "Cescinsky chinese furniture 27" and "Chinese painting met. museum 5"</note></l>
-                  <l n="02"> D                                                             60</l>
-                  <l n="03">  Defense of poetry, Shelley 36    G Galsworthy, Forsyte S  –14</l>
-                  <l n="04">    "     " poesie Spenser 33       Gay, Jolen        51</l>
-                  <l n="05">  diction, Bridges– 10               George W.L.        1-3</l>
-                  <l n="06">  dogs Book of noble dogs 4        Giraffe &amp; rhinoceros –12</l>
-                  <l n="07">  Dreiser. Le Gallienne– 8          Gothic rose–see reviews</l>
-                  <l n="08">                                  Glass that will bend 13</l>
-                  <l n="09"> E                                Glover, British folk Tales 15</l>
-                  <l n="10">  embroidery  10                   Gregory, A  marriage     –29</l>
+                  <l n="02">  D                                                             60</l>
+                  <l n="03">   Defense of poetry, Shelley 36    G Galsworthy, Forsyte S  –14</l>
+                  <l n="04">     "     " poesie Spenser 33       Gay, Jolen        51</l>
+                  <l n="05">   diction, Bridges– 10               George W.L.        1-3</l>
+                  <l n="06">   dogs Book of noble dogs 4        Giraffe &amp; rhinoceros –12</l>
+                  <l n="07">   Dreiser. Le Gallienne– 8           Gothic rose–see reviews</l>
+                  <l n="08">                                    Glass that will bend 13</l>
+                  <l n="09">  E                                Glover, British folk Tales 15</l>
+                  <l n="10">   embroidery  10                   Gregory, A  marriage     –29</l>
                   <l n="11">27 ethics, Princes, Larned  53</l>
                   <l n="12">                                 H Hardy–Ancient to Ancients 57</l>
                   <l n="13">eum5 F Fairy Tales Belinka 12        <del>Hueffer, Women &amp; Men–40</del></l>
                   <l n="14">            Dick Dodder etc 15</l>
-                  <l n="15">     Feuchtersleben –38              <del>Hunt–What is poetry 17</del></l>
-                  <l n="16">     Forsyte Saga–14                Health &amp; Suggestion–Feuchtersleben–38</l>
-                  <l n="17">     Frog–(poem) 56                Hegel–Brandes  –13</l>
-                  <l n="18">     Fry, Roger 48                  Hopkins, Gerard  –5</l>
-                  <l n="19">                                   Hueffer. Women &amp; men –40</l>
-                  <l n="20">                                   Hunt–What is poetry 17</l>
+                  <l n="15">       Feuchtersleben –38            <del>Hunt–What is poetry 17</del></l>
+                  <l n="16">       Forsyte Saga–14               Health &amp; Suggestion–Feuchtersleben–38</l>
+                  <l n="17">       Frog–(poem) 56               Hegel–Brandes  –13</l>
+                  <l n="18">       Fry, Roger 48                 Hopkins, Gerard  –5</l>
+                  <l n="19">                                    Hueffer. Women &amp; men –40</l>
+                  <l n="20">                                    Hunt–What is poetry 17</l>
                </lg>
             </div>
          <div type="image" xml:id="nb07_01_04_0124_text">
@@ -2875,26 +2936,27 @@
                <desc>MM draws a bracket from "the left of Belasco in line 4 to below "slightly
                   nervous" in line 9.</desc>
                <lg>
-                  <l n="01">I  Indian art, Coomaraswamy 3    ma double vie–32</l>
-                  <l n="02">   Industrial arts   55          Marriage–see George 1–3</l>
-                  <l n="03">   Inventors   13                marriage dilemma of...AG –29</l>
-                  <l n="04">       Belasco– 30</l>
-                  <l n="05">J. jokes: lady buying cigars–7      "  of Yussuf Kahn–54</l>
-                  <l n="06">        old rep–3                Meynell, A, prose 19</l>
-                  <l n="07">        room &amp; bath–32          mosquitoes–28</l>
+                  <l n="01">I  Indian art, Coomaraswamy 3      ma double vie–32</l>
+                  <l n="02">   Industrial arts   55           Marriage–see George 1–3</l>
+                  <l n="03">   Inventors   13                  marriage dilemma of...AG –29</l>
+                  <l n="04">         Belasco– 30</l>
+                  <l n="05">J. jokes: lady buying cigars–7        "  of Yussuf Kahn–54</l>
+                  <l n="06">        old rep–3                  Meynell, A, prose 19</l>
+                  <l n="07">        room &amp; bath–32           mosquitoes–28</l>
                   <l n="08">        Saturated w 'em 31      N.</l>
                   <l n="09">        Slightly nervous–<del>30</del>25      New Mexico Carlsbad cave–45</l>
-                  <l n="10">   Jonson,  B  on Shakes.–21      New York, Gov Smith 22</l>
+                  <l n="10">   Jonson,  B on Shakes.–21       New York, Gov Smith 22</l>
                   <l n="11"> </l>
                   <l n="12">                               O  octopus  45</l>
                   <l n="13">K  King, GG. Sardinian</l>
-                  <l n="14">               painting 50      P Poems: An ancient to ancients 57</l>
-                  <l n="15">                                      elephants Rickword 7</l>  <l n="16">L   lacquer 27 See BK–                For children King 11</l>
-                  <l n="17">    Larned, Primer–53                  Frog   56</l>
-                  <l n="18">    Lawrence, D.H unconsious–33       Interregnum, Jennings 3</l>
-                  <l n="19">        rev. of C. Verse 40             Little young lambs–7</l>
-                  <l n="20">    Lavender lad– 51               Masques &amp; poems Quennell</l>
-                  <l n="21">    Legallienne on Dreiser &amp; Cabell –8</l>
+                  <l n="14">                painting 50     P Poems: An ancient to ancients 57</l>
+                  <l n="15">                                       elephants Rickword 7</l>  
+                  <l n="16">L  lacquer 27 See BK–                  For children King 11</l>
+                  <l n="17">   Larned, Primer–53                    Frog   56</l>
+                  <l n="18">   Lawrence, D.H unconsious–33          Interregnum, Jennings 3</l>
+                  <l n="19">        rev. of C. Verse 40              Little young lambs–7</l>
+                  <l n="20">   Lavender lad– 51                     Masques &amp; poems Quennell</l>
+                  <l n="21">   Legallienne on Dreiser &amp; Cabell –8</l>
                </lg>
             </div>
          <div type="image" xml:id="nb07_01_04_0125_text">
@@ -2902,27 +2964,27 @@
                <desc>MM draws a bracket from the right of "Poor man" in line 6 to line 9. On left
                   bottom margin, MM also draws a small upward arrow.</desc>
                <lg>
-                  <l n="01">   Mediaeval (unicorn) 11          Lawrence Fantasia–33</l>
-                  <l n="02">   Traherne–23                     Meynell, A.  prose 19</l>
-                  <l n="03">   wit to measure –31              Pound, glib worst–33</l>
-                  <l n="04">  Poetic diction Bridges–10         Santayana,  poems 32</l>
-                  <l n="05">  Poetry,  What is poetry–17</l>
-                  <l n="06">  Poor man –5                        "      scepticism  39</l>
-                  <l n="07">  Pound, glib worst –33 <hi rend="pencil">Reviews</hi></l>
-                  <l n="08">  Prodgers, adventures in Bolivia–8   Tarn– Last walz –27</l>
-                  <l n="09">  Primer of right &amp; wrong 53       "  Laughing lady –27</l>
-                  <l n="10">                                  Ross, Estelle, BK of noble dogs 4s</l>
-                  <l n="11">Quennell, masques &amp; poems 4       rhinoceros–12</l>
-                  <l n="12">                                  Rivals Bob Acres 41</l>
-                  <l n="13">R reviews: Benson Poor man –5                     </l>
-                  <l n="14">        Cescinksy Chinese furniture  27</l>
-                  <l n="15"><hi rend="pencil">Right &amp; Wrong</hi> Childe: gothic rose–33  S Safety–27</l>
-                  <l n="16">        Craig Scene  44                Saint Francis &amp; wolf–55</l>
-                  <l n="17"><hi rend="pencil">See Primer</hi> Hildebrand and Blue water–44 Sand on the diamond–20</l>
-                  <l n="18">        Hueffer, women &amp; men –40</l>
-                  <l n="19">        Hurst,  Barney –19             Santayana, poems 32</l>
-                  <l n="20">        King: Sardinian painting 50       "   scepticism 39</l>
-                  <l n="21">        Lawrence, D H. Contemp verse 40 Sardinian painting 50</l>
+                  <l n="01">    Mediaeval (unicorn) 11             Lawrence Fantasia–33</l>
+                  <l n="02">    Traherne–23                       Meynell, A.  prose 19</l>
+                  <l n="03">    wit to measure –31                Pound, glib worst–33</l>
+                  <l n="04">   Poetic diction Bridges–10            Santayana,  poems 32</l>
+                  <l n="05">   Poetry,  What is poetry–17</l>
+                  <l n="06">   Poor man –5                          "      scepticism  39</l>
+                  <l n="07">   Pound, glib worst –33       <hi rend="pencil">Reviews</hi></l>
+                  <l n="08">   Prodgers, adventures in Bolivia–8     Tarn– Last walz –27</l>
+                  <l n="09">   Primer of right &amp; wrong 53          "  Laughing lady –27</l>
+                  <l n="10">                                    Ross, Estelle, BK of noble dogs 4s</l>
+                  <l n="11"> Quennell, masques &amp; poems 4        rhinoceros–12</l>
+                  <l n="12">                                    Rivals Bob Acres 41</l>
+                  <l n="13"> R reviews: Benson Poor man –5                     </l>
+                  <l n="14">         Cescinksy Chinese furniture  27</l>
+                  <l n="15"><hi rend="pencil">Right &amp; Wrong</hi> Childe: gothic rose–33  S   Safety–27</l>
+                  <l n="16">         Craig Scene  44                  Saint Francis &amp; wolf–55</l>
+                  <l n="17"> <hi rend="pencil">See Primer</hi> Hildebrand and Blue water–44   Sand on the diamond–20</l>
+                  <l n="18">         Hueffer, women &amp; men –40</l>
+                  <l n="19">         Hurst,  Barney –19               Santayana, poems 32</l>
+                  <l n="20">         King: Sardinian painting 50           "   scepticism 39</l>
+                  <l n="21">         Lawrence, D H. Contemp verse 40  Sardinian painting 50</l>
                   <l n="22"> </l>
                </lg>
             </div>
