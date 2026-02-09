@@ -168,10 +168,6 @@ people, places, organizations etc */
     text-align: center;
 }
 
-.tei-unclear::after {
-    content: ' [?] ';
-}
-
 .center {
     text-align: center;
 }
@@ -256,18 +252,23 @@ a.tei-note2 {
 }
 
 .conv.active {
-    background-color: turquoise;
+    background-color: aqua;
 }
 
 .verse.active {
-    background-color: green;
+    background-color: lightpink;
 } 
 
 .prose.active {
-    background-color: pink;
+    background-color: chartreuse;
 }
+
 .read.active {
     background-color: orange;
+}
+
+.draft.active {
+    background-color: navy;
 }
 
 .nowrap {

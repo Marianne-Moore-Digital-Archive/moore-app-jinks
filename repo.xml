@@ -10,4 +10,4 @@
     <prepare>pre-install.xql</prepare>
     <finish>post-install.xql</finish>
     <permissions user="tei" group="tei" mode="rw-rw-r--"/>
-<deployed>2025-11-13T20:40:22.203Z</deployed></meta>
+<deployed>2025-11-14T17:50:30.148Z</deployed></meta>
