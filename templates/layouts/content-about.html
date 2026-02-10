@@ -20,10 +20,12 @@
     [% block above-content %][% endblock %]
     
     [% template after %]
+    [% if $context?features?toc?enabled and exists($context?doc)%]
     <h5>Contents</h5>
     <pb-load class="toc" url="api/document/{doc}/contents?target=transcription" expand="expand" src="document1" subscribe="toc" load-once="load-once" auto="auto">
         <pb-i18n key="dialogs.loading">Loading</pb-i18n>
     </pb-load>
+    [% endif %]
     [% endtemplate %]
     <main>
         <!-- Content block -->
