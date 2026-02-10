@@ -34,15 +34,8 @@ declare variable $facets-config:facets := [
     },
     map {
         "dimension": "genre",
-        "heading": "Genres",
-        "max": 3,
-        "hierarchical": false(),
-        "output": function($label) {
-            switch($label)
-                case 'read' return 'Reading'
-                case 'verse' return 'Verse'
-                case 'conv' return 'Conversation'
-                default return upper-case(substring($label, 1, 1)) || substring($label, 2)
-            }
+        "heading": "Genre",
+        "max": 5,
+        "hierarchical": false()
     }
 ];

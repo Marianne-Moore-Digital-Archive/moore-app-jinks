@@ -51,7 +51,7 @@ declare function idx:get-metadata($root as element(), $field as xs:string) {
             case "date" return $header//tei:origDate/@from
             case "startDate" return $header//tei:origDate/@from
             case "endDate" return $header//tei:origDate/@to
-            case "genre" return $root//tei:l/tokenize(@rend, '\s+')
+            case "genre" return $root/id('genre')/tei:catDesc
             case "category" return
                 $header//tei:catDesc
             case "feature" return (
