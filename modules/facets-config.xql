@@ -21,18 +21,6 @@ declare function facets-config:get-name($id as xs:string, $type as xs:string) as
  :)
 declare variable $facets-config:facets := [
     map {
-        "dimension": "startDate",
-        "heading": "Start date",
-        "max": 3,
-        "hierarchical": true()
-    },
-    map {
-        "dimension": "endDate",
-        "heading": "End date",
-        "max": 3,
-        "hierarchical": true()
-    },
-    map {
         "dimension": "genre",
         "heading": "Genre",
         "max": 5,

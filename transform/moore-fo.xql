@@ -1054,8 +1054,6 @@ declare function model:apply($config as map(*), $input as node()*) {
                             fo:row($config, ., ("tei-row", "tei-row2", css:map-rend-to-class(.)), .)
                     case element(byline) return
                         fo:block($config, ., ("tei-byline", "tei-byline1", css:map-rend-to-class(.)), .)
-                    case element(desc) return
-                        fo:note($config, ., ("tei-desc", "tei-desc1", css:map-rend-to-class(.)), ., (), 'd')
                     case element(editor) return
                         if ($parameters?mode eq 'metadata-doc') then
                             let $params := 

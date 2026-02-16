@@ -1165,8 +1165,6 @@ declare function model:apply($config as map(*), $input as node()*) {
                             html:row($config, ., ("tei-row", "tei-row2", css:map-rend-to-class(.)), .)                            => model:map($node, $trackIds)
                     case element(byline) return
                         html:block($config, ., ("tei-byline", "tei-byline1", css:map-rend-to-class(.)), .)                        => model:map($node, $trackIds)
-                    case element(desc) return
-                        html:note($config, ., ("tei-desc", "tei-desc1", css:map-rend-to-class(.)), ., (), 'd')                        => model:map($node, $trackIds)
                     case element(editor) return
                         if ($parameters?mode eq 'metadata-doc') then
                             let $params := 
