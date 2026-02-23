@@ -1,8 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="tei_mmda.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="tei_mmda.isosch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Notebook 07.04.07</title>
+            <title>Notebook 07.04.07 | Poetry 1934 - 1940</title>
             <author>Marianne Moore</author>
             <editor>
                <persName>Heather Cass White</persName>
@@ -10,6 +11,10 @@
             <respStmt>
                <persName>Nikolaus L. Wasmoen</persName>
                <resp>Digital Editor</resp>
+            </respStmt>
+            <respStmt>
+               <persName>Juniper Johnson</persName>
+               <resp>Associate Digital Editor</resp>
             </respStmt>
             <respStmt>
                <persName>Claire Nashar</persName>
@@ -50,6 +55,8 @@
                <p><ref target="../essays/nb07_04_07_intro.xml">Notebook Editor's Introduction</ref></p>
                <p>This notebook has no extant cover or binding but consists of loose pages. The dates run from approximately 1934 to 1940. The genre is poetry throughout, with the exception of several pages (23 recto – 25 recto) of transcription from a source text on Captain John Smith. Several pages have a vertical line drawn straight down through all writing on the page, or varieties of straight or slanted lines, perhaps to indicate that Moore has gone back through this material. The notebook is written predominantly in pencil.</p>
                <p>Relevant to publications: “A-Glass-Ribbed Nest” (later retitled “The Paper Nautilus”), ” “Camellia Sabina,” “Half Deity,” “He ‘Digesteth Harde Yron,’” “Nine Nectarines and Other Porcelain,” “Pigeons,” “See in the Midst of Fair Leaves,” “Smooth Gnarled Crepe Myrtle!,” “The Buffalo,” “The Frigate Pelican,” “Virginia Britannia,” “What Are Years?”</p>
+                <p><hi rend="bold">Notebook Contents:</hi> MM takes notes from various sources and writes in different genres, sometimes within a single notebook. When a content type does not correspond with the genre of the notebook, it is coded in the margin as:</p>
+                <p><figure rend="center"><graphic width="15%" url="resources/images/moore/genreTagging.jpg"/></figure></p>
             </msDesc>
          </sourceDesc>
       </fileDesc>

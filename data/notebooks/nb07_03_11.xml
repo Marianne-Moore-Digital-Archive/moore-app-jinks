@@ -1,8 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="tei_mmda.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="tei_mmda.isosch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Notebook 07.03.11</title>
+            <title>Notebook 07.03.11 | Miscellaneous June 26, 1929 - 1940 </title>
             <author>Marianne Moore</author>
             <editor>
                <persName>Cristanne Miller</persName>
@@ -11,6 +12,10 @@
             <respStmt>
                <persName>Nikolaus Wasmoen</persName>
                <resp>Digital Editor</resp>
+            </respStmt>            
+            <respStmt>
+               <persName>Juniper Johnson</persName>
+               <resp>Associate Digital Editor</resp>
             </respStmt>
             <respStmt>
                <persName>Claire Nashar</persName>
@@ -96,6 +101,12 @@
                   “Walking-Sticks and Paperweights and
                   Watermarks,” and Moore’s unpublished
                   novel, “The Way We Live Now”</p>
+                <p><hi rend="bold">Notebook Contents:</hi> MM takes notes from various 
+                sources and writes in different genres, sometimes 
+                within a single notebook. When a content type does 
+                not correspond with the genre of the notebook, it 
+                is coded in the margin as:</p>
+                <p><figure rend="center"><graphic width="15%" url="resources/images/moore/genreTagging.jpg"/></figure></p>
             </msDesc>
          </sourceDesc>
       </fileDesc>

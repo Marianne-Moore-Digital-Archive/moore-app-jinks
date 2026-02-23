@@ -1,8 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="tei_mmda.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="tei_mmda.isosch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
       <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Notebook 07.02.03</title>
+            <title>Notebook 07.02.03 | Reading 1938 - 1942</title>
             <author>Marianne Moore</author>
             <editor>
                <persName>Luke Carson</persName>
@@ -43,6 +44,12 @@
                <p><ref target="nb07_02_03_intro">Notebook Editor's Introduction</ref></p>
                <p>Daily Journal for 1938, black leather binding with red leather spine. Pre-printed calendars appear on the inside front and back covers; pre-printed information also appears on 6 pages: calendar and publishing information on 2 preliminary pages; 2 pages advertising the company’s services in the last third of the notebook; and the 2 final pages printed with legal holidays and postage rates. The 183 pages dedicated to the calendar year are lined pages divided in half so that, except for the page for December 31, each leaf contains two dates. Following this are 7 pre-printed pages headed "Memoranda" and 24 pre-printed pages for bookkeeping: the first 12 of these, each headed with the month, is dedicated to cash received and paid; the second 12, each again headed with the month, are dedicated to “Bills Payable” and “Receivable.” First image with MM's writing is the inside front cover. RML number written in pencil: 1250/7.</p>
                <p>Relevant to publications: "Comment" in <hi rend="italics">The Dial</hi> 80 (February 1926); "Emily Dickinson" (1933); "We Will Walk Like the Tapir" (1943); "There is a War That Never Ends" (1943); "Feeling and Precision" (1944); "Humility, Concentration, and Gusto" (1949); "E. McKnight Kauffer" (1949); "W.H. Auden" (1952); note to "To a Snail" in <hi rend="italics">Collected Poems</hi> (1951).</p>
+                <p><hi rend="bold">Notebook Contents:</hi> MM takes notes from various 
+                sources and writes in different genres, sometimes 
+                within a single notebook. When a content type does 
+                not correspond with the genre of the notebook, it 
+                is coded in the margin as:</p>
+                <p><figure rend="center"><graphic width="15%" url="resources/images/moore/genreTagging.jpg"/></figure></p>
             </msDesc>
          </sourceDesc>
       </fileDesc>
@@ -72,7 +79,7 @@
       <body>
          <div type="image" xml:id="nb07_02_03_0001_text">
             <pb facs="nb07_02_03_0001_recto.jpg" n="0001-recto"/>
-            <desc>[Outside front cover.]</desc>
+<!--            <desc>[Outside front cover.]</desc>-->
             <lg>
                <l n="01">[No handwriting on this page.]</l>
             </lg>
@@ -829,13 +836,13 @@
          </div>
          <div type="image" xml:id="nb07_02_03_0019_text">
             <pb facs="nb07_02_03_0019_recto.jpg" n="0019-recto"/>
-            <desc> MM underlines lines 01-02 and marks a
-               double bar to the left of the text with red
-               pencil. She places a vertical bar to the left
-               of the text on lines 05-06. She places a
-               curly bracket to the left of the words
-               "democracy" and "freedom" in lines 16 and
-               17.</desc>
+<!--            <desc> MM underlines lines 01-02 and marks a-->
+<!--               double bar to the left of the text with red-->
+<!--               pencil. She places a vertical bar to the left-->
+<!--               of the text on lines 05-06. She places a-->
+<!--               curly bracket to the left of the words-->
+<!--               "democracy" and "freedom" in lines 16 and-->
+<!--               17.</desc>-->
             <lg type="sideways">
                <l n="v01"><!-- desc: lines 09-02, written as two rows of script-->                              <hi rend="pencil">Humility</hi>
                     </l>
@@ -1013,12 +1020,12 @@
          </div>
          <div type="image" xml:id="nb07_02_03_0023_text">
             <pb facs="nb07_02_03_0023_recto.jpg" n="0023-recto"/>
-            <desc> The underlining of line 8 is in pencil.
-               MM draws a vertical bar in pencil to the left
-               of the text on lines 30-32. The five vertical
-               bars to the left of line 30 are in pencil.
-               The underlining of lines 30-31 is in
-               pencil.</desc>
+<!--            <desc> The underlining of line 8 is in pencil.-->
+<!--               MM draws a vertical bar in pencil to the left-->
+<!--               of the text on lines 30-32. The five vertical-->
+<!--               bars to the left of line 30 are in pencil.-->
+<!--               The underlining of lines 30-31 is in-->
+<!--               pencil.</desc>-->
             <lg type="sideways">
                <l n="v01"><!-- desc: lines 33-29, left margin-->
                         <hi rend="pencil">Compression</hi>
@@ -5312,13 +5319,13 @@
          </div>
          <div type="image" xml:id="nb07_02_03_0113_text">
             <pb facs="nb07_02_03_0113_recto.jpg" n="0113-recto"/>
-            <desc>[Page-level Description] &amp;lt;!The
-               underlining of lines 01, 03, 18, 19, and 22
-               is doubled with a wavy line. Opening
-               parentheses are placed to the left of the
-               text and after the digits on lines 03-04 and
-               05-06. The underlining of lines 24 and 29 is
-               a wavy line.!&amp;gt;</desc>
+<!--            <desc>[Page-level Description] &amp;lt;!The-->
+<!--               underlining of lines 01, 03, 18, 19, and 22-->
+<!--               is doubled with a wavy line. Opening-->
+<!--               parentheses are placed to the left of the-->
+<!--               text and after the digits on lines 03-04 and-->
+<!--               05-06. The underlining of lines 24 and 29 is-->
+<!--               a wavy line.!&amp;gt;</desc>-->
             <lg>
                <l n="01">   257   <quote rend="begin"/>
                         <note>Eliot, T. S. <hi rend="italics">Selected Essays</hi> (see earlier note). </note>there is a difference between philosophic <hi rend="underline">belief</hi> &amp; poetic <hi rend="underline">assent</hi>.</l>
@@ -5362,11 +5369,11 @@
          </div>
          <div type="image" xml:id="nb07_02_03_0114_text">
             <pb facs="nb07_02_03_0114_verso.jpg" n="0114-verso"/>
-            <desc>[Page-level Description] &amp;lt;!MM draws
-               two vertical bars in pencil to the left of
-               lines 10-13. The arrow on line 10 aligns with
-               line 13 of the following
-               page.!&amp;gt;</desc>
+<!--            <desc>[Page-level Description] &amp;lt;!MM draws-->
+<!--               two vertical bars in pencil to the left of-->
+<!--               lines 10-13. The arrow on line 10 aligns with-->
+<!--               line 13 of the following-->
+<!--               page.!&amp;gt;</desc>-->
             <lg>
                <l n="01">        <quote rend="begin"/>
                         <note>Eliot, T. S. <hi rend="italics">Selected Essays</hi> (see earlier note). </note>between beauty of the most diverse sorts; it is the utmost power of</l>
@@ -5408,16 +5415,16 @@
          </div>
          <div type="image" xml:id="nb07_02_03_0115_text">
             <pb facs="nb07_02_03_0115_recto.jpg" n="0115-recto"/>
-            <desc>[Page-level Description] &amp;lt;!MM
-               places a left square bracket to the left of
-               the text on lines 06-07. She draws two sets
-               of short diagonal strokes through the line
-               drawn on line 09. A large curly bracket is
-               placed to the left of the text on lines
-               10-19. The arrow to the left of the curly
-               bracket aligns with line 14 of the previous
-               page. The underlining of line 22 is doubled
-               with a wavy line.!&amp;gt;</desc>
+<!--            <desc>[Page-level Description] &amp;lt;!MM-->
+<!--               places a left square bracket to the left of-->
+<!--               the text on lines 06-07. She draws two sets-->
+<!--               of short diagonal strokes through the line-->
+<!--               drawn on line 09. A large curly bracket is-->
+<!--               placed to the left of the text on lines-->
+<!--               10-19. The arrow to the left of the curly-->
+<!--               bracket aligns with line 14 of the previous-->
+<!--               page. The underlining of line 22 is doubled-->
+<!--               with a wavy line.!&amp;gt;</desc>-->
             <lg>
                <l n="01">     <quote rend="begin"/>
                         <note>Eliot, T. S. <hi rend="italics">Selected Essays</hi> (see earlier note). </note>with difference; of the general, with the concrete; the novelty &amp; freshness</l>
@@ -5465,9 +5472,9 @@
          </div>
          <div type="image" xml:id="nb07_02_03_0116_text">
             <pb facs="nb07_02_03_0116_verso.jpg" n="0116-verso"/>
-            <desc>[Page-level Description] &amp;lt;!MM draws
-               two vertical bars to the left of the text on
-               lines 11-12 and 21-22.!&amp;gt;</desc>
+<!--            <desc>[Page-level Description] &amp;lt;!MM draws-->
+<!--               two vertical bars to the left of the text on-->
+<!--               lines 11-12 and 21-22.!&amp;gt;</desc>-->
             <lg>
                <l n="01">         <quote rend="begin"/>
                         <note>Eliot, T. S. <hi rend="italics">Selected Essays</hi> (see earlier note). </note> exists without great technical accomplishment.</l>
@@ -5514,17 +5521,17 @@
          </div>
          <div type="image" xml:id="nb07_02_03_0117_text">
             <pb facs="nb07_02_03_0117_recto.jpg" n="0117-recto"/>
-            <desc>[Page-level Description] &amp;lt;!The
-               underlining of line 01 is wavy. MM draws two
-               vertical bars in pencil to the left of the
-               text on lines 06-09. "Musical" and "meaning"
-               are underlined in pencil on line 08. The
-               underlining of "pure" on line 08 is doubled
-               with a wavy line, as is the underlining of
-               lines 22 and 29.! She draws a downward arrow
-               diagonally to the left from the "B" of
-               "Brightman on line 22 to the beginning of
-               line 24.!&amp;gt; </desc>
+<!--            <desc>[Page-level Description] &amp;lt;!The-->
+<!--               underlining of line 01 is wavy. MM draws two-->
+<!--               vertical bars in pencil to the left of the-->
+<!--               text on lines 06-09. "Musical" and "meaning"-->
+<!--               are underlined in pencil on line 08. The-->
+<!--               underlining of "pure" on line 08 is doubled-->
+<!--               with a wavy line, as is the underlining of-->
+<!--               lines 22 and 29.! She draws a downward arrow-->
+<!--               diagonally to the left from the "B" of-->
+<!--               "Brightman on line 22 to the beginning of-->
+<!--               line 24.!&amp;gt; </desc>-->
             <lg>
                <l n="01">Swinburne 323 <quote rend="begin"/>
                         <note>Eliot, T. S. <hi rend="italics">Selected Essays</hi> (see earlier note).</note>Swinburne: the <hi rend="underline">Atlanta</hi>, The Leper, Laus Veneris, &amp; The Triumph</l>
@@ -5574,11 +5581,11 @@
          </div>
          <div type="image" xml:id="nb07_02_03_0118_text">
             <pb facs="nb07_02_03_0118_verso.jpg" n="0118-verso"/>
-            <desc>[Page-level Description] &amp;lt;!The
-               underlining of lines 10 and 21 is doubled
-               with a wavy line, as is the underlining of
-               the first use of "via media" in line
-               12.!&amp;gt;</desc>
+<!--            <desc>[Page-level Description] &amp;lt;!The-->
+<!--               underlining of lines 10 and 21 is doubled-->
+<!--               with a wavy line, as is the underlining of-->
+<!--               the first use of "via media" in line-->
+<!--               12.!&amp;gt;</desc>-->
             <lg>
                <l n="01">    341  <quote rend="begin"/>
                         <note>Eliot, T. S. <hi rend="italics">Selected Essays</hi> (see earlier note). </note>he is finally ‘alone with the Alone.’</l>

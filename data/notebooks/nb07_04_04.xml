@@ -1,8 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="tei_mmda.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="tei_mmda.isosch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Notebook 07.04.04</title>
+                <title>Notebook 07.04.04 | Poetry 1922 - 1930</title>
                 <author>Marianne Moore</author>
                 <editor>
                     <persName>Cristanne Miller</persName>
@@ -11,6 +12,10 @@
                 <respStmt>
                     <persName>Nikolaus Wasmoen</persName>
                     <resp>Digital Editor</resp>
+                </respStmt>
+                <respStmt>
+                    <persName>Juniper Johnson</persName>
+                    <resp>Associate Digital Editor</resp>
                 </respStmt>
                 <respStmt>
                     <persName>Robin Schulize and </persName>
@@ -69,6 +74,8 @@
                     <p><ref target="../essays/nb07_04_04_intro.xml">Notebook Editor's Introduction</ref></p>
                     <p>Hardcover fliptop notebook, with leaf-like mottled design on front and back. Tiny page numbers written in pencil by RML staff on upper right corner of each recto page, following the inside front cover. Old RML notebook number: 1251-7.</p>
                     <p>Relevant to publications: “Marriage,” “An Octopus,” “Silence,” “Sea Unicorns and Land Unicorns,” “Peter,” “People’s Surroundings,” “The Student,” “The Steeplejack,” “The Hero,” “The Jerboa,” “The Plumet Basilisk”. </p>
+                    <p><hi rend="bold">Notebook Contents:</hi> MM takes notes from various sources and writes in different genres, sometimes within a single notebook. When a content type does not correspond with the genre of the notebook, it is coded in the margin as:</p>
+                    <p><figure rend="center"><graphic width="15%" url="resources/images/moore/genreTagging.jpg"/></figure></p>
                 </msDesc>
             </sourceDesc>
         </fileDesc>
