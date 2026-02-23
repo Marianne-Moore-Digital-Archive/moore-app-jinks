@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
 	schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
@@ -32,10 +33,10 @@
         <body>
             <div>
                 <p>This is an index of all Moore’s working notebooks, as compiled by the Rosenbach Museum and Library in 2015. A few notebooks were kept by Mary Warner Moore, her mother, although these also typically contain writing by Moore or her mother quotes her. As we transcribe and publish each notebook, it will appear in both “Available Notebook Editions” and the “Index.” Each list can be sorted by notebook number, date, and type. As we publish each notebook, we change the number to Arabic numerals (e.g., 07.03.11) to distinguish it from the Rosenbach’s manuscripts (VII:03:11).</p>
-                <p>Click on a column head to sort the table of contents according to that feature or enter a search term into the search box to filter the displayed entries. For date searches, enter "19" for the century "1900-1999", "191" for the decade "1910-1919", or "1915" for the specific year.</p>
-                <p>For more information about Moore’s notebooks, see <ref target="aboutNotebooks.xml">"About the Notebooks."</ref>
-                </p>
-                <head> Index of Notebooks</head>
+                <p>Click on a column head to sort the table of contents according to that feature.</p>
+                <p>For more information about Moore’s notebooks, see <ref target="aboutNotebooks.xml">"About the Notebooks."</ref></p>
+                <p>To download the full index of Moore's notebooks as a CSV file, visit <ref target="https://buffalo.box.com/s/i40pmx2xktkawuqoed2hvakv5j20ijzo">MMDA Box.</ref></p>
+                <head>Index of Notebooks</head>
                 <br/>
                 <table rows="123" cols="6" xml:id="notebooks-index">
                     <row role="label">
@@ -1024,6 +1025,14 @@
                         <cell role="data">1956</cell>
                         <cell role="data">Reading notebook : AMs</cell>
                         <cell role="data">1 v. (67 p. in 143 leaves) + 63 enclosures ; 25 cm.</cell>
+                    </row>
+                    <row role="data">
+                        <cell/>
+                        <cell role="data">Moore 07.12.08</cell>
+                        <cell role="data">1913</cell>
+                        <cell role="data">1916</cell>
+                        <cell role="data">Reading notebook : photocopy</cell>
+                        <cell role="data">1 folder (54 p. in 54 leaves) ; 28 cm.</cell>
                     </row>
                 </table>
             </div>

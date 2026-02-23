@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
 	schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
@@ -47,15 +48,14 @@
                     interested in specific annotations or enclosures can refer to the call number
                     column to locate the original items in the Rosenbach’s holdings.</p>
                 <p>This project has been developed by Emma Felin, Cristanne Miller, Chelsie
-                    Malyszek, Chiaki Bems, Juniper Johnson, and Nikolaus Wasmoen, with archival
+                    Malyszek, Chiaki Bems, Holly Ponce, Juniper Johnson, and Nikolaus Wasmoen, with archival
                     support from the Rosenbach Museum and Library. Researchers with additional
                     details regarding enclosures in specific volumes are encouraged to contact
                     Cristanne Miller at ccmiller@buffalo.edu or submit information through the
                     MMDA’s contact form. The index will be updated periodically.</p>
                 <p>Click on a column head to sort the table of contents according to that feature or
-                    enter a search term into the search box to filter the displayed entries. For
-                    date searches, enter "19" for the century "1900-1999", "191" for the decade
-                    "1910-1919", or "1915" for the specific year.</p>
+                    enter a search term into the search box to filter the displayed entries. </p>
+                <p>To download the full MM Library Index as a CSV file, visit <ref target="https://buffalo.box.com/s/s0n12ontb8z1lh4cdod2hki7r82mxglq">MMDA Box.</ref> </p>
                 <table rows="2810" cols="10" xml:id="mml-index">
                     <head/>
                     <row role="label">
