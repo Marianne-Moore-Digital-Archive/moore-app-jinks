@@ -68,7 +68,7 @@
                     <msIdentifier>
                         <settlement>Philadelphia, PA</settlement>
                         <institution>Rosenbach Museum and Library</institution>
-                        <repository>Marianne Moore Collection (https://rosenbach.org/collection/marianne-moore-collection/)</repository>
+                        <repository>Marianne Moore Collection (<ref target="https://www.rosenbach.org/collections/marianne-moore">https://www.rosenbach.org/collections/marianne-moore</ref>)</repository>
                         <idno>VII.04.04</idno>
                     </msIdentifier>
                     <p><ref target="../essays/nb07_04_04_intro.xml">Notebook Editor's Introduction</ref></p>
@@ -962,7 +962,7 @@
                     <l n="11">    Love <del>&amp;</del>, greed, pride ferocity; sagacity <del>lust</del></l>
                     <l n="12"><del>Sportsmanship</del>           haste,</l>
                     <l n="13">         cowardice &amp; power</l>
-                    <l n="14">   &amp; he re-assorted    The mind of man</l>
+                    <l n="14">   &amp; be re-assorted    The mind of man</l>
                     <l n="15">                         It's a problem</l>
                     <l n="16">   <del>what about the imagin</del> the predatory imagination of these rustics</l>
                     <l n="17">      <del>about</del> this eagle w tigers in its eyes &amp;</l>
@@ -1888,7 +1888,7 @@
             <div type="image" xml:id="nb07_04_04_0057_text">
                 <pb facs="nb07_04_04_0057_recto.jpg"/>
                   <lg>
-                    <l n="01">                       <note>MM drafts toward “Marriage”; this language appears in the poem. On paper stubs, see Introduction.</note><!--[draft="Marriage"]-->entirely graceful</l>
+                    <l n="01">                       <!--[draft="Marriage"]-->entirely graceful<note>MM drafts toward “Marriage”; this language appears in the poem. On paper stubs, see Introduction.</note> </l>
                     <l n="02">         <hi rend="underline">Marriage</hi> <!--[/draft]--></l>
                 </lg>
             </div>
@@ -2614,7 +2614,7 @@
                     <l n="26">in <del>potu</del>   to <del>conquer basalt peaks</del></l>
                     <l n="27">  in easy       the <del>main</del></l>
                     <l n="28"><del>to</del> posture on the <del>s<gap extent="3" resp="hcw"/> of</del> peaks</l>
-                    <l n="29">                <del>si<gap extent="2" resp="hcw"/>d</del> volcanically unadjusted</l>
+                    <l n="29">                <del>fil<gap extent="1" resp="hcw"/>d</del> volcanically unadjusted</l>
                     <l n="30">      vol<del>canic fickle vapored heads</del> peaks</l>
                     </lg>
                 <lg type="vertical">
@@ -2661,7 +2661,7 @@
             <div type="image" xml:id="nb07_04_04_0083_text">
                 <pb facs="nb07_04_04_0083_recto.jpg"/>
                   <lg>
-                    <l n="01">  <!-- [draft="An Octopus"]-->with the crack of a rifle—<note>MM drafts and takes notes toward “An Octopus”; some phrases appear in published poem.</note></l>
+                    <l n="01">  <!-- [draft="An Octopus"]-->with the crack of a rifle<note>MM drafts and takes notes toward “An Octopus”; some phrases appear in published poem.</note>— </l>
                     <l n="02">  a curtain of powdered ice</l>
                     <l n="03">  loosed like a waterfall—</l>
                     <l n="04">No Greek looks into the goats looking glass</l>
@@ -2854,7 +2854,7 @@
             <div type="image" xml:id="nb07_04_04_0088_text">
                 <pb facs="nb07_04_04_0088_verso.jpg"/>
                   <lg>
-                    <l n="01" rend="read"><note>MM takes notes and drafts toward “An Octopus.”</note><note><hi rend="italics">Rules and Regulations, Mount Rainier National Park</hi> (see earlier note).</note><quote corresp="nb07_04_04_0088_verso_l01_quote"/>11 doubling back &amp; forth upon itself</l>
+                    <l n="01" rend="read"><note><hi rend="italics">Rules and Regulations, Mount Rainier National Park</hi> (see earlier note).</note><quote corresp="nb07_04_04_0088_verso_l01_quote"/>11 doubling back &amp; forth upon itself<note>MM takes notes and drafts toward “An Octopus.”</note> </l>
                     <l n="02" rend="read">    the road winds thru the canyon like the groove</l>
                     <l n="03" rend="read">Ponies around a snail shell, up to its very lip</l>
                     <l n="04" rend="read">     clinging closely to the road they did not make that takes them</l>
@@ -4360,9 +4360,9 @@
                     <l n="23">        the gazelle &amp; the monkey— &amp; even asp</l>
                     <l n="24">        &amp; the oniger—  the wild ass</l>
                     <l n="25">        &amp; the ostrich— but not it</l>
-                    <l n="26"> the blue <del>sha</del> cedar, the pine cone of the pompey,</l>
-                    <l n="27">                        not <del>w</del> the    fir</l>
-                    <l n="28"> the hidden fragrance of the pine     onager</l>
+                    <l n="26"> the blue <del>sha</del> cedar,     the pine cone of the pompey,</l>
+                    <l n="27">                not <del>w</del> the       fir</l>
+                    <l n="28"> the hidden fragrance of the pine  onager</l>
                     <l n="29">            pleasantness</l>
                     <l n="30">the <hi rend="underline">moonlight garden</hi> ethiope— the apes easy lope  Cheetah</l>
                     <l n="31">       not</l>
@@ -4405,7 +4405,7 @@
                     <l n="31"> purple &amp; white and silent          to glean</l>
                     <l n="32">                   leaping slant   to the ladder lean</l>
                     <l n="33">  Title     <hi rend="underline">Reluctant</hi>           The Jerboa</l>
-                    <l n="34">                    one?</l>
+                    <l n="34">                   one?</l>
                     <l n="35">   <del>reluctant</del> to leave me?</l>
                     <l n="36">     Nothing like that—&amp; speedy when freed</l>
                     <l n="37">  Cf Cinnius<note>Publius Cincius Salvius cast the colossal bronze pine cone and left his name on the base: “P. Cincius P.I. Salvius fecit”—as MM quotes in her notes to the poem. It was originally part of a Roman fountain called the Fontana della Pigna (fountain of the pine cone).</note> the freedman who made the</l>

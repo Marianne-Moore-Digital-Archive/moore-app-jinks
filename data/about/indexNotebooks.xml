@@ -72,7 +72,7 @@
                         <cell role="data">1 v. (242 p. in 118 leaves) ; 14 cm. (in case).</cell>
                     </row>
                     <row role="data">
-                        <cell role="label"> <ref target="/mmda_nb07_01_04_viewerURL">Viewer</ref> | <ref target="/mmda_nb07_01_04_introURL">Introduction</ref>
+                        <cell role="label"> <ref target="../notebooks/nb07_01_04.xml">Viewer</ref> | <ref target="../essays/nb07_01_04_intro.xml">Introduction</ref>
                         </cell>
                         <cell role="data">Moore 07.01.04</cell>
                         <cell role="data">1923</cell>
@@ -89,7 +89,8 @@
                         <cell role="data">1 v. (460 p. in 228 leaves) + 1 enclosure ; 14 cm. (in case).</cell>
                     </row>
                     <row role="data">
-                        <cell/>
+                        <cell role="label"> <ref target="../notebooks/nb07_02_02.xml">Viewer</ref> | <ref target="../essays/nb07_02_02_intro.xml">Introduction</ref>
+                        </cell>
                         <cell role="data">Moore 07.02.02</cell>
                         <cell role="data">1930</cell>
                         <cell role="data">1943</cell>
@@ -97,10 +98,11 @@
                         <cell role="data">1 v. (460 p. in 230 leaves) + 1 enclosure ; 14 cm. (in case).</cell>
                     </row>
                     <row role="data">
-                        <cell/>
+                        <cell role="label"> <ref target="../notebooks/nb07_02_03.xml">Viewer</ref> | <ref target="../essays/nb07_02_03_intro.xml">Introduction</ref>
+                        </cell>
                         <cell role="data">Moore 07.02.03</cell>
-                        <cell role="data">1938</cell>
                         <cell role="data">1942</cell>
+                        <cell role="data">1943</cell>
                         <cell role="data">Reading notebook 1250/7 : AMs</cell>
                         <cell role="data">1 v. (223 p. in 109 leaves) ; 20 cm.</cell>
                     </row>
@@ -217,8 +219,7 @@
                         <cell role="data">1 v. (2 p.)The notes were written in a daily calendar for 1920,</cell>
                     </row>
                     <row role="data">
-                        <cell role="label">
-                            <ref target="/mmda_nb07_03_11_viewerURL">Viewer</ref> | <ref target="/mmda_nb07_03_11_introURL">Introduction</ref>
+                        <cell role="label"> <ref target="../notebooks/nb07_03_11.xml">Viewer</ref> | <ref target="../essays/nb07_03_11_intro.xml">Introduction</ref>
                         </cell>                        
                         <cell role="data">Moore 07.03.11</cell>
                         <cell role="data">1929</cell>
@@ -259,8 +260,7 @@
                         <cell role="data">1 v. (244 p. in 182 leaves) + 2 enclosures ; 14 cm.</cell>
                     </row>
                     <row role="data">
-                        <cell role="label">
-                            <ref target="/mmda_nb07_04_04_viewerURL">Viewer</ref> | <ref target="/mmda_nb07_04_04_introURL">Introduction</ref>
+                        <cell role="label"> <ref target="../notebooks/nb07_04_04.xml">Viewer</ref> | <ref target="../essays/nb07_04_04_intro.xml">Introduction</ref>
                         </cell>
                         <cell role="data">Moore 07.04.04</cell>
                         <cell role="data">1922</cell>
@@ -285,8 +285,7 @@
                         <cell role="data">1 v. (7 p. in 28 leaves) + 1 enclosure ; 20 cm.</cell>
                     </row>                    
                     <row role="data">
-                        <cell role="label">
-                            <ref target="/mmda_nb07_04_07_viewerURL">Viewer</ref> | <ref target="/mmda_nb07_04_07_introURL">Introduction</ref>
+                        <cell role="label"> <ref target="../notebooks/nb07_04_07.xml">Viewer</ref> | <ref target="../essays/nb07_04_07_intro.xml">Introduction</ref>
                         </cell>
                         <cell role="data">Moore 07.04.07</cell>
                         <cell role="data">1933 (ca.)</cell>
