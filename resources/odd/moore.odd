@@ -62,8 +62,7 @@
                     </model>
                     <model behaviour="break" useSourceRendition="true">
                         <param name="type" value="'page'"/>
-                        <param name="label"
-                            value="(concat(if(@n) then concat(@n,' ') else '',if(@facs) then                   concat('@',@facs) else ''))"/>
+                        <param name="label" value="(concat(if(@n) then concat(@n,' ') else '',if(@facs) then                   concat('@',@facs) else ''))"/>
                         <outputRendition xml:space="preserve">
             display: block; margin-left: 4pt; color: grey; float: right;
             </outputRendition>
@@ -77,9 +76,7 @@
                 </elementSpec>
                 <elementSpec ident="unclear" mode="change">
                     <model behaviour="inline" cssClass="unclear nowrap">
-                        <param name="content"
-                            value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"
-                        />
+                        <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
                     </model>
                 </elementSpec>
                 <elementSpec ident="gap" mode="change">
@@ -89,8 +86,7 @@
             </outputRendition>
                     </model>
                     <model predicate="@extent" behaviour="inline">
-                        <param name="content"
-                            value="for $x in 1 to xs:integer(number(@extent)) return '⍰'"/>
+                        <param name="content" value="for $x in 1 to xs:integer(number(@extent)) return '⍰'"/>
                     </model>
                     <model behaviour="inline">
                         <outputRendition xml:space="preserve" scope="before">
@@ -101,8 +97,7 @@
                 <elementSpec ident="hi" mode="change">
                     <model behaviour="pass-through">
                         <param name="classes" value="@rend"/>
-                        <param name="content"
-                            value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
+                        <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
                         <pb:template xmlns="" xml:space="preserve"><span class="[[classes]] nowrap">[[content]]</span></pb:template>
                     </model>
                 </elementSpec>
@@ -120,17 +115,13 @@
                         <desc>Create line break for empty lines</desc>
                         <param name="type" value="'line'"/>
                     </model>
-                    <model predicate="@rend" behaviour="block" cssClass="line"
-                        useSourceRendition="true">
-                        <param name="genres"
-                            value="ext-html:display-genres(@rend, $parameters?root/ancestor::text)"/>
-                        <param name="content"
-                            value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
+                    <model predicate="@rend" behaviour="block" cssClass="line" useSourceRendition="true">
+                        <param name="genres" value="ext-html:display-genres(@rend, $parameters?root/ancestor::text)"/>
+                        <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
                         <pb:template xmlns="" xml:space="preserve"><span class="genre">[[genres]]</span><span class="nowrap">[[content]]</span></pb:template>
                     </model>
                     <model behaviour="block" cssClass="line">
-                        <param name="content"
-                            value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
+                        <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
                         <pb:template xmlns="" xml:space="preserve"><span class="genre"/><span class="nowrap">[[content]]</span></pb:template>
                     </model>
                 </elementSpec>
@@ -140,12 +131,9 @@
                     <model behaviour="inline"/>
                 </elementSpec>
                 <elementSpec ident="quote" mode="change">
-                    <model predicate="@type = ('start', 'end')" behaviour="omit"
-                        useSourceRendition="true"/>
+                    <model predicate="@type = ('start', 'end')" behaviour="omit" useSourceRendition="true"/>
                     <model behaviour="inline" cssClass="nowrap">
-                        <param name="content"
-                            value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"
-                        />
+                        <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
                     </model>
                 </elementSpec>
                 <elementSpec ident="lg" mode="change">
@@ -200,8 +188,7 @@
                 font-style: italic;
                 </outputRendition>
                         </model>
-                        <model predicate="following-sibling::* and     (  ancestor::biblFull)"
-                            behaviour="text">
+                        <model predicate="following-sibling::* and     (  ancestor::biblFull)" behaviour="text">
                             <param name="content" value="', '"/>
                         </model>
                     </modelSequence>
@@ -211,8 +198,7 @@
                 font-style: italic;
                 </outputRendition>
                         </model>
-                        <model predicate="following-sibling::* and     (    ancestor::biblFull)"
-                            behaviour="text">
+                        <model predicate="following-sibling::* and     (    ancestor::biblFull)" behaviour="text">
                             <param name="content" value="'. '"/>
                         </model>
                     </modelSequence>
@@ -246,8 +232,7 @@
                 </elementSpec>
                 <elementSpec ident="del" mode="change">
                     <model behaviour="inline" cssClass="nowrap">
-                        <param name="content"
-                            value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
+                        <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
                         <outputRendition xml:space="preserve">
             text-decoration: line-through;
             </outputRendition>
@@ -255,8 +240,7 @@
                 </elementSpec>
                 <elementSpec ident="foreign" mode="change">
                     <model behaviour="inline" cssClass="nowrap">
-                        <param name="content"
-                            value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
+                        <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
                         <outputRendition xml:space="preserve">
             font-style:italic;
             </outputRendition>
@@ -264,14 +248,11 @@
                 </elementSpec>
                 <elementSpec ident="teiHeader" mode="change">
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="pass-through">
-                        <param name="content"
-                            value="(//fileDesc/titleStmt/editor[1], //origDate, //msDesc)"/>
+                        <param name="content" value="(//fileDesc/titleStmt/editor[1], //origDate, //msDesc)"/>
                     </model>
                     <model output="latex" behaviour="metadata"/>
                     <model output="fo" behaviour="omit"/>
-                    <model output="web"
-                        predicate="$parameters?display='browse' or $parameters?mode='breadcrumb'"
-                        behaviour="block"/>
+                    <model output="web" predicate="$parameters?display='browse' or $parameters?mode='breadcrumb'" behaviour="block"/>
                     <model output="web" behaviour="metadata"/>
                 </elementSpec>
                 <elementSpec ident="editor" mode="add">
@@ -281,9 +262,7 @@
                     </model>
                 </elementSpec>
                 <elementSpec ident="date" mode="change">
-                    <model
-                        predicate="($parameters?mode eq 'metadata-doc') and (ancestor::sourceDesc)"
-                        behaviour="paragraph">
+                    <model predicate="($parameters?mode eq 'metadata-doc') and (ancestor::sourceDesc)" behaviour="paragraph">
                         <param name="content" value="."/>
                         <pb:template xmlns="" xml:space="preserve"><span><strong>Date(s)</strong>: [[content]]</span></pb:template>
                     </model>
@@ -297,9 +276,7 @@
                     <model behaviour="inline"/>
                 </elementSpec>
                 <elementSpec ident="date" mode="change">
-                    <model
-                        predicate="($parameters?mode eq 'metadata-doc') and (ancestor::publicationStmt)"
-                        behaviour="paragraph">
+                    <model predicate="($parameters?mode eq 'metadata-doc') and (ancestor::publicationStmt)" behaviour="paragraph">
                         <param name="content" value="."/>
                         <pb:template xmlns="" xml:space="preserve"><span><strong>Digital Edition First Published</strong>: [[content]]</span></pb:template>
                     </model>
@@ -314,8 +291,7 @@
                 </elementSpec>
                 <elementSpec ident="msDesc" mode="add">
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="listItem">
-                        <param name="content"
-                            value="(msIdentifier/repository, msIdentifier/idno, p[1], tail(p), ancestor::teiHeader//publicationStmt//date, ancestor::teiHeader//respStmt)"/>
+                        <param name="content" value="(msIdentifier/repository, msIdentifier/idno, p[1], tail(p), ancestor::teiHeader//publicationStmt//date, ancestor::teiHeader//respStmt)"/>
                         <pb:template xmlns="" xml:space="preserve"><details><summary>Show more</summary> [[content]] </details></pb:template>
                     </model>
                 </elementSpec>
@@ -344,14 +320,14 @@
                     </model>
                 </elementSpec>
                 <elementSpec ident="p" mode="change">
-                    <model predicate="parent::msDesc and not(preceding-sibling::p)"
-                        behaviour="paragraph">
+                    <model predicate="parent::msDesc and not(preceding-sibling::p)" behaviour="paragraph">
                         <param name="content" value="."/>
                         <pb:template xmlns="" xml:space="preserve"><span><strong>Notebook Description</strong>: [[content]]</span> </pb:template>
                     </model>
                     <model output="print" predicate="ancestor::note" behaviour="inline"/>
                     <model behaviour="paragraph" useSourceRendition="true"/>
                 </elementSpec>
+                
             </schemaSpec>
         </body>
     </text>

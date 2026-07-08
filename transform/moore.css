@@ -31,13 +31,11 @@ people, places, organizations etc */
     font-style: italic;
 }
 
-/* disabling add display support 
 .tei-add {
     color: green;
     font-size: 0.8em;
     vertical-align: super;
 }
-*/
 
 /* Quotes: inline and block level */
     .tei-quote.inline-quote::before {
@@ -168,6 +166,10 @@ people, places, organizations etc */
     text-align: center;
 }
 
+.tei-unclear::after {
+    content: ' [?] ';
+}
+
 .center {
     text-align: center;
 }
@@ -252,23 +254,18 @@ a.tei-note2 {
 }
 
 .conv.active {
-    background-color: aqua;
+    background-color: turquoise;
 }
 
 .verse.active {
-    background-color: lightpink;
+    background-color: green;
 } 
 
 .prose.active {
-    background-color: chartreuse;
+    background-color: pink;
 }
-
 .read.active {
     background-color: orange;
-}
-
-.draft.active {
-    background-color: navy;
 }
 
 .nowrap {

@@ -61,6 +61,10 @@ declare %private function model:template-TEI3($config as map(*), $node as node()
 </ul>
 </div></t>/*
 };
+(: generated template function for element spec: hi :)
+declare %private function model:template-hi1($config as map(*), $node as node()*, $params as map(*)) {
+    <t xmlns=""><span class="{$config?apply-children($config, $node, $params?classes)} nowrap">{$config?apply-children($config, $node, $params?content)}</span></t>/*
+};
 (: generated template function for element spec: correspContext :)
 declare %private function model:template-correspContext1($config as map(*), $node as node()*, $params as map(*)) {
     <t xmlns=""><ul class="correspContext light" role="group">
@@ -453,7 +457,16 @@ declare function model:apply($config as map(*), $input as node()*) {
                                 else
                                     $config?apply($config, ./node())
                     case element(hi) return
-                        html:inline($config, ., css:get-rendition(., ("tei-hi", "tei-hi1", css:map-rend-to-class(.))), .)                        => model:map($node, $trackIds)
+                        let $params := 
+                            map {
+                                "classes": @rend,
+                                "content": for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x
+                            }
+
+                                                let $content := 
+                            model:template-hi1($config, ., $params)
+                        return
+                                                html:pass-through(map:merge(($config, map:entry("template", true()))), ., ("tei-hi", "tei-hi1", css:map-rend-to-class(.)), $content)                        => model:map($node, $trackIds)
                     case element(note) return
                         if (parent::person or parent::place) then
                             html:inline($config, ., ("tei-note", "tei-note1", css:map-rend-to-class(.)), .)                            => model:map($node, $trackIds)

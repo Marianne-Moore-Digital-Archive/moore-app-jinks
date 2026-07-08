@@ -1,0 +1,18 @@
+<collection xmlns="http://exist.sourceforge.net/NS/exist" name="/db/apps/moore/templates/layouts" version="1" owner="tei" group="tei" mode="775" created="2026-03-04T16:38:43.127Z">
+    <acl entries="0" version="1"/>
+    <resource type="XMLResource" name="content.html" skip="no" owner="tei" group="tei" mode="664" created="2026-03-04T16:38:43.154Z" modified="2026-03-04T16:38:43.154Z" filename="content.html" mimetype="text/html">
+        <acl entries="0" version="1"/>
+    </resource>
+    <resource type="XMLResource" name="base.html" skip="no" owner="tei" group="tei" mode="664" created="2026-03-04T16:38:43.144Z" modified="2026-03-04T16:38:43.144Z" filename="base.html" mimetype="text/html">
+        <acl entries="0" version="1"/>
+    </resource>
+    <resource type="XMLResource" name="markdown.html" skip="no" owner="tei" group="tei" mode="664" created="2026-03-04T16:38:43.141Z" modified="2026-03-04T16:38:43.141Z" filename="markdown.html" mimetype="text/html">
+        <acl entries="0" version="1"/>
+    </resource>
+    <resource type="XMLResource" name="content-about.html" skip="no" owner="tei" group="tei" mode="664" created="2026-03-04T16:38:43.137Z" modified="2026-03-04T16:38:43.137Z" filename="content-about.html" mimetype="text/html">
+        <acl entries="0" version="1"/>
+    </resource>
+    <resource type="XMLResource" name="content-notebooks.html" skip="no" owner="tei" group="tei" mode="664" created="2026-03-04T16:38:43.133Z" modified="2026-03-04T16:38:43.133Z" filename="content-notebooks.html" mimetype="text/html">
+        <acl entries="0" version="1"/>
+    </resource>
+</collection>

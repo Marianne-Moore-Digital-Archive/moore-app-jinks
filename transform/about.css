@@ -31,14 +31,12 @@ people, places, organizations etc */
     font-style: italic;
 }
 
-/* Disabled 
-
 .tei-add {
     color: green;
     font-size: 0.8em;
     vertical-align: super;
 }
-*/
+
 /* Quotes: inline and block level */
     .tei-quote.inline-quote::before {
         content: '‘';
@@ -112,36 +110,9 @@ people, places, organizations etc */
     font-weight: bold;
 }
 
-/* Disabling default .tei-hi support and adding hi@rend values support
-
 .tei-hi {
     font-style: italic;
 }
-
-*/
-.underline {
-    text-decoration: underline;
-}
-
-.i, .italics, .italic {
-    font-style: italic;
-}
-
-.bold {
-    font-weight: bold;
-}
-
-.superscript {
-     vertical-align: super;
-     font-size: .83em;
-}
-
-.subscript {
-     vertical-align: sub;
-     font-size: .83em;
-}
-
-/* End of hi@rend support values */
 
 .tei-l {
     margin-left: 1em;
