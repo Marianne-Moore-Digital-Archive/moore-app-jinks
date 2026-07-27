@@ -8,6 +8,7 @@
   "defaults" : {
     "language" : "en",
     "upload" : "notebooks",
+    "data": "/db/exist/apps/moore-data/data/",
     "data-default" : "notebooks",
     "view" : "page",
     "odd" : "moore.odd",

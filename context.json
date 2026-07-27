@@ -6,6 +6,7 @@
     "description" : "Fix ODDs",
     "name" : "fix-odds"
   } ],
+  
   "profiles" : [ "base10", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10", "iiif" ],
   "_lastModified" : "2025-10-13T12:06:02.63+02:00",
   "label" : "Marianne Moore Notebooks",
@@ -318,7 +319,7 @@
       "field" : "date"
     } ],
     "language" : "en",
-    "data" : "data",
+    "data": "/db/exist/apps/moore-data/data/",
     "landing" : "index.html",
     "address-by-id" : false,
     "odd-root" : "resources/odd",
