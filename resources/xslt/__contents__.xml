@@ -1,6 +1,0 @@
-<collection xmlns="http://exist.sourceforge.net/NS/exist" name="/db/apps/moore/resources/xslt" version="1" owner="tei" group="tei" mode="775" created="2026-03-04T16:38:43.275Z">
-    <acl entries="0" version="1"/>
-    <resource type="XMLResource" name="spaces.xsl" skip="no" owner="tei" group="tei" mode="664" created="2026-03-04T16:38:43.278Z" modified="2026-03-04T16:38:43.278Z" filename="spaces.xsl" mimetype="application/xslt+xml">
-        <acl entries="0" version="1"/>
-    </resource>
-</collection>

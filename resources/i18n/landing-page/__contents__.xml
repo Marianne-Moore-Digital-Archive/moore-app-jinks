@@ -1,9 +1,0 @@
-<collection xmlns="http://exist.sourceforge.net/NS/exist" name="/db/apps/moore/resources/i18n/landing-page" version="1" owner="tei" group="tei" mode="775" created="2026-03-04T16:38:44.087Z">
-    <acl entries="0" version="1"/>
-    <resource type="BinaryResource" name="pl.json" skip="no" owner="tei" group="tei" mode="664" created="2026-03-04T16:38:44.089Z" modified="2026-03-04T16:38:44.089Z" filename="pl.json" mimetype="application/json">
-        <acl entries="0" version="1"/>
-    </resource>
-    <resource type="BinaryResource" name="en.json" skip="no" owner="tei" group="tei" mode="664" created="2026-03-04T16:38:44.088Z" modified="2026-03-04T16:38:44.088Z" filename="en.json" mimetype="application/json">
-        <acl entries="0" version="1"/>
-    </resource>
-</collection>
