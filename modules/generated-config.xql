@@ -17,13 +17,13 @@ declare variable $config:sort-default := "title";
 
 
     
-    declare variable $config:data-root := $config:app-root || "/data";
+    declare variable $config:data-root :=  "/db/apps/moore-data/data/";
     
 
 
 
     
-    declare variable $config:data-default := $config:data-root || "/notebooks";
+    declare variable $config:data-default := $config:data-root || "notebooks";
     
 
 
