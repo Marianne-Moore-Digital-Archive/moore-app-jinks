@@ -10,3 +10,8 @@
     
 }
 
+#navigation::part(content) {
+    display: inline;
+}
+
+

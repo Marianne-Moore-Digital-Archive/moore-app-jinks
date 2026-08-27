@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <nav class="toolbar">
     <ul>
         [% block breadcrumb %][% endblock %]
@@ -15,25 +14,14 @@
         [% if $features?toolbar?viewXML %]
         <li>
             <button class="light" role="group">
-                <pb-edit-xml src="document1" title="view-tei" path="[[ $context?doc?path ]]">View TEI XML</pb-edit-xml>
+                <a href="../api/document/[[ $context?doc?path ]]" target="_blank">View TEI XML</a>
             </button>
         </li>
         [% endif %]
         [% if $features?toolbar?navigation %]
-        <li>
-            <span role="group" class="light">
-                <pb-navigation emit="transcription" keyboard="left" subscribe="transcription" direction="backward" unit="page" rendition="visible">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
-                        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M328 112L184 256l144 144"/>
-                    </svg>
-                </pb-navigation>
-                <pb-navigation emit="transcription" keyboard="right" subscribe="transcription" direction="forward" unit="page" rendition="visible">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
-                        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M184 112l144 144-144 144"/>
-                    </svg>
-                </pb-navigation>
-            </span>
-        </li>
+        <pb-view src="document1" subscribe="transcription" id="navigation">
+            <pb-param name="mode" value="navigation"/>
+        </pb-view>
         [% endif %]
 
 		[% if $features?toolbar?zoom and exists($context?doc) %]

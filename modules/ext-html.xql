@@ -46,3 +46,47 @@ declare function pmf:create-table($table as element()) {
             }
         </pb-table-grid>
     };
+
+declare function pmf:nav-page($page as element(), $direction as xs:string) {
+    let $document := root($page)
+    let $pb := $document/id($page/@xml:id)
+    return
+    switch($direction)
+        case 'next' return $pb/following::tei:pb[1]/@xml:id
+        case 'prev' return $pb/preceding::tei:pb[1]/@xml:id
+        default return ()
+    };
+    
+declare function pmf:navigation($doc as node(), $page as element()) {
+    let $pb := $doc//tei:pb[@xml:id eq $page/@xml:id]
+    let $next := $pb/following::tei:pb[1]/@xml:id 
+    let $prev := $pb/preceding::tei:pb[1]/@xml:id
+    return 
+    <span role="group" class="light">
+    {
+        if ($prev) then
+            <a href="?page={$prev}">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+                        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M328 112L184 256l144 144"/>
+                    </svg>
+            </a>
+        else 
+            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+                        <path fill="none" stroke="lightgrey" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M328 112L184 256l144 144"/>
+            </svg>
+    }
+    
+    {
+         if ($next) then
+            <a href="?page={$next}">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+                        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M184 112l144 144-144 144"/>
+                    </svg>
+            </a>
+        else 
+            <svg xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+                <path fill="none" stroke="lightgrey" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M184 112l144 144-144 144"/>
+            </svg>
+            }
+ </span>
+    };

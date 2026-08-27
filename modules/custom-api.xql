@@ -97,9 +97,13 @@ declare function api:list-of-pages($node, $model as map(*), $target as xs:string
             let $pbs := $node/descendant::tei:pb
             for $pb in $pbs
             let $nodeId :=  util:node-id($pb)
+            let $xmlid := $pb/@xml:id/string()
             let $html := $pm-config:web-transform($pb, map { "mode": "toc", "root": $pb }, $model?config?odd)
             return 
-                <li><pb-link node-id="{$nodeId}" emit="{$target}" subscribe="{$target}">{$html}</pb-link></li>
+                if ($xmlid) then 
+                    <li><a href="?page={$xmlid}">{$html}</a></li>
+                else 
+                    <li><pb-link node-id="{$nodeId}" emit="{$target}" subscribe="{$target}">{$html}</pb-link></li>
         }
         </ul>
 };
