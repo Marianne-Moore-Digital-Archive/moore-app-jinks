@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Introduction to Reading Notebook
+                    07.02.03</title>
+            </titleStmt>
+            <publicationStmt>
+                <p>For testing purposes only.</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Compiled from MMDA webpage TEI Conversion
+                    Files</p>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <classDecl>
+                <taxonomy source="mmda">
+                    <category source="mmda">
+                        <catDesc n="1">essays</catDesc>
+                    </category>
+                </taxonomy>
+            </classDecl>
+        </encodingDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <head rend="center">Introduction to Reading Notebook 07.02.03, 1942-1943</head>
+                <p rend="center">Luke Carson</p>
+                <p rend="center"><ref target="../notebooks/nb07_02_03.xml">
+                        <figure>
+                            <graphic width="20%" url="resources/images/moore/nb07_02_03_0005_recto.jpg"/>
+                        </figure></ref>
+                </p>
+                <p rend="center"><ref target="../notebooks/nb07_02_03.xml?view=page&amp;odd=moore&amp;root=3.4.2.10.4"><hi rend="bold underline">Go to Notebook Viewer</hi></ref></p>
+                <p><ref target="../notebooks/nb07_02_03.xml?view=page&amp;odd=moore&amp;root=3.4.2.10.4">Notebook 07.02.03, p. 5r</ref>). </p>
+                <p>We rarely come across Moore’s own prose
+                    in this notebook, and there is only one
+                    fragment of what might be a poem; it is
+                    indeed a “reading notebook” in that it
+                    consists almost entirely of direct and
+                    consistently accurate copying of
+                    selected passages from books she is
+                    reading in 1942 and 1943. She often made
+                    minor corrections to punctuation, to
+                    articles, to capitalizations, and to
+                    other small errors as she reviewed her
+                    notes for various lectures and reviews
+                    in the year during which she made these
+                    entries. The reading is for the most
+                    part scholarly, even academic in its
+                    recognition of the current state of the
+                    discipline of literary studies. Where
+                    Moore’s reading notebooks often
+                    alternate between books and magazine or
+                    newspaper articles, there is little that
+                    is miscellaneous here; there is an
+                    internal coherence in its focus on
+                    literary criticism with a contemporary
+                    emphasis—if we leave out for the moment
+                    the extensive notes on the Loeb edition
+                    of Aristotle, Longinus, and Demetrius,
+                    along with two or three others of the 25
+                    or so books Moore is reading in this
+                    notebook. To take one example of the
+                    contemporary, F. O. Matthiessen’s 1942
+                    book <title>American
+                    Renaissance</title>, one of the most
+                    monumental works of literary criticism
+                    of the twentieth century, takes up 42
+                    pages—almost a fifth of this 224-page
+                    notebook. Only her notes on Henry
+                    James’s prefaces come close at 32 pages;
+                    and her citations from two books of T.
+                    S. Eliot’s criticism come in at 30
+                    pages. The quantity of notes reflects,
+                    of course, the number of pages in each
+                    book: Matthiessen’s is just over 650
+                    pages, James’s is 348 and Eliot’s
+                        <title>Selected Essays</title> is
+                    468. But the central region of Moore’s
+                    interest in the notebook is clear when
+                    we contrast the detail of her engagement
+                    with these books to the quantity of
+                    notes on books such as, for example,
+                    Roger Fry’s translations of Stéphane
+                    Mallarmé (3 pages), Gustave Reese’s
+                        <title>Music in the Middle
+                        Ages</title> (less than a page) and
+                        <title>Your Wings</title>, by Assen
+                    Jordanoff, an aviator and author who
+                    later became an aircraft engineer and
+                    designer at his own aeronautics firm
+                    (half a page). </p>
+                <p>Because most of this notebook represents
+                    a compressed period of study—one month
+                    in 1942, to be precise—this introduction
+                    will provide a brief account of its
+                    purpose and a chronology of its
+                    composition. One indication of Moore’s
+                    purpose in reading works of acknowledged
+                    importance to the academic community is
+                    her return to T. S. Eliot’s criticism.
+                    She had been reading Eliot’s critical
+                    work since her 1921 review of his first
+                    book of criticism, <title>The Sacred
+                        Wood</title>, the source of many of
+                    the essays collected in <title>Selected
+                        Essays</title>, which is one of the
+                    books from which she here takes
+                    extensive notes. She also takes
+                    extensive notes on his 1934 book
+                        <title>The Use of Poetry and the Use
+                        of Criticism</title>, which we can
+                    safely assume she had already read since
+                    she quotes from it in her 1936 review of
+                    Eliot’s <title>Collected Poems,
+                        1909–1935</title> (Willis 335). The
+                    thoroughness of her rereading in this
+                    notebook suggests a plan to revisit the
+                    pieces not only as part of Eliot’s
+                    critical oeuvre, but as a foundation of
+                    contemporary critical thought. Eliot was
+                    of course the intellectual center of an
+                    emerging criticism that John Crowe
+                    Ransom, whose 1934 review of Eliot’s
+                    criticism is cited in this notebook,
+                    dubbed “the New Criticism” in his 1941
+                    book of that name. </p>
+                <p>The period of study in the early forties,
+                    of which this notebook is a part, began
+                    after Moore was able to emerge from
+                    prolonged difficulties in her domestic
+                    life. Her mother’s extended illness as
+                    well as her own ailments caused her much
+                    suffering and obstructed her work
+                    throughout the late 1930s. As Linda
+                    Leavell writes, the last third of the
+                    1930s “were years of grief, worry and
+                    illness” for Moore (297). When Ezra
+                    Pound visited Moore in the spring of
+                    1939, he “asked her what she read for
+                    ‘mental food’ and was dismayed by her
+                    apparent lack of interest in the topic”
+                    (298). She later replied to the same
+                    query from Pound, in a letter of
+                    December 10 1939, “I read nothing.
+                        <title>British Agriculture</title>
+                    by Viscount Astor and B. Seebohm
+                    Rowntree is the only thing I have read
+                    thoroughly in a long time” (cited in
+                    Leavell 298). But by the end of 1942, as
+                    Leavell writes, Moore “had entered a
+                    two-year period during which she would
+                    write a half dozen new poems, an
+                    important lecture about her poetic
+                    principles, and one of her finest
+                    essays,” namely, “Feeling and Precision”
+                    (312). Her path to that moment begins
+                    with a talk she was invited to give on
+                    May 1 1940 at Sarah Lawrence College,
+                    and by December of 1941 Moore felt ready
+                    to give a talk at Harvard, a prospect
+                    that nonetheless, as Leavell says,
+                    caused her much trepidation and, as she
+                    wrote to Mary Craig Shoemaker on
+                    December 26, felt like “home work”
+                    (cited in Allen 455). But 1941 had been
+                    a productive year that included the
+                    publication of a major book of poems,
+                        <title>What Are Years</title>, and
+                    the major speaking engagements of 1940
+                    and 1941 had already required her to
+                    take up the “home work” necessary for
+                    the Harvard talk. By that time Moore
+                    already had the key organizing idea for
+                    the various concepts she was thinking
+                    about: as she wrote to Hildegard Watson,
+                    “I spoke on aids to persuasiveness . . .
+                    The points were humility, concentration,
+                    and gusto” (Hoy 104). It was at this
+                    talk that she met F. O. Matthiessen and
+                    I. A. Richards, passages from whose
+                    books she would copy into this notebook
+                    later in 1942 and early 1943. While
+                    Matthiessen’s magnum opus had not yet
+                    been published at the time of her talk,
+                    she certainly knew that Richards was a
+                    central figure in the new practices of
+                    literary criticism that by 1940 had
+                    begun to dominate the field and had made
+                    the poetry associated with T.S. Eliot
+                    recognizable as the most recent heir to
+                    the English poetic tradition. She had in
+                    fact been invited to “make some remarks”
+                    at the 1936 series of lectures at Bryn
+                    Mawr where he presented the talks that
+                    were published as <title>The Philosophy
+                        of Rhetoric</title>. It is likely in
+                    preparation for that 1936 meeting that
+                    she took notes on two of his books,
+                        <title>Science and Poetry</title>
+                    and <title>The Philosophy of Literary
+                        Criticism</title> (“Notes on I.A.
+                    Richards”), but in the end she had been
+                    unable to attend because of illness
+                    (Costello et al., 362). </p>
+                <p>Moore began to keep this notebook in June
+                    1942, six months after the Harvard talk
+                    that she calls in her 1941 datebook
+                    “Persuasion, Humility, Concentration,
+                    Gusto”; not long after the earlier
+                    versions of the talk at Brooklyn College
+                    that by March 7 1942 she was calling
+                    “Feeling and Precision” and had as early
+                    as August of 1932 called, in her
+                    datebook for that year, “some aids to
+                    Precision”; and a little over two years
+                    after her first foray of this period
+                    into academic life with her talk at
+                    Sarah Lawrence College (May 1940). Such
+                    a precise date allows us to see that she
+                    was already well into what was an
+                    extended period of study and
+                    preparation, and that even though there
+                    are traces of the various lectures in
+                    this notebook, they are traces
+                    determined by concepts she had already
+                    adopted as key terms in her critical
+                    vocabulary and that she was presumably
+                    confirming and continuing to modify as
+                    she continued to read. As a glance at
+                    two of Moore’s notes on the inside back
+                    cover—“Humility” and
+                    “Concentration”—indicate, the notebook
+                    became a resource for Moore to think
+                    through some of the concepts that would
+                    preoccupy her for the decade as she
+                    defined and articulated her aesthetic,
+                    ethical, and political ideas, a process
+                    that culminated in the two major essays
+                    of the decade: “Feeling and Precision”
+                    (1944), and “Humility, Concentration,
+                    and Gusto” (1949). The very few marginal
+                    comments Moore makes in these pages of
+                    straight transcription often turn on key
+                    words such as “concentration,”
+                    “humility,” “precision,” and other words
+                    readers familiar with Moore’s work will
+                    recognize. </p>
+                <p>We know precisely when Moore started
+                    taking these notes because she logs the
+                    dates of each of her reading sessions in
+                    her 1942 and 1943 datebooks: on June 27
+                    1942 she writes “Aristotle,” the first
+                    of the texts cited in this notebook; on
+                    June 31 she enters “Longinus on the
+                    Sublime” and on July 2 she writes
+                    “Demetrius” and “Burns,” and so the
+                    first two of these very long texts—the
+                    three classical authors are from one
+                    edition of the Loeb Classical
+                    Library—are read within a week. It is
+                    worth noting that on June 25, two days
+                    before she had begun this “home work,”
+                    she had written to Elizabeth Bishop
+                    about the daunting task: “Why did I say
+                    I would go to Cummington? The vast
+                    reading I must do, I keep avoiding”
+                    (White). Immediately after her notes on
+                    Burns, she moves on to Henry James’s
+                    prefaces, I. A. Richards’s
+                        <title>Philosophy of
+                        Rhetoric</title>, two books of T. S.
+                    Eliot’s critical prose, and on July 27,
+                    precisely a month after starting the
+                    notebook, she has “finished Rilke” and
+                    completed her notes on Emily Dickinson,
+                    which conclude on page 137r. At this
+                    point she pauses in her note taking
+                    until December 21, when she enters
+                    “Tillotson’s Pope” in her appointment
+                    book, referring to the book she begins
+                    copying passages from on page 143r of
+                    the notebook. The notebooks continue for
+                    more than 80 pages after this, but the
+                    specificity of the dates of the
+                    compressed first phrase of notetaking is
+                    important because it is evident that
+                    these notes were written to help her
+                    prepare for one major event, which is
+                    her upcoming summer seminars at the
+                    Cummington Summer School of the Arts,
+                    where she would teach in August of 1942.
+                    Knowing this allows us to situate
+                    Moore’s marginal comments with some
+                    precision as well. For example, Moore
+                    drew attention with the letter “M” in
+                    red pencil to some of James’s metaphors
+                    in his prefaces, which she was teaching
+                    in her Cummington course; it is
+                    reasonable to think that she was noting
+                    his metaphors for the purpose of
+                    discussion with her students and not
+                    necessarily for her lectures or for
+                    publication. Similarly, when Moore
+                    writes “keep a notebook” in the margin
+                    of her notes on Rilke, we can infer she
+                    is thinking of advice for her
+                    students—advice she herself certainly
+                    did not need. </p>
+                <p>The Cummington connection of the first
+                    phase of notetaking would not be obvious
+                    without the assistance of the datebook
+                    entries: when she finally settled on her
+                    Cummington syllabus Moore decided to
+                    focus, according to Leavell, on “poetry
+                    by Emily Dickinson, Gerard Manley
+                    Hopkins, and W. H. Auden, and the
+                    prefaces of Henry James” (312), and this
+                    notebook does not even mention Hopkins
+                    and has no passages from Auden’s work.
+                    There is a clear connection to
+                    Cummington in her notes on James, which
+                    are extensive, and though her notes on
+                    Dickinson in this notebook are brief,
+                    they are substantial, and Moore
+                    revisited and transcribed her notes from
+                    her research a decade earlier for her
+                    1933 essay, “Emily Dickinson,” which was
+                    nominally a review of Mabel Loomis
+                    Todd’s <title>Life and Letters of Emily
+                        Dickinson</title>. The new Dickinson
+                    notes are taken from the 1936 reprint of
+                    the 1930 Centenary Edition of <title>The
+                        Poems of Emily Dickinson</title>, so
+                    Moore was not reading new material as
+                    much as she was reviewing earlier
+                    reading. </p>
+                <p>As with Eliot’s and Dickinson’s, this is
+                    Moore’s second or third time contending
+                    with James’s work. Moore had written a
+                    major essay about him in the Henry James
+                    issue of <title>Hound &amp; Horn</title> in
+                    1934, and her rereading of the prefaces
+                    gathered in R. P. Blackmur’s 1934
+                        <title>The Art of the Novel</title>
+                    suggests a need to refresh her
+                    experience of and perspective on his
+                    work. (Blackmur’s preface to his edition
+                    had been published in the same special
+                    issue of <title>Hound &amp; Horn</title> as
+                    Moore’s essay, but the book had not yet
+                    appeared when the issue was being put
+                    together.) In returning to his work in
+                    this notebook, Moore was participating
+                    in a third renewal of interest in James:
+                    the first was the modernist
+                    reconsideration of James in the late
+                    teens and early twenties, highlights of
+                    which were essays by Eliot and Pound,
+                    among others, in a special James issue
+                    of <title>The Little Review</title> in
+                    1918; the second was represented well by
+                    the <title>Hound &amp; Horn</title> issue;
+                    the third arrived around 1940, which is
+                    when Auden dates what he considers, in a
+                    1944 <title>New York Times Book
+                        Review</title> article, to be a
+                    “suspicious” fashion of interest in
+                    James (<title>Works</title> 242). </p>
+                <p>Even though Moore decided to teach his
+                    work at Cummington, none of Auden’s
+                    works are objects of Moore’s “home work”
+                    in this notebook. Nonetheless, his name
+                    does appear several times in her
+                    marginal notes, almost exclusively in
+                    connection with her notes on Rilke,
+                    which suggests she may have been reading
+                    Rilke as context for teaching Auden’s
+                    work. Moore would certainly have been
+                    familiar with Auden’s essays on Rilke,
+                    both of which appeared in <title>The New
+                        Republic</title>: in 1939 he had
+                    reviewed J. B. Leishman and Stephen
+                    Spender’s translation of Rilke’s
+                        <title>Duino Elegies</title>
+                        (<title>Works</title> 25–27) and in
+                    1940 he reviewed Rilke’s <title>Wartime
+                        Letters</title> and C.F. MacIntyre’s
+                        <title>Fifty Selected Poems of
+                        Rainer Maria Rilke</title>
+                        (<title>Works</title> 73–75), the
+                    first and the last of which are objects
+                    of Moore’s study in this notebook. Rilke
+                    represented something about poetry that
+                    is distinctly and significantly modern
+                    and Auden writes that he is among the
+                    “few writers to whom we can more
+                    profitably turn, not for comfort—he
+                    offers none—but for strength to resist
+                    the treacherous temptations that
+                    approach us disguised as righteous
+                    duties” (<title>Works</title> 74). What
+                    distinguishes Rilke, for Auden, is his
+                    humility; in each review Auden contrasts
+                    Rilke’s sense of the poet’s task with
+                    the political task claimed by some of
+                    Auden and Moore’s contemporaries. In
+                    “occup[ying] himself consistently and
+                    exclusively with his own inner life,”
+                    Auden writes, Rilke recognized that “if
+                    the writer is not to harm both others
+                    and himself, he must consider, and very
+                    much more humbly and patiently than he
+                    has been doing, what kind of person he
+                    is, and what may be his real function”
+                        (<title>Works</title> 26–27). As the
+                    word “humility” suggests, Moore’s
+                    reading of Rilke in tandem with Auden
+                    may have helped her think through the
+                    role of poetry and the writer in
+                    wartime. </p>
+                <p>I will conclude by providing a quick
+                    chronology of the notes that follow
+                    Moore’s month-long preparation for
+                    teaching at Cummington, the last of
+                    which are the notes on Dickinson and
+                    Mallarmé that follow the notes on Rilke.
+                    The first set is from Geoffrey
+                    Tillotson’s 1938 book <title>On the
+                        Poetry of Pope</title>, which she
+                    read in December 21–24, 1942, well after
+                    her return from Cummington in late
+                    August 1942. However, readers interested
+                    in Moore’s Cummington period should note
+                    that the last six pages of the notebook
+                    take us to Cummington in August of 1942,
+                    a date recorded by Moore in a darker pen
+                    that may have been added later for
+                    clarity. The date appears at the head of
+                    Moore’s notes from John Powell’s
+                        <title>Twelve Folk Hymns</title>,
+                    which is followed by a transcription of
+                    “The Ash Grove,” a song that, judging by
+                    Moore’s note—“performed by C. chorus”—
+                    was performed at Cummington when Moore
+                    was there. She returns to this page on
+                    December 23 1942 (according to the
+                    datebook) to add a lyric from “I Wonder
+                    as I Wander” in pencil and credits it to
+                    the Lafayette choir, which is presumably
+                    the choir of the Lafayette Avenue
+                    Presbyterian Church that Moore regularly
+                    attended. On the page after the Powell
+                    entry Moore transcribes an epitaph and
+                    draws the angel outline found on the
+                    headstone of the grave of a six-year old
+                    boy in the Dawes cemetery in Cummington.
+                    After this are some brief notes on
+                    Coleridge, what might be the draft of a
+                    poem, and a few notes from a book by the
+                    artist Amedée Ozenfant that she uses in
+                    her 1943 essay “We Will Walk Like the
+                    Tapir.” The final entry is from Wallace
+                    Stevens’s “The Noble Rider and the Sound
+                    of Words,” an essay that Moore would
+                    cite in her 1943 review of Stevens’s
+                        <title>Parts of a World</title> and
+                        <title>Notes toward a Supreme
+                        Fiction</title> (the latter
+                    published by the Cummington Press),
+                    which Moore started writing in October
+                    and completed by November 8 1942. </p>
+                <p>Then, it would seem, Moore goes back to
+                    the 71 pages left blank after her notes
+                    for Cummington and starts her notes on
+                    Tillotson, followed by notes on
+                    Matthiessen’s <title>American
+                        Renaissance</title>, which she
+                    finishes on February 1, at which point
+                    she has also been reading Gustave
+                    Reese’s <title>Music in the Middle
+                        Ages</title> (January 26), Grant
+                    Richards’ <title>Housman,
+                        1897–1936</title> (January 27 and
+                    28), Assen Jordanoff’s <title>Your
+                        Wings</title> (January 29), and V.
+                    C. Clinton-Baddeley’s <title>Words for
+                        Music</title> (January 31). After
+                    leaving the notebook for the month of
+                    February, she returns to it on May 1,
+                    when she notes in her datebook that she
+                    has read Harry Levin’s 1941 book
+                        <title>James Joyce: A Critical
+                        Introduction</title>, which takes up
+                    seven pages of detailed notes. After
+                    Levin, the notes become more fragmentary
+                    and discontinuous, and return several
+                    times to the thread of interest in music
+                    and poetry that first appeared in the
+                    Cummington notes on Robert Burns. After
+                    this, significant attention is paid to a
+                    book by Grant Richards on A. E. Housman,
+                    and particularly to Housman’s
+                    relationship to Heinrich Heine. Perhaps
+                    following up on Harry Levin’s comment
+                    (79) that James Joyce was influenced by
+                    Victor Bérard’s two-volume <title>Les
+                        Phéniciens et l'Odyssée</title>
+                    (Paris: Armand Colin, 1902–1903) in his
+                    plan for Ulysses, on May 10 Moore made a
+                    brief note on Bérard’s <title>Dans le
+                        sillage d’Ulysse</title>. There is
+                    no date for the following entry in the
+                    notebook, which is from Margaret
+                    Schlauch’s <title>The Gift of
+                        Tongues</title>, which is probably
+                    the final book on which Moore takes
+                    notes. </p>
+                <p rend="center">Works Cited</p>
+                <p>Allen, Edward. “‘Spenser’s Ireland,’
+                    December 1941: Scripting a Response.”
+                        <title>Twentieth-Century
+                        Literature</title>, 63.4 (2017),
+                    451–474.</p>
+                <p>Auden, W. H. <title>Complete Works of
+                        W.H. Auden: Prose II:
+                        1939–1948</title>, ed. Edward
+                    Mendelsohn. Princeton UP, 2002.</p>
+                <p>Costello, Bonnie, Celeste Goodridge, and
+                    Cristanne Miller, eds. <title>Selected
+                        Letters of Marianne Moore</title>.
+                    Knopf, 1997.</p>
+                <p>Hoy, Cyrus, ed. “Marianne Moore: Letters
+                    to Hildegarde Watson.” <title>The
+                        University of Rochester Library
+                        Bulletin</title>, 29:2 (Summer
+                    1976), 93–183.</p>
+                <p>Leavell, Linda. <title>Holding On Upside
+                        Down: The Life and Work of Marianne
+                        Moore</title>. Farrar, Strauss and
+                    Giroux, 2013.</p>
+                <p>Moore, Marianne. “Notes on I.A.
+                    Richards.” Marianne Moore Collection,
+                    Rosenbach Museum and Library,
+                    VII.09.20.</p>
+                <p>White, Heather Cass, ed. <title>Efforts
+                        of Affection: The Complete
+                        Correspondence of Elizabeth Bishop
+                        and Marianne Moore</title>. Farrar,
+                    Strauss, and Giroux (forthcoming).</p>
+                <p>Willis, Patricia C., ed. <title>The
+                        Complete Prose of Marianne
+                        Moore</title>. Viking, 1986.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
