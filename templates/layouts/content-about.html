@@ -14,10 +14,12 @@
     [% endtemplate %]
 
     [% template before %]
+    [% if $context?features?index?enabled and exists($context?doc)%]
     <h5>Sections</h5>
     <pb-load class="toc" url="api/sections/{doc}?target=transcription" expand="expand" src="document1" load-once="load-once" auto="auto">
         <pb-i18n key="dialogs.loading">Loading</pb-i18n>
     </pb-load>
+    [% endif %]
     [% endtemplate %]
 
     [% block above-content %][% endblock %]

@@ -470,6 +470,14 @@ declare function config:collection-config($collection as xs:string?, $docUri as 
                 "fill": $config:pagination-fill,
                 "template": "about.html"
 			}
+		case "essays" return
+			 map {
+                "odd": "about.odd",
+                "view": "div",
+                "depth": $config:pagination-depth,
+                "fill": $config:pagination-fill,
+                "template": "intro.html"
+			}
 		default return
 			gen:collection-config($collection, $docUri)
 		
