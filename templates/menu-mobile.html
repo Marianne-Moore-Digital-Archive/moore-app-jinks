@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <div class="mobile menubar hidden">
     <nav>
         <ul>
@@ -9,7 +8,7 @@
                     <input type="search" value="" name="query" placeholder="" data-i18n="[placeholder]search.placeholder"/>
                 </form>
                 [% else %]
-                <pb-search action="[[ $context-path ]]/search.html" value="[[ page:parameter($context, 'query', '') ]]" redirect="redirect"/>
+                <pb-search action="[[ $context-path ]]/search.html" value="[[ page:parameter($context, 'query', '') ]]" redirect="redirect" place-holder="Search Notebooks"/>
                 [% endif %]
             </li>
             [% endif %]
@@ -37,16 +36,22 @@
                 [% for $item in $menu?items?* %]
                 [% if $item?url or $item?url = '' %]
                 <li>
-                    <a href="[[ $context-path ]]/[[ $item?url ]]"><pb-i18n key="menu.[[ $item?id ]]">[[ $item?id ]]</pb-i18n></a>
+                    <a href="[[ $context-path ]]/[[ $item?url ]]">
+                        <pb-i18n key="menu.[[ $item?id ]]">[[ $item?id ]]</pb-i18n>
+                    </a>
                 </li>
                 [% elif exists($item?subitems) %]
                 <li>
                     <details class="dropdown">
-                        <summary><pb-i18n key="menu.[[ $item?id ]]">[[ $item?id ]]</pb-i18n></summary>
+                        <summary>
+                            <pb-i18n key="menu.[[ $item?id ]]">[[ $item?id ]]</pb-i18n>
+                        </summary>
                         <ul dir="rtl">
                             [% for $subitem in $item?subitems?* %]
                             <li>
-                                <a href="[[ $context-path ]]/[[ $subitem?url ]]"><pb-i18n key="menu.[[ $subitem?id ]]">[[ $subitem?id ]]</pb-i18n></a>
+                                <a href="[[ $context-path ]]/[[ $subitem?url ]]">
+                                    <pb-i18n key="menu.[[ $subitem?id ]]">[[ $subitem?id ]]</pb-i18n>
+                                </a>
                             </li>
                             [% endfor %]
                         </ul>
