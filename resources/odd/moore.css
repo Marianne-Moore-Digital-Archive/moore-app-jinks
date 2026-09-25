@@ -84,15 +84,3 @@ a.tei-note2 {
     white-space: nowrap;
 }
 
-/* Hide open text by default */
-details summary .open-text {
-  display: none;
-}
-/* Show open text when details is open */
-details[open] summary .open-text {
-  display: inline;
-}
-/* Hide closed text when details is open */
-details[open] summary .closed-text {
-  display: none;
-}
