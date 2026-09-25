@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <template>
     ---json
     {
@@ -6,14 +5,13 @@
             "extends": "templates/layouts/content-about.html"
         },
         "urls": {
-            "ignore": "selectors"
+            "ignore": "selectors,view,odd"
         },
-        "features":
-            {
-                "toc": {
-                    "disabled": true
-                }
+        "features" : {
+            "toolbar": {
+                "navigation": false
             }
+        }
     }
     ---
     [% template breadcrumb %]

@@ -133,7 +133,7 @@
     "layout" : {
       "after-width" : "min(20vw, 256px)",
       "max-width" : "108rem",
-      "before-width" : "min(15vw, 130px)",
+      "before-width" : "min(30vw, 356px)",
       "class" : "fixed-layout"
     },
     "menubar" : {
@@ -318,12 +318,12 @@
       "field" : "date"
     } ],
     "language" : "en",
-    "data" : "/db/apps/moore-data/data/",
-    "data-default" : "notebooks",
+    "data" : "/db/apps/moore-data/data",
+    "data-default" : "/notebooks",
     "landing" : "index.html",
     "address-by-id" : false,
     "odd-root" : "resources/odd",
-    "upload" : "notebooks",
+    "upload" : "/notebooks",
     "direction" : "ltr",
     "view" : "page",
     "media" : [ "web", "print", "fo", "latex", "epub" ],

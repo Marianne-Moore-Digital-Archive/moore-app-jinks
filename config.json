@@ -7,9 +7,9 @@
   "id" : "https://e-editiones.org/apps/moore",
   "defaults" : {
     "language" : "en",
-    "upload" : "notebooks",
-    "data" : "/db/apps/moore-data/data/",
-    "data-default" : "notebooks",
+    "upload" : "/notebooks",
+    "data" : "/db/apps/moore-data/data",
+    "data-default" : "/notebooks",
     "view" : "page",
     "odd" : "moore.odd",
     "template" : "moore.html"
@@ -151,7 +151,7 @@
   "theme" : {
     "layout" : {
       "after-width" : "min(20vw, 256px)",
-      "before-width" : "min(15vw, 130px)"
+      "before-width" : "min(30vw, 356px)"
     }
   }
 }
