@@ -38,25 +38,15 @@
             </div>
         [% endif %]
     [% endtemplate %]
-    [% template before-top %]
-    <li>
-        <pb-search subscribe="search" value="[[ $request?parameters?query ]]" subforms=".facets,.options" submit-on-load="submit-on-load">
-            <button slot="searchButton">
-                <pb-i18n key="search.search">Search</pb-i18n>
-            </button>
-            <input type="hidden" name="field" value="text"/>
-        </pb-search>
-    </li>
-    [% endtemplate %]
     [% template before %]
-    <pb-search class="mobile" subscribe="search" value="[[ $request?parameters?query ]]" subforms=".facets,.options" submit-on-load="submit-on-load">
+    <pb-search style="display:none" class="mobile" subscribe="search" value="[[ $request?parameters?query ]]" subforms=".facets" submit-on-load="submit-on-load">
         <button slot="searchButton">
             <pb-i18n key="search.search">Search</pb-i18n>
         </button>
         <input type="hidden" name="field" value="text"/>
     </pb-search>
     <pb-custom-form class="options">
-        <fieldset>
+    <!--    <fieldset>
             <label for="search.sort">
                 <pb-i18n key="browse.sort"/>:</label>
             <select name="sort" id="search.sort">
@@ -85,7 +75,7 @@
                 [% endfor %]
                 [% endlet %]
             </select>
-        </fieldset>
+        </fieldset> -->
         <input type="hidden" name="collection" value="[[ page:parameter($context, 'collection') ]]"/>
     </pb-custom-form>
     <pb-custom-form class="facets" url="api/search/facets" event="pb-results-received" subscribe="search" emit="search">

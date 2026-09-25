@@ -24,6 +24,6 @@ declare variable $facets-config:facets := [
         "dimension": "genre",
         "heading": "Genre",
         "max": 5,
-        "hierarchical": false()
+        "hierarchical": true()
     }
 ];
