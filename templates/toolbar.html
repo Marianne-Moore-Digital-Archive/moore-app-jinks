@@ -17,6 +17,11 @@
                 <a href="../api/document/[[ $context?doc?path ]]" target="_blank">View TEI XML</a>
             </button>
         </li>
+        <li>
+            <button class="light" role="group">
+                <a href="[[$context-path]]/essays/[[ replace(substring-after($context?doc?path, 'notebooks/'), '.xml', '_intro.xml')]]" target="_blank">Notebook Introduction</a>
+            </button>
+        </li>
         [% endif %]
         [% if $features?toolbar?navigation %]
         <pb-view src="document1" subscribe="transcription" id="navigation">
