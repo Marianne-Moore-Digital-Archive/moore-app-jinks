@@ -319,7 +319,8 @@
                 <elementSpec ident="msDesc" mode="add">
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="listItem">
             <param name="content" value="(msIdentifier/repository, msIdentifier/idno, p[1], tail(p), ancestor::teiHeader//publicationStmt//date, ancestor::teiHeader//respStmt)"/>
-            <pb:template xmlns="" xml:space="preserve"><details><summary>Show more</summary> [[content]] </details></pb:template>
+            <pb:template xmlns="" xml:space="preserve"><details><summary class="show"><span class="open-text">Show Less</span>
+    <span class="closed-text">Show More</span></summary> [[content]] </details></pb:template>
         </model>
                 </elementSpec>
                 <elementSpec ident="repository" mode="add">
