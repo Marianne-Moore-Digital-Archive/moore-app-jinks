@@ -471,7 +471,7 @@ declare function dapi:get-fragment($request as map(*), $docs as node()*, $path a
                     ()
         else
             if ($page) then
-                let $pb := $docs//tei:pb[@xml:id = $page]
+                let $pb := $docs/id($page)
                 let $root := if ($pb) then util:node-id($pb) else $request?parameters?root
                 return
                 pages:load-xml($docs, $view, $root, $path)

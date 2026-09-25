@@ -58,7 +58,7 @@ declare function pmf:nav-page($page as element(), $direction as xs:string) {
     };
     
 declare function pmf:navigation($doc as node(), $page as element()) {
-    let $pb := $doc//tei:pb[@xml:id eq $page/@xml:id]
+    let $pb := $doc/id($page/@xml:id)
     let $next := $pb/following::tei:pb[1]/@xml:id 
     let $prev := $pb/preceding::tei:pb[1]/@xml:id
     return 
