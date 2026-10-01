@@ -238,7 +238,7 @@
       "enabled" : false
     },
     "toolbar" : {
-      "exide": true,
+      "eXide": true,
       "zoom" : true,
       "navigation" : true,
       "parent" : false,
