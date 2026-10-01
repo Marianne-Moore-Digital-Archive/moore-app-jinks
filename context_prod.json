@@ -107,7 +107,7 @@
       "url" : "donate.xml",
       "id" : "Donate"
     } ],
-    "login" : true,
+    "login" : false,
     "download" : false,
     "search" : true
   },

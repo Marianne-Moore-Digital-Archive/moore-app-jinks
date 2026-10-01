@@ -22,6 +22,13 @@
                 <a href="[[$context-path]]/essays/[[ replace(substring-after($context?doc?path, 'notebooks/'), '.xml', '_intro.xml')]]" target="_blank">Notebook Introduction</a>
             </button>
         </li>
+        [% if $features?toolbar?eXide %]
+        <li>
+            <button class="light" role="group">
+                <pb-edit-xml src="document1" title="view-tei" path="[[ $context?doc?path ]]">Edit TEI XML</pb-edit-xml>
+            </button>
+        </li>
+        [% endif %]
         [% endif %]
         [% if $features?toolbar?navigation %]
         <pb-view src="document1" subscribe="transcription" id="navigation">
