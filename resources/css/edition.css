@@ -10,3 +10,26 @@
     
 }
 
+#navigation::part(content) {
+    display: inline;
+}
+
+nav[aria-label="breadcrumb"] li {
+    padding: 0 1rem 0 0;
+}
+
+.show {
+    padding: 0.5rem 0;
+}
+/* Hide open text by default */
+details summary .open-text {
+  display: none;
+}
+/* Show open text when details is open */
+details[open] summary .open-text {
+  display: inline;
+}
+/* Hide closed text when details is open */
+details[open] summary .closed-text {
+  display: none;
+}

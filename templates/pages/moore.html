@@ -4,9 +4,6 @@
         "templating": {
             "extends": "templates/layouts/content-notebooks.html"
         },
-        "urls": {
-            "ignore": ["selectors", "view", "odd"]
-        },
         "features": {
             "toolbar" : {
                 "metadata": true,
@@ -16,6 +13,11 @@
                 "viewer": "pb-facsimile",
                 "enabled": true,
                 "type": "image"
+            }
+        },
+        "theme": {
+            "layout": {
+                "before-width" : "min(15vw, 130px)"
             }
         },
         "styles": [
@@ -41,6 +43,6 @@
     </li>
     [% endtemplate %]
     <div class="content-body">
-        <pb-view class="overflow" src="document1" column-separator=".tei-cb" append-footnotes="append-footnotes" subscribe="transcription" emit="transcription"/>
+        <pb-view class="overflow" src="document1" column-separator=".tei-cb" subscribe="transcription" emit="transcription"/>
     </div>
 </template>

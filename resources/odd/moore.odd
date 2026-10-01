@@ -8,17 +8,19 @@
             <publicationStmt>
                 <publisher>eXistSolutions GmbH</publisher>
                 <availability>
-                    <licence target="https://www.gnu.org/licenses/gpl-3.0.en.html">Distributed under GNU General Public License</licence>
-                    <p>Copyright 2017 <ref target="http://existsolutions.com">eXistSolutions GmbH</ref>
+                    <licence target="https://www.gnu.org/licenses/gpl-3.0.en.html">Distributed under
+                        GNU General Public License</licence>
+                    <p>Copyright 2017 <ref target="http://existsolutions.com">eXistSolutions
+                            GmbH</ref>
                     </p>
-                    <p>This program is free software: you can redistribute it and/or modify
-                        it under the terms of the GNU General Public License as published by
-                        the Free Software Foundation, either version 3 of the License, or
-                        (at your option) any later version.</p>
-                    <p>This program is distributed in the hope that it will be useful,
-                        but WITHOUT ANY WARRANTY; without even the implied warranty of
-                        MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-                        GNU General Public License for more details.</p>
+                    <p>This program is free software: you can redistribute it and/or modify it under
+                        the terms of the GNU General Public License as published by the Free
+                        Software Foundation, either version 3 of the License, or (at your option)
+                        any later version.</p>
+                    <p>This program is distributed in the hope that it will be useful, but WITHOUT
+                        ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+                        FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+                        more details.</p>
                 </availability>
             </publicationStmt>
             <sourceDesc>
@@ -38,7 +40,11 @@
     </teiHeader>
     <text>
         <body>
-            <schemaSpec start="TEI teiCorpus" ident="moore" source="teipublisher.odd"> <elementSpec ident="pb" mode="change">
+            <schemaSpec start="TEI teiCorpus" ident="moore" source="teipublisher.odd">
+                <elementSpec ident="pb" mode="change">
+                    <model predicate="$parameters?mode eq 'navigation'" behaviour="inline">
+            <param name="content" value="ext-html:navigation(root($parameters?root), .)"/>
+        </model>
                     <model predicate="$parameters?mode= ('toc', 'title')" behaviour="inline">
             <param name="content" value="ext-html:page-number(.)"/>
         </model>
@@ -50,7 +56,8 @@
             <param name="emit" value="'transcription'"/>
         </model>
                     <model predicate="starts-with(@facs, 'iiif:')" behaviour="webcomponent">
-            <desc>If facs attribute starts with iiif prefix, use the trailing part as a link to the IIIF image</desc>
+            <desc>If facs attribute starts with iiif prefix, use the trailing part as a
+                            link to the IIIF image</desc>
             <param name="name" value="'pb-facs-link'"/>
             <param name="facs" value="replace(@facs, '^iiif:(.*)$', '$1')"/>
             <param name="label" value="'Page'"/>
@@ -121,7 +128,7 @@
             <pb:template xmlns="" xml:space="preserve"><span class="genre"/><span class="nowrap">[[content]]</span></pb:template>
         </model>
                 </elementSpec>
-            <elementSpec ident="bibl" mode="change">
+                <elementSpec ident="bibl" mode="change">
                     <model predicate="parent::listBibl" behaviour="listItem"/>
                     <model predicate="@type = ('start', 'end')" behaviour="omit"/>
                     <model behaviour="inline"/>
@@ -146,7 +153,7 @@
                     <model behaviour="block"/>
                 </elementSpec>
                 <elementSpec ident="div" mode="change">
-                    <model predicate="$parameters?mode='title'" behaviour="pass-through">
+                    <model predicate="$parameters?mode = ('title', 'navigation')" behaviour="pass-through">
             <param name="content" value="descendant::pb"/>
         </model>
                     <model predicate="lg[@type = ('vertical', 'sideways')]" behaviour="block">
@@ -156,12 +163,7 @@
         </model>
                     <model behaviour="block"/>
                 </elementSpec>
-                <elementSpec ident="desc" mode="add">
-                    <model behaviour="note">
-            <param name="label" value="'d'"/>
-        </model>
-                </elementSpec>
-            <elementSpec ident="title" mode="change">
+                <elementSpec ident="title" mode="change">
                     <model predicate="@type" behaviour="omit"/>
                     <model predicate="$parameters?display='browse'" behaviour="heading">
             <param name="level" value="5"/>
@@ -231,7 +233,7 @@
         </modelSequence>
                     <model output="web" behaviour="block"/>
                 </elementSpec>
-            <elementSpec ident="del" mode="change">
+                <elementSpec ident="del" mode="change">
                     <model behaviour="inline" cssClass="nowrap">
             <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
             <outputRendition xml:space="preserve">
@@ -247,7 +249,7 @@
             </outputRendition>
         </model>
                 </elementSpec>
-            <elementSpec ident="teiHeader" mode="change">
+                <elementSpec ident="teiHeader" mode="change">
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="pass-through">
             <param name="content" value="(//fileDesc/titleStmt/editor[1], //origDate, //msDesc)"/>
         </model>
@@ -263,6 +265,44 @@
         </model>
                 </elementSpec>
                 <elementSpec ident="date" mode="change">
+                    <model predicate="($parameters?mode eq 'metadata-doc') and (ancestor::sourceDesc)" behaviour="paragraph">
+            <param name="content" value="."/>
+            <pb:template xmlns="" xml:space="preserve"><span><strong>Date(s)</strong>: [[content]]</span></pb:template>
+        </model>
+                    <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
+            <param name="content" value="."/>
+        </model>
+                    <model output="web" predicate="@when" behaviour="alternate">
+            <param name="default" value="."/>
+            <param name="alternate" value="@when"/>
+        </model>
+                    <model behaviour="inline"/>
+                    <model predicate="($parameters?mode eq 'metadata-doc') and (ancestor::publicationStmt)" behaviour="paragraph">
+            <param name="content" value="."/>
+            <pb:template xmlns="" xml:space="preserve"><span><strong>Digital Edition First Published</strong>: [[content]]</span></pb:template>
+        </model>
+                    <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
+            <param name="content" value="."/>
+        </model>
+                    <model output="web" predicate="@when" behaviour="alternate">
+            <param name="default" value="."/>
+            <param name="alternate" value="@when"/>
+        </model>
+                    <model behaviour="inline"/>
+                </elementSpec>
+                <elementSpec ident="date" mode="change">
+                    <model predicate="($parameters?mode eq 'metadata-doc') and (ancestor::sourceDesc)" behaviour="paragraph">
+            <param name="content" value="."/>
+            <pb:template xmlns="" xml:space="preserve"><span><strong>Date(s)</strong>: [[content]]</span></pb:template>
+        </model>
+                    <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="paragraph">
+            <param name="content" value="."/>
+        </model>
+                    <model output="web" predicate="@when" behaviour="alternate">
+            <param name="default" value="."/>
+            <param name="alternate" value="@when"/>
+        </model>
+                    <model behaviour="inline"/>
                     <model predicate="($parameters?mode eq 'metadata-doc') and (ancestor::publicationStmt)" behaviour="paragraph">
             <param name="content" value="."/>
             <pb:template xmlns="" xml:space="preserve"><span><strong>Digital Edition First Published</strong>: [[content]]</span></pb:template>
@@ -279,7 +319,8 @@
                 <elementSpec ident="msDesc" mode="add">
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="listItem">
             <param name="content" value="(msIdentifier/repository, msIdentifier/idno, p[1], tail(p), ancestor::teiHeader//publicationStmt//date, ancestor::teiHeader//respStmt)"/>
-            <pb:template xmlns="" xml:space="preserve"><details><summary>Show more</summary> [[content]] </details></pb:template>
+            <pb:template xmlns="" xml:space="preserve"><details><summary class="show"><span class="open-text">Show Less</span>
+    <span class="closed-text">Show More</span></summary> [[content]] </details></pb:template>
         </model>
                 </elementSpec>
                 <elementSpec ident="repository" mode="add">
@@ -301,7 +342,7 @@
             <pb:template xmlns="" xml:space="preserve"><span><strong>[[role]]</strong>: [[name]]</span></pb:template>
         </model>
                 </elementSpec>
-            <elementSpec ident="origDate" mode="add">
+                <elementSpec ident="origDate" mode="add">
                     <model predicate="$parameters?mode eq 'metadata-doc'" behaviour="listItem">
             <pb:template xmlns="" xml:space="preserve"><span><strong>Dates</strong>: [[content]]</span></pb:template>
         </model>
@@ -314,6 +355,7 @@
                     <model output="print" predicate="ancestor::note" behaviour="inline"/>
                     <model behaviour="paragraph" useSourceRendition="true"/>
                 </elementSpec>
+                
             </schemaSpec>
         </body>
     </text>

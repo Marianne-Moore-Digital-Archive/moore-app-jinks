@@ -21,28 +21,15 @@ declare function facets-config:get-name($id as xs:string, $type as xs:string) as
  :)
 declare variable $facets-config:facets := [
     map {
-        "dimension": "startDate",
-        "heading": "Start date",
-        "max": 3,
-        "hierarchical": true()
-    },
-    map {
-        "dimension": "endDate",
-        "heading": "End date",
-        "max": 3,
-        "hierarchical": true()
-    },
-    map {
         "dimension": "genre",
-        "heading": "Genres",
-        "max": 3,
+        "heading": "Genre",
+        "max": 5,
         "hierarchical": false(),
-        "output": function($label) {
-            switch($label)
+        "output": function($key) {
+            switch($key)
                 case 'read' return 'Reading'
+                case 'prose' return 'Prose'
                 case 'verse' return 'Verse'
-                case 'conv' return 'Conversation'
-                default return upper-case(substring($label, 1, 1)) || substring($label, 2)
-            }
+                default return $key}
     }
 ];

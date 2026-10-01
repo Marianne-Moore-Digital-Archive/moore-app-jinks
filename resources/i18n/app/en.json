@@ -12,8 +12,8 @@
     },
     "browse": {
         "category": "Category",
-        "author": "Author",
-        "title": "Title"
+        "title": "Number",
+        "browse.date": "Date"
     },
     "search": {
         "title": "Title",

@@ -1545,6 +1545,16 @@
 						"description": "an xml:id to load: can be used instead of `root` to determine the fragment root to be loaded. Should be an xml:id existing in the document."
 					},
 					{
+						"name": "page",
+						"in": "query",
+						"required": true,
+						"schema": {
+							"type": "string",
+							"default": "0001r"
+						},
+						"description": "page id"
+					},
+					{
 						"name": "xpath",
 						"in": "query",
 						"schema": {
@@ -1611,6 +1621,10 @@
 											"description": "path to the document from which the fragment was retrieved"
 										},
 										"root": {
+											"type": "string",
+											"nullable": true
+										},
+										"page": {
 											"type": "string",
 											"nullable": true
 										},

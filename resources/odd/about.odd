@@ -95,6 +95,14 @@
             </outputRendition>
         </model>
                 </elementSpec>
+                <!--adding support for hi@rend values -->
+                <elementSpec ident="hi" mode="change">
+                    <model behaviour="pass-through">
+            <param name="classes" value="@rend"/>
+            <param name="content" value="for $x in ./node() return if (contains(path($x), 'text()')) then ext-html:replaces-spaces($x) else if (contains(path($x), 'comment()')) then () else $x"/>
+            <pb:template xmlns="" xml:space="preserve"><span class="[[classes]] nowrap">[[content]]</span></pb:template>
+        </model>
+                </elementSpec>
             </schemaSpec>
         </body>
     </text>

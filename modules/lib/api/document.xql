@@ -424,16 +424,17 @@ declare function dapi:get-fragment($request as map(*)) {
     let $path := xmldb:decode-uri($request?parameters?doc)
     let $docs := config:get-document($path)
     return
-        if($docs) 
+        if($docs)
         then (
             cutil:check-last-modified($request, $docs, dapi:get-fragment(?, ?, $path))
         ) else (
-            router:response(404, "text/text", $path)    
+            router:response(404, "text/text", $path)
         )
 };
 
 declare function dapi:get-fragment($request as map(*), $docs as node()*, $path as xs:string) {
     let $view := head(($request?parameters?view, $config:default-view))
+    let $page := head((request:get-parameter('user.page', ()), $request?parameters?page))
     let $xml :=
         if (exists($request?parameters?id) and $request?parameters?id != "" and $request?parameters?view != 'single') then
             for $document in $docs
@@ -444,7 +445,7 @@ declare function dapi:get-fragment($request as map(*), $docs as node()*, $path a
                     if ($view = "div") then
                         nav:get-section-for-node($config, $context/id($request?parameters?id))
                     else
-                        $document/id($request?parameters?id)
+                        head(($document/id($request?parameters?id), $document//*[@corresp = $request?parameters?id]))
                 else
                     let $ms1 := $context/id($request?parameters?id[1])
                     let $ms2 := $context/id($request?parameters?id[2])
@@ -469,7 +470,16 @@ declare function dapi:get-fragment($request as map(*), $docs as node()*, $path a
                 else
                     ()
         else
-            pages:load-xml($docs, $view, $request?parameters?root, $path)
+            if ($page) then
+                let $pb := $docs/id($page)
+                let $root := if ($pb) then util:node-id($pb) else $request?parameters?root
+                return
+                pages:load-xml($docs, $view, $root, $path)
+            else 
+                let $log := util:log('info', 'this gets fired without a page')
+                return 
+                pages:load-xml($docs, $view, $request?parameters?root, $path)
+    let $log := util:log('info', $xml?data/local-name())
     return
         if ($xml?data) then
             let $userParams :=
@@ -509,6 +519,7 @@ declare function dapi:get-fragment($request as map(*), $docs as node()*, $path a
                     router:response(200, "text/html", $transformed?content)
                 else
                     let $next := if ($view = "single") then () else $config:next-page($xml?config, $xml?data, $view)
+                    let $log := util:log('info', $next/local-name() || '= ' || $next/@xml:id/string())
                     let $prev := if ($view = "single") then () else $config:previous-page($xml?config, $xml?data, $view)
                     return
                         router:response(200, "application/json",
@@ -529,7 +540,7 @@ declare function dapi:get-fragment($request as map(*), $docs as node()*, $path a
                                         util:node-id($prev)
                                     else
                                         (),
-                                "nextId": 
+                                "nextId":
                                     if ($next) then
                                         $next/@xml:id/string()
                                     else (),
