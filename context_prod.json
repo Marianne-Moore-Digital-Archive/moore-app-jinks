@@ -6,6 +6,7 @@
     "description" : "Fix ODDs",
     "name" : "fix-odds"
   } ],
+  
   "profiles" : [ "base10", "registers", "upload", "timeline", "docker", "landing-page", "theme-base10", "iiif" ],
   "_lastModified" : "2025-10-13T12:06:02.63+02:00",
   "label" : "Marianne Moore Notebooks",
@@ -351,7 +352,7 @@
   },
   "script" : {
     "custom" : [ ],
-    "webcomponents" : "2.26.0-next-3.16",
+    "webcomponents" : "3.0.8",
     "extra-components" : [ ],
     "cdn" : "https://cdn.jsdelivr.net/npm/@teipublisher/pb-components"
   },
