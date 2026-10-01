@@ -73,11 +73,11 @@
         </copy>
     </target>
 
-    <target name="xar" depends="git.revision,rename-prod,prepare">
+    <target name="xar" depends="clean,git.revision,rename-prod,prepare">
         <zip basedir="${app.build.dir}" destfile="${build.dir}/${project.app}-${project.version}.xar"/>
     </target>
 
-    <target name="xar-test" depends="git.revision,rename-test,prepare">
+    <target name="xar-test" depends="clean,git.revision,rename-test,prepare">
         <zip basedir="${app.build.dir}" destfile="${build.dir}/${project.app}-${project.version}.xar"/>
     </target>
 
