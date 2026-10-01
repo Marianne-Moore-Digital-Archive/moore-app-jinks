@@ -24,6 +24,12 @@ declare variable $facets-config:facets := [
         "dimension": "genre",
         "heading": "Genre",
         "max": 5,
-        "hierarchical": true()
+        "hierarchical": false(),
+        "output": function($key) {
+            switch($key)
+                case 'read' return 'Reading'
+                case 'prose' return 'Prose'
+                case 'verse' return 'Verse'
+                default return $key}
     }
 ];
