@@ -52,6 +52,7 @@
 
     <main>
         <pb-load class="results" url="api/search" emit="results"/>
+        <pb-paginate id="paginate" per-page="10" range="5" subscribe="results" emit="results"/>
     </main>
 
     [% template before %]
