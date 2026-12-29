@@ -45,6 +45,9 @@
       }, {
         "url" : "about/aboutNotebooks.xml",
         "id" : "About the Notebooks"
+      }, {
+        "url" : "about/howToUse.xml",
+        "id" : "How to Use Notebook Viewer"
       } ],
       "id" : "Notebooks"
     }, {
@@ -63,6 +66,9 @@
       }, {
         "url" : "about/usefulSites.xml",
         "id" : "Useful Sites"
+      }, {
+        "url" : "about/newsletters.xml",
+        "id" : "MM Newsletters"
       } ],
       "id" : "Scholarship"
     }, {
@@ -94,8 +100,11 @@
         "url" : "about/people.xml",
         "id" : "People"
       }, {
-        "url" : "about/documentation.xml",
-        "id" : "Project Documentation"
+        "url" : "about/transcription.xml",
+        "id" : "Transcription Guidelines"
+      }, {
+        "url" : "about/technical.xml",
+        "id" : "Technical Information"
       }, {
         "url" : "about/articles.xml",
         "id" : "Articles About the Archive"
@@ -196,13 +205,9 @@
           "value" : "title",
           "key" : "browse.title"
         }, {
-          "label" : "Author",
-          "value" : "author",
-          "key" : "browse.author"
-        }, {
           "label" : "Date",
           "value" : "date",
-          "key" : "browse.date"
+          "key" : "Date"
         } ],
         "default" : "title"
       },
